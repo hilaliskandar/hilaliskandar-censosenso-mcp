@@ -71,3 +71,12 @@ Registrar para cada execução: cenário, SHA sob teste, URL do Actions run, hor
 - Diário operacional Google Drive: https://docs.google.com/document/d/1nIKXuv4yE29Pb0hmqvFmTb0wHiDX1D9UrTAqBIN-FLA/edit.
 
 **Critério de encerramento:** testes obrigatórios executados ou justificados, falhas críticas/altas resolvidas, main validada, deployment comprovado e relatórios arquivados. Não confundir teste de conformidade abrangente com prova absoluta de todas as entradas possíveis.
+
+## Atualização operacional — 30/11/2026
+
+- PR #51 integrada por squash no SHA `a1decf3f1f03d50c6e4c604b03097919fecf8db6`; CI pré-merge aprovado ([39093956998](https://github.com/hilaliskandar/hilaliskandar-censosenso-mcp/actions/runs/39093956998)). CI pós-merge e produção não reconfirmados neste registro.
+- PRs #60, #64, #65, #66 e #67: falha comum no E2E HTTP, asserção de canais/proveniência de `ibge_estados`. Não atribuir automaticamente à atualização de dependências nem à indisponibilidade do IBGE: causa definitiva não reproduzida.
+- PR #70: proposta de separar contrato HTTP determinístico (snapshot oficial dos seis biomas) da consulta live de Localidades (`INTEGRATION_TESTS=1`); smoke remoto preservado. CI [46439348916](https://github.com/hilaliskandar/hilaliskandar-censosenso-mcp/actions/runs/46439348916) em execução na consulta; não integrada.
+- PRs #54 e #69: CI histórico aprovado, revalidar base e interação entre dependências antes de merge.
+- README.md, README.pt-BR.md e referência das ferramentas ainda apresentam versões defasadas; `package.json` e `server.json` indicam 0.7.2. Atualizar documentação sem confundir versão da tag, main e produção.
+- Fila atual: aprovar #70; reconciliar dependências sobre main atual; finalizar matriz #48; verificar /status e deployment; sincronizar README e documentação. Nenhum deploy realizado nesta rodada.
