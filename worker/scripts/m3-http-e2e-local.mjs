@@ -201,18 +201,52 @@ try {
   if (!invalidPayload.error && !invalidPayload.result?.isError) {
     throw new Error("tools/call: argumento com tipo incorreto nao foi recusado");
   }
+  // Contrato deterministico: recorte oficial versionado, sem consulta externa.
+  // Manter a integracao de Localidades como prova independente e opt-in.
+  function assertToolContract(payload, label) {
+    const result = payload.result;
+    if (payload.error || result?.isError || !result) {
+      throw new Error(label + ": erro MCP/tool: " + JSON.stringify(payload.error ?? result?.content ?? null).slice(0, 1500));
+    }
+    if (!result.structuredContent?.provenance?.source_url) {
+      throw new Error(label + ": provenance.source_url ausente");
+    }
+    if (!Array.isArray(result.structuredContent?.attribution) || !result.structuredContent.attribution.length) {
+      throw new Error(label + ": attribution ausente ou vazia");
+    }
+    if (!result.content?.some((item) => item.type === "text" && item.text?.length)) {
+      throw new Error(label + ": content textual ausente");
+    }
+    return result.structuredContent;
+  }
   const valido = await postRpc({
     jsonrpc: "2.0", id: 141, method: "tools/call",
-    params: { name: "ibge_estados", arguments: { regiao: "SE" } },
+    params: { name: "ibge_malhas_tema", arguments: { tema: "biomas", limite: 10 } },
   }, session);
-  if (valido.status !== 200) throw new Error(`tools/call estados: HTTP ${valido.status}`);
-  const payloadValido = readRpcPayload(await valido.text()).result;
-  if (payloadValido?.isError || !payloadValido?.structuredContent?.provenance?.source_url ||
-      !Array.isArray(payloadValido?.structuredContent?.attribution) ||
-      !payloadValido?.content?.some((item) => item.type === "text")) {
-    throw new Error("tools/call estados: canais de resposta e proveniencia inconsistentes");
+  if (valido.status !== 200) throw new Error(`tools/call biomas: HTTP ${valido.status}`);
+  const biomas = assertToolContract(readRpcPayload(await valido.text()), "tools/call biomas");
+  if (biomas.tema !== "biomas" || biomas.feicoes !== 6 ||
+      !Array.isArray(biomas.registros) || biomas.registros.length !== 6 ||
+      biomas.fonte_dados !== biomas.provenance.source_url || !biomas.versao) {
+    throw new Error("tools/call biomas: snapshot ou linhagem inconsistente");
   }
-  console.log("TOOLS/CALL OK (validacao de entrada e resposta estruturada)");
+  console.log("TOOLS/CALL OK (validacao de entrada, snapshot e proveniencia)");
+
+  if (process.env.INTEGRATION_TESTS === "1" || process.env.INTEGRATION_TESTS === "true") {
+    const live = await postRpc({
+      jsonrpc: "2.0", id: 142, method: "tools/call",
+      params: { name: "ibge_estados", arguments: { regiao: "SE" } },
+    }, session);
+    if (live.status !== 200) throw new Error(`tools/call estados (live): HTTP ${live.status}`);
+    const estados = assertToolContract(readRpcPayload(await live.text()), "tools/call estados (live)");
+    const siglas = estados.estados?.map((item) => item.sigla).sort().join(",");
+    if (estados.total !== 4 || siglas !== "ES,MG,RJ,SP") {
+      throw new Error("tools/call estados (live): composição do Sudeste incorreta");
+    }
+    console.log("LIVE IBGE LOCALIDADES: PASS");
+  } else {
+    console.log("LIVE IBGE LOCALIDADES: NOT RUN (INTEGRATION_TESTS=1; smoke remoto independente)");
+  }
 
   // Métodos JSON-RPC desconhecidos devem produzir falha de método, não sucesso.
   // Um descanso anterior evita falsos positivos por HTTP 429.
