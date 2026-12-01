@@ -24,11 +24,44 @@ describe("MCP server protocol surface", () => {
     await client.close();
   });
 
+  // Baseline pública explícita: alterações de superfície exigem revisão intencional.
+  const IBGE_TOOLS = [
+    "ibge_calendario",
+    "ibge_censo",
+    "ibge_cidades",
+    "ibge_cnae",
+    "ibge_comparar",
+    "ibge_datasaude",
+    "ibge_estados",
+    "ibge_geocodigo",
+    "ibge_indicadores",
+    "ibge_localidade",
+    "ibge_malhas",
+    "ibge_malhas_tema",
+    "ibge_mapa",
+    "ibge_municipios",
+    "ibge_nomes",
+    "ibge_noticias",
+    "ibge_paises",
+    "ibge_pesquisas",
+    "ibge_sidra",
+    "ibge_sidra_metadados",
+    "ibge_sidra_tabelas",
+    "ibge_vizinhos",
+  ];
+  const EXPECTED_TOOLS = [...IBGE_TOOLS, "search", "fetch"].sort();
+
   describe("tool annotations", () => {
+    it("announces exactly the 24 expected public tools", async () => {
+      const { tools, nextCursor } = await client.listTools();
+      expect(tools.map((tool) => tool.name).sort()).toEqual(EXPECTED_TOOLS);
+      expect(nextCursor).toBeUndefined();
+    });
+
     it("marks every tool read-only, idempotent, and open-world", async () => {
       const { tools } = await client.listTools();
 
-      expect(tools.length).toBeGreaterThanOrEqual(21);
+      expect(tools).toHaveLength(24);
       for (const tool of tools) {
         expect(tool.annotations, `tool ${tool.name} missing annotations`).toBeDefined();
         expect(tool.annotations?.readOnlyHint, `tool ${tool.name}`).toBe(true);
@@ -69,7 +102,7 @@ describe("MCP server protocol surface", () => {
       const { tools } = await client.listTools();
       const proprias = tools.filter((t) => !DEEP_RESEARCH.includes(t.name));
 
-      expect(proprias.length).toBeGreaterThanOrEqual(21);
+      expect(proprias.map((tool) => tool.name).sort()).toEqual(IBGE_TOOLS);
       for (const tool of proprias) {
         const schema = tool.inputSchema as { additionalProperties?: unknown };
         expect(schema.additionalProperties, `tool ${tool.name} aceita chave desconhecida`).toBe(
