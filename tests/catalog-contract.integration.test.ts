@@ -19,8 +19,8 @@
  *  - a expectativa descreve o RÓTULO (a intenção), nunca copia o nome real
  *    da tabela — senão o teste deixa de ser uma verificação independente.
  *
- * Roda apenas com INTEGRATION_TESTS=1 (rede real; ver
- * .github/workflows/integration.yml — cron semanal + dispatch manual).
+ * A completude do catálogo roda sempre, sem rede. A comparação com os
+ * metadados oficiais roda com INTEGRATION_TESTS=1 (workflow manual).
  */
 import { describe, expect, it } from "vitest";
 import { SIDRA_TABLES } from "../src/config.js";
@@ -70,6 +70,7 @@ const EXPECTED: Record<string, RegExp> = {
   "2681": /obitos, ocorridos no ano/,
   "3727": /taxa de fecundidade total/,
   "1395": /domicilios particulares permanentes.*banheiro/,
+  "6803": /domicilios particulares permanentes ocupados.*abastecimento de agua/,
   "6805": /domicilios particulares permanentes ocupados, por tipo de esgotamento sanitario/,
   "4938": /pessoas que tinham algum plano de saude/,
   "4751": /autoavaliacao de saude boa ou muito boa/,
@@ -150,10 +151,10 @@ async function tableName(code: string): Promise<string> {
   }
 }
 
-describe.runIf(LIVE)("contrato do catálogo SIDRA (API real)", () => {
-  const declared = declaredCodes();
-  const codes = [...new Set(declared.map((d) => d.code))].sort((a, b) => Number(a) - Number(b));
+const declared = declaredCodes();
+const codes = [...new Set(declared.map((d) => d.code))].sort((a, b) => Number(a) - Number(b));
 
+describe("completude estática do catálogo SIDRA", () => {
   it("todo código declarado tem expectativa semântica", () => {
     const missing = codes.filter((c) => !(c in EXPECTED));
     expect(
@@ -162,6 +163,9 @@ describe.runIf(LIVE)("contrato do catálogo SIDRA (API real)", () => {
     ).toEqual([]);
   });
 
+});
+
+describe.runIf(LIVE)("contrato do catálogo SIDRA (API real)", () => {
   for (const code of codes) {
     const users = declared.filter((d) => d.code === code);
     const where = users.map((u) => `${u.origin}:${u.label}`).join("; ");
@@ -176,7 +180,8 @@ describe.runIf(LIVE)("contrato do catálogo SIDRA (API real)", () => {
       }
       const nome = await tableName(code);
       const expected = EXPECTED[code];
-      if (!expected) return; // já reportado no teste de completude
+      expect(expected, `tabela ${code} sem expectativa semântica`).toBeDefined();
+      if (!expected) throw new Error(`tabela ${code} sem expectativa semântica`);
       expect(
         expected.test(normalize(nome)),
         `tabela ${code} na API é "${nome}" — não bate com a expectativa ${expected} declarada para: ${where}`
