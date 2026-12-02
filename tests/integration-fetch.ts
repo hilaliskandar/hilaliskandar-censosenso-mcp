@@ -21,8 +21,8 @@
 
 /** O IBGE não respondeu: DNS, TCP, TLS, abort. Diferente de um status HTTP. */
 export class FalhaDeTransporte extends Error {
-  constructor(public readonly causa: unknown) {
-    super(String(causa));
+  constructor(public readonly causa: unknown, public readonly detalhes = "") {
+    super(`BLOCKED_TRANSPORT: ${detalhes} ${String(causa)}`, { cause: causa });
     this.name = "FalhaDeTransporte";
   }
 }
@@ -49,6 +49,9 @@ function dorme(ms: number): Promise<void> {
  */
 export async function fetchIntegracao(url: string, init: RequestInit = {}): Promise<Response> {
   let ultima: unknown;
+  const hostname = new URL(url).hostname;
+  const inicio = Date.now();
+  let detalhes = "";
   for (let tentativa = 0; tentativa < TENTATIVAS; tentativa++) {
     try {
       return await fetch(url, {
@@ -57,8 +60,17 @@ export async function fetchIntegracao(url: string, init: RequestInit = {}): Prom
       });
     } catch (err) {
       ultima = err;
+      const cadeia: string[] = [];
+      let atual: unknown = err;
+      for (let nivel = 0; nivel < 4 && atual instanceof Error; nivel++) {
+        const e = atual as Error & { code?: string; cause?: unknown };
+        cadeia.push(`${e.name}:${e.code ?? "sem_codigo"}`);
+        atual = e.cause;
+      }
+      detalhes = `host=${hostname} attempt=${tentativa + 1}/${TENTATIVAS} elapsed_ms=${Date.now() - inicio} run=${process.env.GITHUB_RUN_ID ?? "local"} os=${process.platform} cause=${cadeia.join(">")}`;
+      console.warn(`[integration] ${detalhes}`);
       if (tentativa < TENTATIVAS - 1) await dorme(ESPERA_BASE_MS * (tentativa + 1));
     }
   }
-  throw new FalhaDeTransporte(ultima);
+  throw new FalhaDeTransporte(ultima, detalhes);
 }
