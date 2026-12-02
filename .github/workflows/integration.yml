@@ -1,0 +1,37 @@
+name: IBGE live integration
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ibge-live-integration
+  cancel-in-progress: false
+
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      INTEGRATION_TESTS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Execute integration cases sequentially
+        run: |
+          mkdir -p artifacts/integration
+          npm test -- .integration.test.ts --maxWorkers=1 --no-file-parallelism --reporter=default --reporter=json --outputFile=artifacts/integration/results.json
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ibge-live-integration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/integration/
+          if-no-files-found: warn
+          retention-days: 30
