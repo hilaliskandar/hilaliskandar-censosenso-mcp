@@ -1,0 +1,26 @@
+name: IBGE mirror recovery
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/recuperar_espelho_geoftp.py
+      - .github/workflows/integration-geoftp-mirror.yml
+
+permissions:
+  contents: read
+
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Public mirror integrity and fallback after simulated primary outage
+        run: python scripts/recuperar_espelho_geoftp.py --mode auto --simulate-primary-failure --out artifacts/mirror
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ibge-mirror-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/mirror/
+          retention-days: 30
