@@ -88,6 +88,13 @@ describe.skipIf(!LIVE)("contrato real das fontes estáticas de recortes", () => 
       expect(fonte.contagem_esperada_bruta).toBeGreaterThan(0);
       const sha = createHash("sha256").update(bytes).digest("hex");
       expect(sha, `${tema}: bytes da fonte oficial divergentes do vintage registrado; investigar antes de atualizar o snapshot`).toBe(snapshots[tema].sha256_fonte);
+      const destino = process.env.GEOFTP_VERIFIED_DIR;
+      if (destino) {
+        fs.mkdirSync(destino, { recursive: true });
+        const arquivo = `${sha}${path.extname(new URL(url).pathname)}`;
+        fs.writeFileSync(path.join(destino, arquivo), bytes);
+        fs.writeFileSync(path.join(destino, `${tema}.json`), JSON.stringify({ tema, url, sha256: sha, arquivo, bytes: bytes.length, versao: fonte.versao, commit: process.env.GITHUB_SHA, run: process.env.GITHUB_RUN_ID }, null, 2) + "\n");
+      }
     }, 120000);
   }
 });
