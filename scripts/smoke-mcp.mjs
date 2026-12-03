@@ -121,6 +121,25 @@ function rpcStdio(method, params, isNotification = false) {
 }
 
 const rpc = STDIO ? rpcStdio : rpcHttp;
+
+// Only fixed smoke inputs and bounded public tool error text are logged.
+async function callTool(name, args, { expectedError = false } = {}) {
+  const start = Date.now();
+  try {
+    const result = await rpc("tools/call", { name, arguments: args });
+    const elapsed_ms = Date.now() - start;
+    if (result?.isError && !expectedError) {
+      const detail = (result.content ?? []).filter((item) => item.type === "text").map((item) => item.text).join(" ").replace(/\s+/g, " ").slice(0, 1200);
+      console.error(JSON.stringify({ event: "smoke_tool_error", name, args, elapsed_ms, detail }));
+    } else {
+      console.log(JSON.stringify({ event: "smoke_tool_result", name, args, elapsed_ms, isError: Boolean(result?.isError), expectedError }));
+    }
+    return result;
+  } catch (error) {
+    console.error(JSON.stringify({ event: "smoke_rpc_error", name, args, elapsed_ms: Date.now() - start, error: String(error).slice(0, 1200), cause: error?.cause?.code ?? null }));
+    throw error;
+  }
+}
 if (STDIO) startStdio();
 
 function fail(msg) {
@@ -237,10 +256,7 @@ if (semTitle.length > 0) fail(`tools sem title: ${semTitle.map((t) => t.name).jo
 console.log(`titles: ok nas ${tools.length}`);
 
 // 1) Tool simples + bloco de proveniência (contrato v1.1, três canais)
-const estados = await rpc("tools/call", {
-  name: "ibge_estados",
-  arguments: { regiao: "SE" },
-});
+const estados = await callTool("ibge_estados", { regiao: "SE" });
 if (estados.isError) fail("ibge_estados retornou erro");
 console.log("\nibge_estados SE: ok,", Object.keys(estados.structuredContent ?? {}));
 
@@ -263,10 +279,7 @@ if (!metaProv) fail("espelho de proveniência ausente em _meta");
 console.log("provenance: ok (structuredContent + rodapé + _meta) |", prov.source);
 
 // 2) D2 — distribuição + top/bottom (população por UF)
-const stats = await rpc("tools/call", {
-  name: "ibge_sidra",
-  arguments: { tabela: "6579", nivel_territorial: "3", estatisticas: true, topN: 3 },
-});
+const stats = await callTool("ibge_sidra", { tabela: "6579", nivel_territorial: "3", estatisticas: true, topN: 3 });
 if (stats.isError) fail("ibge_sidra estatisticas=true retornou erro");
 const bloco = stats.structuredContent?.estatisticas;
 if (!bloco?.distribuicao) fail("bloco estatisticas.distribuicao ausente");
@@ -275,10 +288,7 @@ console.log("\nibge_sidra estatisticas: n =", bloco.distribuicao.n, "| top[0] ="
 if (stats.structuredContent.registros.length !== 0) fail("registros deveriam vir vazios no modo estatísticas");
 
 // Paginação SIDRA — solicitar página posterior ao total NÃO pode repetir registros.
-const foraDaFaixa = await rpc("tools/call", {
-  name: "ibge_sidra",
-  arguments: { tabela: "9514", nivel_territorial: "6", localidades: "3509502", periodos: "2022", pagina: 2 },
-});
+const foraDaFaixa = await callTool("ibge_sidra", { tabela: "9514", nivel_territorial: "6", localidades: "3509502", periodos: "2022", pagina: 2 });
 if (foraDaFaixa.isError) fail("ibge_sidra com pagina=2 gerou erro inesperado");
 const pagSidra = foraDaFaixa.structuredContent?.paginacao;
 if (pagSidra?.pagina !== 2 || pagSidra?.totalPaginas !== 1 ||
@@ -288,27 +298,21 @@ if (pagSidra?.pagina !== 2 || pagSidra?.totalPaginas !== 1 ||
 console.log("pagina SIDRA fora do intervalo: ok (pagina=2, zero registros)");
 
 // 3) D2 — agrupado
-const agrupado = await rpc("tools/call", {
-  name: "ibge_censo",
-  arguments: { ano: "2022", tema: "populacao", nivel_territorial: "3", estatisticas: true, agruparPor: "Unidade da Federação" },
-});
+const agrupado = await callTool("ibge_censo", { ano: "2022", tema: "populacao", nivel_territorial: "3", estatisticas: true, agruparPor: "Unidade da Federação" });
 if (agrupado.isError) fail("ibge_censo agrupado retornou erro");
 const blocoG = agrupado.structuredContent?.estatisticas;
 if (!blocoG?.grupos?.length) fail("bloco agrupado sem grupos");
 console.log("ibge_censo agrupado: totalGrupos =", blocoG.totalGrupos, "| grupos[0] =", blocoG.grupos[0].grupo);
 
 // 4) Erro pedagógico — coluna de agrupamento inexistente
-const erro = await rpc("tools/call", {
-  name: "ibge_sidra",
-  arguments: { tabela: "6579", estatisticas: true, agruparPor: "ColunaInexistente" },
-});
+const erro = await callTool("ibge_sidra", { tabela: "6579", estatisticas: true, agruparPor: "ColunaInexistente" }, { expectedError: true });
 if (!erro.isError) fail("agruparPor inválido deveria retornar isError");
 console.log("agruparPor inválido → isError: true |", erro.content[0].text.slice(0, 80));
 
 // 5) Contrato Deep Research do ChatGPT: search → fetch. A primeira busca
 // constrói o índice (dois GETs + ranking) — no Worker é também a prova de
 // que o custo de CPU cabe no limite por requisição.
-const busca = await rpc("tools/call", { name: "search", arguments: { query: "população residente estimada" } });
+const busca = await callTool("search", { query: "população residente estimada" });
 if (busca.isError) fail(`search retornou erro: ${busca.content?.[0]?.text?.slice(0, 200)}`);
 if (busca.content?.length !== 1) fail(`search: content deveria ter 1 bloco, veio ${busca.content?.length}`);
 const objetoBusca = JSON.parse(busca.content[0].text);
@@ -323,7 +327,7 @@ const primeiro = objetoBusca.results[0];
 if (!primeiro.id || !primeiro.title || !primeiro.url) fail(`search: resultado fora do contrato: ${JSON.stringify(primeiro)}`);
 console.log(`search: ${objetoBusca.results.length} resultados | [0] = ${primeiro.id} — ${primeiro.title}`);
 
-const doc = await rpc("tools/call", { name: "fetch", arguments: { id: primeiro.id } });
+const doc = await callTool("fetch", { id: primeiro.id });
 if (doc.isError) fail(`fetch retornou erro: ${doc.content?.[0]?.text?.slice(0, 200)}`);
 const objetoDoc = JSON.parse(doc.content[0].text);
 for (const chave of ["id", "title", "text", "url"]) {
