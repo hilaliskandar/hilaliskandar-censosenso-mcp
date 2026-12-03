@@ -10,7 +10,8 @@ import hashlib
 import io
 import json
 import struct
-import urllib.request
+import argparse
+from recuperar_espelho_geoftp import recover
 import zipfile
 from pathlib import Path
 
@@ -18,12 +19,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFESTO = ROOT / "scripts" / "fontes_recortes_ibge.json"
 DESTINO = ROOT / "src" / "data" / "recortes" / "biomas.json"
 MODULO_TS = ROOT / "src" / "data" / "recortes-gerados.ts"
-
-
-def baixar(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "ibge-br-mcp-lab/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        return resp.read()
 
 
 def decodificar(b: bytes, encoding: str = "utf-8") -> str:
@@ -83,7 +78,11 @@ def escrever_modulo_ts() -> None:
 def main() -> int:
     manifesto = json.loads(MANIFESTO.read_text(encoding="utf-8"))
     fonte = manifesto["fontes"]["biomas"]
-    dados = baixar(fonte["url"])
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--source", choices=["auto", "primary", "mirror"], default="auto")
+    args = parser.parse_args()
+    dados, evidencia = recover("biomas", mode=args.source)
+    print(json.dumps(evidencia, ensure_ascii=False))
 
     with zipfile.ZipFile(io.BytesIO(dados)) as z:
         base = fonte["camada_base"]

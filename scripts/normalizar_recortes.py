@@ -18,7 +18,8 @@ import sys
 from pathlib import Path
 
 # Reutiliza o leitor ODS stdlib e o manifesto já auditados.
-from inspecionar_fontes_recortes import baixar, carregar_fontes, ler_ods
+from inspecionar_fontes_recortes import carregar_fontes, ler_ods
+from recuperar_espelho_geoftp import recover
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINO = ROOT / "src" / "data" / "recortes"
@@ -195,6 +196,7 @@ def main() -> int:
     fontes = {tema: fonte for tema, fonte in fontes.items() if fonte.get("snapshot_pronto") is True}
     parser = argparse.ArgumentParser()
     parser.add_argument("temas", nargs="*", choices=sorted(fontes))
+    parser.add_argument("--source", choices=["auto", "primary", "mirror"], default="auto")
     args = parser.parse_args()
     temas = args.temas or sorted(fontes)
 
@@ -204,7 +206,8 @@ def main() -> int:
     for tema in temas:
         try:
             fonte = fontes[tema]
-            dados = baixar(fonte["url"])
+            dados, evidencia = recover(tema, mode=args.source)
+            print(json.dumps(evidencia, ensure_ascii=False))
             snapshot = normalizar(tema, fonte, dados)
             snapshots.append(snapshot)
             caminho = DESTINO / f"{tema}.json"
