@@ -1,0 +1,67 @@
+name: Publish verified IBGE source mirror
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: Successful GeoFTP workflow run ID
+        required: true
+        type: string
+      source_attempt:
+        description: Successful GeoFTP run attempt
+        required: true
+        type: string
+        default: "1"
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: ibge-source-mirror-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN: ${{ inputs.source_run }}
+      SOURCE_ATTEMPT: ${{ inputs.source_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source execution
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ && "$SOURCE_ATTEMPT" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/attempts/$SOURCE_ATTEMPT" > source-run.json
+          python - <<'PY'
+          import json, os
+          r=json.load(open("source-run.json"))
+          assert r["conclusion"]=="success"
+          assert r["path"].split("@")[0]==".github/workflows/integration-geoftp.yml"
+          assert r["head_repository"]["full_name"]==os.environ["GITHUB_REPOSITORY"]
+          assert r["run_attempt"]==int(os.environ["SOURCE_ATTEMPT"])
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: ibge-geoftp-integration-${{ inputs.source_run }}-${{ inputs.source_attempt }}
+          run-id: ${{ inputs.source_run }}
+          github-token: ${{ github.token }}
+          path: recovered
+      - name: Verify and stage all originals
+        run: python scripts/validar_espelho_geoftp.py recovered/verified mirror
+      - name: Publish immutable data release
+        run: |
+          set -euo pipefail
+          tag="ibge-fontes-$(sha256sum mirror/manifest.json | cut -c1-16)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists: $tag; refusing overwrite"
+            exit 1
+          fi
+          gh release create "$tag" mirror/* --target "$GITHUB_SHA" --title "IBGE - arquivos oficiais verificados ($tag)" --notes "Espelho de fontes publicas do IBGE, separado das releases de software. Veja manifest.json para proveniencia e SHA-256. Nao implica atualidade de vintage." --latest=false --prerelease
