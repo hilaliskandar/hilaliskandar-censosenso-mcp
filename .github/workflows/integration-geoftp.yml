@@ -26,6 +26,7 @@ jobs:
       - name: Execute integration cases sequentially
         run: |
           mkdir -p artifacts/geoftp
+          export GEOFTP_VERIFIED_DIR="$PWD/artifacts/geoftp/verified"
           npm test -- tests/fontes-recortes-contract.integration.test.ts --maxWorkers=1 --no-file-parallelism --reporter=default --reporter=json --outputFile=artifacts/geoftp/results.json
       - name: Preserve evidence
         if: always()
