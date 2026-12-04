@@ -61,6 +61,7 @@ function request({ method = "GET", hostHeader, origin, body }) {
         }));
       },
     );
+    req.setTimeout(15000, () => req.destroy(new Error("HTTP security request timeout")));
     req.on("error", reject);
     if (body !== undefined) req.write(body);
     req.end();
@@ -70,7 +71,7 @@ function request({ method = "GET", hostHeader, origin, body }) {
 async function waitForHealth() {
   for (let i = 0; i < 60; i += 1) {
     try {
-      const res = await fetch(`${BASE}/health`);
+      const res = await fetch(`${BASE}/health`, { signal: AbortSignal.timeout(2000) });
       if (res.status === 200) return;
     } catch {}
     await sleep(1000);
@@ -140,7 +141,7 @@ try {
     origin: "https://attacker.example",
     body: initialize,
   });
-  if (evilOrigin.status < 400) {
+  if (evilOrigin.status !== 403) {
     throw new Error(`Origin arbitraria deveria ser rejeitada; recebido ${evilOrigin.status}`);
   }
   console.log(`EVIL ORIGIN REJECTED ${evilOrigin.status}`);
@@ -154,7 +155,7 @@ try {
     hostHeader: "127.0.0.1:8787",
     origin: "https://attacker.example",
   });
-  if (preflight.status < 400) {
+  if (preflight.status !== 403) {
     throw new Error(`Preflight de Origin arbitraria deveria ser rejeitado; recebido ${preflight.status}`);
   }
   console.log(`EVIL ORIGIN PREFLIGHT REJECTED ${preflight.status}`);
