@@ -1,0 +1,7143 @@
+{
+  "fonte_url": "https://www.gov.br/sudene/pt-br/acesso-a-informacao/legislacao/hierarquia/resolucoes-conselho-deliberativo/resolucao-condel-sudene-no-150-de-13-de-dezembro-de-2021",
+  "ato": "Resolução CONDEL/SUDENE 150/2021",
+  "extracao": "2026-12-03",
+  "metodo": "Crawl2AI markdown raw; linhas geocodigo|UF|municipio",
+  "registros": [
+    {
+      "codigo": "2700102",
+      "uf": "AL",
+      "nome": "ÁGUA BRANCA"
+    },
+    {
+      "codigo": "2703106",
+      "uf": "AL",
+      "nome": "IGACI"
+    },
+    {
+      "codigo": "2703304",
+      "uf": "AL",
+      "nome": "INHAPI"
+    },
+    {
+      "codigo": "2708006",
+      "uf": "AL",
+      "nome": "SANTANA DO IPANEMA"
+    },
+    {
+      "codigo": "2703403",
+      "uf": "AL",
+      "nome": "JACARÉ DOS HOMENS"
+    },
+    {
+      "codigo": "2703700",
+      "uf": "AL",
+      "nome": "JARAMATAIA"
+    },
+    {
+      "codigo": "2708204",
+      "uf": "AL",
+      "nome": "SÃO BRÁS"
+    },
+    {
+      "codigo": "2700706",
+      "uf": "AL",
+      "nome": "BATALHA"
+    },
+    {
+      "codigo": "2700904",
+      "uf": "AL",
+      "nome": "BELO MONTE"
+    },
+    {
+      "codigo": "2708402",
+      "uf": "AL",
+      "nome": "SÃO JOSÉ DA TAPERA"
+    },
+    {
+      "codigo": "2704401",
+      "uf": "AL",
+      "nome": "MAJOR ISIDORO"
+    },
+    {
+      "codigo": "2701209",
+      "uf": "AL",
+      "nome": "CACIMBINHAS"
+    },
+    {
+      "codigo": "2708956",
+      "uf": "AL",
+      "nome": "SENADOR RUI PALMEIRA"
+    },
+    {
+      "codigo": "2704609",
+      "uf": "AL",
+      "nome": "MARAVILHA"
+    },
+    {
+      "codigo": "2705002",
+      "uf": "AL",
+      "nome": "MATA GRANDE"
+    },
+    {
+      "codigo": "2701506",
+      "uf": "AL",
+      "nome": "CAMPO GRANDE"
+    },
+    {
+      "codigo": "2701605",
+      "uf": "AL",
+      "nome": "CANAPI"
+    },
+    {
+      "codigo": "2705309",
+      "uf": "AL",
+      "nome": "MINADOR DO NEGRÃO"
+    },
+    {
+      "codigo": "2705408",
+      "uf": "AL",
+      "nome": "MONTEIRÓPOLIS"
+    },
+    {
+      "codigo": "2701803",
+      "uf": "AL",
+      "nome": "CARNEIROS"
+    },
+    {
+      "codigo": "2709202",
+      "uf": "AL",
+      "nome": "TRAIPU"
+    },
+    {
+      "codigo": "2705705",
+      "uf": "AL",
+      "nome": "OLHO D'ÁGUA DAS FLORES"
+    },
+    {
+      "codigo": "2705804",
+      "uf": "AL",
+      "nome": "OLHO D'ÁGUA DO CASADO"
+    },
+    {
+      "codigo": "2705903",
+      "uf": "AL",
+      "nome": "OLHO D'ÁGUA GRANDE"
+    },
+    {
+      "codigo": "2706000",
+      "uf": "AL",
+      "nome": "OLIVENÇA"
+    },
+    {
+      "codigo": "2706109",
+      "uf": "AL",
+      "nome": "OURO BRANCO"
+    },
+    {
+      "codigo": "2702355",
+      "uf": "AL",
+      "nome": "CRAÍBAS"
+    },
+    {
+      "codigo": "2706208",
+      "uf": "AL",
+      "nome": "PALESTINA"
+    },
+    {
+      "codigo": "2706307",
+      "uf": "AL",
+      "nome": "PALMEIRA DOS ÍNDIOS"
+    },
+    {
+      "codigo": "2706406",
+      "uf": "AL",
+      "nome": "PÃO DE AÇÚCAR"
+    },
+    {
+      "codigo": "2702405",
+      "uf": "AL",
+      "nome": "DELMIRO GOUVEIA"
+    },
+    {
+      "codigo": "2706422",
+      "uf": "AL",
+      "nome": "PARICONHA"
+    },
+    {
+      "codigo": "2702504",
+      "uf": "AL",
+      "nome": "DOIS RIACHOS"
+    },
+    {
+      "codigo": "2702553",
+      "uf": "AL",
+      "nome": "ESTRELA DE ALAGOAS"
+    },
+    {
+      "codigo": "2707107",
+      "uf": "AL",
+      "nome": "PIRANHAS"
+    },
+    {
+      "codigo": "2707206",
+      "uf": "AL",
+      "nome": "POÇO DAS TRINCHEIRAS"
+    },
+    {
+      "codigo": "2702900",
+      "uf": "AL",
+      "nome": "GIRAU DO PONCIANO"
+    },
+    {
+      "codigo": "2707503",
+      "uf": "AL",
+      "nome": "PORTO REAL DO COLÉGIO"
+    },
+    {
+      "codigo": "2911857",
+      "uf": "BA",
+      "nome": "HELIÓPOLIS"
+    },
+    {
+      "codigo": "2900108",
+      "uf": "BA",
+      "nome": "ABAÍRA"
+    },
+    {
+      "codigo": "2900207",
+      "uf": "BA",
+      "nome": "ABARÉ"
+    },
+    {
+      "codigo": "2926004",
+      "uf": "BA",
+      "nome": "REMANSO"
+    },
+    {
+      "codigo": "2911907",
+      "uf": "BA",
+      "nome": "IAÇU"
+    },
+    {
+      "codigo": "2926103",
+      "uf": "BA",
+      "nome": "RETIROLÂNDIA"
+    },
+    {
+      "codigo": "2900355",
+      "uf": "BA",
+      "nome": "ADUSTINA"
+    },
+    {
+      "codigo": "2926202",
+      "uf": "BA",
+      "nome": "RIACHÃO DAS NEVES"
+    },
+    {
+      "codigo": "2926301",
+      "uf": "BA",
+      "nome": "RIACHÃO DO JACUÍPE"
+    },
+    {
+      "codigo": "2912004",
+      "uf": "BA",
+      "nome": "IBIASSUCÊ"
+    },
+    {
+      "codigo": "2912202",
+      "uf": "BA",
+      "nome": "IBICOARA"
+    },
+    {
+      "codigo": "2926400",
+      "uf": "BA",
+      "nome": "RIACHO DE SANTANA"
+    },
+    {
+      "codigo": "2912400",
+      "uf": "BA",
+      "nome": "IBIPEBA"
+    },
+    {
+      "codigo": "2912509",
+      "uf": "BA",
+      "nome": "IBIPITANGA"
+    },
+    {
+      "codigo": "2912608",
+      "uf": "BA",
+      "nome": "IBIQUERA"
+    },
+    {
+      "codigo": "2900405",
+      "uf": "BA",
+      "nome": "ÁGUA FRIA"
+    },
+    {
+      "codigo": "2926509",
+      "uf": "BA",
+      "nome": "RIBEIRA DO AMPARO"
+    },
+    {
+      "codigo": "2926608",
+      "uf": "BA",
+      "nome": "RIBEIRA DO POMBAL"
+    },
+    {
+      "codigo": "2913002",
+      "uf": "BA",
+      "nome": "IBITIARA"
+    },
+    {
+      "codigo": "2926657",
+      "uf": "BA",
+      "nome": "RIBEIRÃO DO LARGO"
+    },
+    {
+      "codigo": "2913101",
+      "uf": "BA",
+      "nome": "IBITITÁ"
+    },
+    {
+      "codigo": "2913200",
+      "uf": "BA",
+      "nome": "IBOTIRAMA"
+    },
+    {
+      "codigo": "2913309",
+      "uf": "BA",
+      "nome": "ICHU"
+    },
+    {
+      "codigo": "2913408",
+      "uf": "BA",
+      "nome": "IGAPORÃ"
+    },
+    {
+      "codigo": "2926707",
+      "uf": "BA",
+      "nome": "RIO DE CONTAS"
+    },
+    {
+      "codigo": "2926806",
+      "uf": "BA",
+      "nome": "RIO DO ANTÔNIO"
+    },
+    {
+      "codigo": "2926905",
+      "uf": "BA",
+      "nome": "RIO DO PIRES"
+    },
+    {
+      "codigo": "2913705",
+      "uf": "BA",
+      "nome": "INHAMBUPE"
+    },
+    {
+      "codigo": "2927101",
+      "uf": "BA",
+      "nome": "RODELAS"
+    },
+    {
+      "codigo": "2913804",
+      "uf": "BA",
+      "nome": "IPECAETÁ"
+    },
+    {
+      "codigo": "2914000",
+      "uf": "BA",
+      "nome": "IPIRÁ"
+    },
+    {
+      "codigo": "2927200",
+      "uf": "BA",
+      "nome": "RUY BARBOSA"
+    },
+    {
+      "codigo": "2901007",
+      "uf": "BA",
+      "nome": "AMARGOSA"
+    },
+    {
+      "codigo": "2901155",
+      "uf": "BA",
+      "nome": "AMÉRICA DOURADA"
+    },
+    {
+      "codigo": "2914109",
+      "uf": "BA",
+      "nome": "IPUPIARA"
+    },
+    {
+      "codigo": "2914208",
+      "uf": "BA",
+      "nome": "IRAJUBA"
+    },
+    {
+      "codigo": "2901205",
+      "uf": "BA",
+      "nome": "ANAGÉ"
+    },
+    {
+      "codigo": "2914307",
+      "uf": "BA",
+      "nome": "IRAMAIA"
+    },
+    {
+      "codigo": "2914406",
+      "uf": "BA",
+      "nome": "IRAQUARA"
+    },
+    {
+      "codigo": "2914505",
+      "uf": "BA",
+      "nome": "IRARÁ"
+    },
+    {
+      "codigo": "2914604",
+      "uf": "BA",
+      "nome": "IRECÊ"
+    },
+    {
+      "codigo": "2901304",
+      "uf": "BA",
+      "nome": "ANDARAÍ"
+    },
+    {
+      "codigo": "2901353",
+      "uf": "BA",
+      "nome": "ANDORINHA"
+    },
+    {
+      "codigo": "2914703",
+      "uf": "BA",
+      "nome": "ITABERABA"
+    },
+    {
+      "codigo": "2901403",
+      "uf": "BA",
+      "nome": "ANGICAL"
+    },
+    {
+      "codigo": "2901502",
+      "uf": "BA",
+      "nome": "ANGUERA"
+    },
+    {
+      "codigo": "2927507",
+      "uf": "BA",
+      "nome": "SANTA BÁRBARA"
+    },
+    {
+      "codigo": "2915007",
+      "uf": "BA",
+      "nome": "ITAETÉ"
+    },
+    {
+      "codigo": "2915106",
+      "uf": "BA",
+      "nome": "ITAGI"
+    },
+    {
+      "codigo": "2901601",
+      "uf": "BA",
+      "nome": "ANTAS"
+    },
+    {
+      "codigo": "2927606",
+      "uf": "BA",
+      "nome": "SANTA BRÍGIDA"
+    },
+    {
+      "codigo": "2915353",
+      "uf": "BA",
+      "nome": "ITAGUAÇU DA BAHIA"
+    },
+    {
+      "codigo": "2901700",
+      "uf": "BA",
+      "nome": "ANTÔNIO CARDOSO"
+    },
+    {
+      "codigo": "2901809",
+      "uf": "BA",
+      "nome": "ANTÔNIO GONÇALVES"
+    },
+    {
+      "codigo": "2915809",
+      "uf": "BA",
+      "nome": "ITAMBÉ"
+    },
+    {
+      "codigo": "2902005",
+      "uf": "BA",
+      "nome": "ARACATU"
+    },
+    {
+      "codigo": "2902104",
+      "uf": "BA",
+      "nome": "ARACI"
+    },
+    {
+      "codigo": "2927903",
+      "uf": "BA",
+      "nome": "SANTA INÊS"
+    },
+    {
+      "codigo": "2916401",
+      "uf": "BA",
+      "nome": "ITAPETINGA"
+    },
+    {
+      "codigo": "2916500",
+      "uf": "BA",
+      "nome": "ITAPICURU"
+    },
+    {
+      "codigo": "2928109",
+      "uf": "BA",
+      "nome": "SANTA MARIA DA VITÓRIA"
+    },
+    {
+      "codigo": "2916708",
+      "uf": "BA",
+      "nome": "ITAQUARA"
+    },
+    {
+      "codigo": "2928406",
+      "uf": "BA",
+      "nome": "SANTA RITA DE CÁSSIA"
+    },
+    {
+      "codigo": "2916856",
+      "uf": "BA",
+      "nome": "ITATIM"
+    },
+    {
+      "codigo": "2916906",
+      "uf": "BA",
+      "nome": "ITIRUÇU"
+    },
+    {
+      "codigo": "2928505",
+      "uf": "BA",
+      "nome": "SANTA TEREZINHA"
+    },
+    {
+      "codigo": "2917003",
+      "uf": "BA",
+      "nome": "ITIÚBA"
+    },
+    {
+      "codigo": "2917201",
+      "uf": "BA",
+      "nome": "ITUAÇU"
+    },
+    {
+      "codigo": "2928000",
+      "uf": "BA",
+      "nome": "SANTALUZ"
+    },
+    {
+      "codigo": "2928208",
+      "uf": "BA",
+      "nome": "SANTANA"
+    },
+    {
+      "codigo": "2917334",
+      "uf": "BA",
+      "nome": "IUIU"
+    },
+    {
+      "codigo": "2917359",
+      "uf": "BA",
+      "nome": "JABORANDI"
+    },
+    {
+      "codigo": "2917409",
+      "uf": "BA",
+      "nome": "JACARACI"
+    },
+    {
+      "codigo": "2928307",
+      "uf": "BA",
+      "nome": "SANTANÓPOLIS"
+    },
+    {
+      "codigo": "2917508",
+      "uf": "BA",
+      "nome": "JACOBINA"
+    },
+    {
+      "codigo": "2917607",
+      "uf": "BA",
+      "nome": "JAGUAQUARA"
+    },
+    {
+      "codigo": "2917706",
+      "uf": "BA",
+      "nome": "JAGUARARI"
+    },
+    {
+      "codigo": "2902500",
+      "uf": "BA",
+      "nome": "BAIANÓPOLIS"
+    },
+    {
+      "codigo": "2902609",
+      "uf": "BA",
+      "nome": "BAIXA GRANDE"
+    },
+    {
+      "codigo": "2928802",
+      "uf": "BA",
+      "nome": "SANTO ESTÊVÃO"
+    },
+    {
+      "codigo": "2902658",
+      "uf": "BA",
+      "nome": "BANZAÊ"
+    },
+    {
+      "codigo": "2902708",
+      "uf": "BA",
+      "nome": "BARRA"
+    },
+    {
+      "codigo": "2928901",
+      "uf": "BA",
+      "nome": "SÃO DESIDÉRIO"
+    },
+    {
+      "codigo": "2902807",
+      "uf": "BA",
+      "nome": "BARRA DA ESTIVA"
+    },
+    {
+      "codigo": "2928950",
+      "uf": "BA",
+      "nome": "SÃO DOMINGOS"
+    },
+    {
+      "codigo": "2918001",
+      "uf": "BA",
+      "nome": "JEQUIÉ"
+    },
+    {
+      "codigo": "2918100",
+      "uf": "BA",
+      "nome": "JEREMOABO"
+    },
+    {
+      "codigo": "2902906",
+      "uf": "BA",
+      "nome": "BARRA DO CHOÇA"
+    },
+    {
+      "codigo": "2903003",
+      "uf": "BA",
+      "nome": "BARRA DO MENDES"
+    },
+    {
+      "codigo": "2929057",
+      "uf": "BA",
+      "nome": "SÃO FÉLIX DO CORIBE"
+    },
+    {
+      "codigo": "2918308",
+      "uf": "BA",
+      "nome": "JITAÚNA"
+    },
+    {
+      "codigo": "2918357",
+      "uf": "BA",
+      "nome": "JOÃO DOURADO"
+    },
+    {
+      "codigo": "2903201",
+      "uf": "BA",
+      "nome": "BARREIRAS"
+    },
+    {
+      "codigo": "2903235",
+      "uf": "BA",
+      "nome": "BARRO ALTO"
+    },
+    {
+      "codigo": "2903276",
+      "uf": "BA",
+      "nome": "BARROCAS"
+    },
+    {
+      "codigo": "2929255",
+      "uf": "BA",
+      "nome": "SÃO GABRIEL"
+    },
+    {
+      "codigo": "2918407",
+      "uf": "BA",
+      "nome": "JUAZEIRO"
+    },
+    {
+      "codigo": "2929305",
+      "uf": "BA",
+      "nome": "SÃO GONÇALO DOS CAMPOS"
+    },
+    {
+      "codigo": "2903508",
+      "uf": "BA",
+      "nome": "BELO CAMPO"
+    },
+    {
+      "codigo": "2918506",
+      "uf": "BA",
+      "nome": "JUSSARA"
+    },
+    {
+      "codigo": "2918605",
+      "uf": "BA",
+      "nome": "JUSSIAPE"
+    },
+    {
+      "codigo": "2918704",
+      "uf": "BA",
+      "nome": "LAFAIETE COUTINHO"
+    },
+    {
+      "codigo": "2903607",
+      "uf": "BA",
+      "nome": "BIRITINGA"
+    },
+    {
+      "codigo": "2903706",
+      "uf": "BA",
+      "nome": "BOA NOVA"
+    },
+    {
+      "codigo": "2903805",
+      "uf": "BA",
+      "nome": "BOA VISTA DO TUPIM"
+    },
+    {
+      "codigo": "2918753",
+      "uf": "BA",
+      "nome": "LAGOA REAL"
+    },
+    {
+      "codigo": "2929370",
+      "uf": "BA",
+      "nome": "SÃO JOSÉ DO JACUÍPE"
+    },
+    {
+      "codigo": "2919009",
+      "uf": "BA",
+      "nome": "LAJEDINHO"
+    },
+    {
+      "codigo": "2919058",
+      "uf": "BA",
+      "nome": "LAJEDO DO TABOCAL"
+    },
+    {
+      "codigo": "2903904",
+      "uf": "BA",
+      "nome": "BOM JESUS DA LAPA"
+    },
+    {
+      "codigo": "2903953",
+      "uf": "BA",
+      "nome": "BOM JESUS DA SERRA"
+    },
+    {
+      "codigo": "2919108",
+      "uf": "BA",
+      "nome": "LAMARÃO"
+    },
+    {
+      "codigo": "2919157",
+      "uf": "BA",
+      "nome": "LAPÃO"
+    },
+    {
+      "codigo": "2919306",
+      "uf": "BA",
+      "nome": "LENÇÓIS"
+    },
+    {
+      "codigo": "2904001",
+      "uf": "BA",
+      "nome": "BONINAL"
+    },
+    {
+      "codigo": "2904050",
+      "uf": "BA",
+      "nome": "BONITO"
+    },
+    {
+      "codigo": "2919405",
+      "uf": "BA",
+      "nome": "LICÍNIO DE ALMEIDA"
+    },
+    {
+      "codigo": "2904100",
+      "uf": "BA",
+      "nome": "BOQUIRA"
+    },
+    {
+      "codigo": "2904209",
+      "uf": "BA",
+      "nome": "BOTUPORÃ"
+    },
+    {
+      "codigo": "2919504",
+      "uf": "BA",
+      "nome": "LIVRAMENTO DE NOSSA SENHORA"
+    },
+    {
+      "codigo": "2904308",
+      "uf": "BA",
+      "nome": "BREJÕES"
+    },
+    {
+      "codigo": "2919603",
+      "uf": "BA",
+      "nome": "MACAJUBA"
+    },
+    {
+      "codigo": "2904407",
+      "uf": "BA",
+      "nome": "BREJOLÂNDIA"
+    },
+    {
+      "codigo": "2919702",
+      "uf": "BA",
+      "nome": "MACARANI"
+    },
+    {
+      "codigo": "2904506",
+      "uf": "BA",
+      "nome": "BROTAS DE MACAÚBAS"
+    },
+    {
+      "codigo": "2919801",
+      "uf": "BA",
+      "nome": "MACAÚBAS"
+    },
+    {
+      "codigo": "2904605",
+      "uf": "BA",
+      "nome": "BRUMADO"
+    },
+    {
+      "codigo": "2919900",
+      "uf": "BA",
+      "nome": "MACURURÉ"
+    },
+    {
+      "codigo": "2919959",
+      "uf": "BA",
+      "nome": "MAETINGA"
+    },
+    {
+      "codigo": "2904753",
+      "uf": "BA",
+      "nome": "BURITIRAMA"
+    },
+    {
+      "codigo": "2920007",
+      "uf": "BA",
+      "nome": "MAIQUINIQUE"
+    },
+    {
+      "codigo": "2920106",
+      "uf": "BA",
+      "nome": "MAIRI"
+    },
+    {
+      "codigo": "2904803",
+      "uf": "BA",
+      "nome": "CAATIBA"
+    },
+    {
+      "codigo": "2920205",
+      "uf": "BA",
+      "nome": "MALHADA"
+    },
+    {
+      "codigo": "2920304",
+      "uf": "BA",
+      "nome": "MALHADA DE PEDRAS"
+    },
+    {
+      "codigo": "2904852",
+      "uf": "BA",
+      "nome": "CABACEIRAS DO PARAGUAÇU"
+    },
+    {
+      "codigo": "2929701",
+      "uf": "BA",
+      "nome": "SÁTIRO DIAS"
+    },
+    {
+      "codigo": "2929800",
+      "uf": "BA",
+      "nome": "SAÚDE"
+    },
+    {
+      "codigo": "2929909",
+      "uf": "BA",
+      "nome": "SEABRA"
+    },
+    {
+      "codigo": "2930006",
+      "uf": "BA",
+      "nome": "SEBASTIÃO LARANJEIRAS"
+    },
+    {
+      "codigo": "2920403",
+      "uf": "BA",
+      "nome": "MANOEL VITORINO"
+    },
+    {
+      "codigo": "2920452",
+      "uf": "BA",
+      "nome": "MANSIDÃO"
+    },
+    {
+      "codigo": "2905008",
+      "uf": "BA",
+      "nome": "CACULÉ"
+    },
+    {
+      "codigo": "2905107",
+      "uf": "BA",
+      "nome": "CAÉM"
+    },
+    {
+      "codigo": "2920502",
+      "uf": "BA",
+      "nome": "MARACÁS"
+    },
+    {
+      "codigo": "2905156",
+      "uf": "BA",
+      "nome": "CAETANOS"
+    },
+    {
+      "codigo": "2905206",
+      "uf": "BA",
+      "nome": "CAETITÉ"
+    },
+    {
+      "codigo": "2905305",
+      "uf": "BA",
+      "nome": "CAFARNAUM"
+    },
+    {
+      "codigo": "2930105",
+      "uf": "BA",
+      "nome": "SENHOR DO BONFIM"
+    },
+    {
+      "codigo": "2930204",
+      "uf": "BA",
+      "nome": "SENTO SÉ"
+    },
+    {
+      "codigo": "2920809",
+      "uf": "BA",
+      "nome": "MARCIONÍLIO SOUZA"
+    },
+    {
+      "codigo": "2930154",
+      "uf": "BA",
+      "nome": "SERRA DO RAMALHO"
+    },
+    {
+      "codigo": "2930303",
+      "uf": "BA",
+      "nome": "SERRA DOURADA"
+    },
+    {
+      "codigo": "2930402",
+      "uf": "BA",
+      "nome": "SERRA PRETA"
+    },
+    {
+      "codigo": "2905503",
+      "uf": "BA",
+      "nome": "CALDEIRÃO GRANDE"
+    },
+    {
+      "codigo": "2930501",
+      "uf": "BA",
+      "nome": "SERRINHA"
+    },
+    {
+      "codigo": "2930600",
+      "uf": "BA",
+      "nome": "SERROLÂNDIA"
+    },
+    {
+      "codigo": "2921054",
+      "uf": "BA",
+      "nome": "MATINA"
+    },
+    {
+      "codigo": "2905909",
+      "uf": "BA",
+      "nome": "CAMPO ALEGRE DE LOURDES"
+    },
+    {
+      "codigo": "2930758",
+      "uf": "BA",
+      "nome": "SÍTIO DO MATO"
+    },
+    {
+      "codigo": "2930766",
+      "uf": "BA",
+      "nome": "SÍTIO DO QUINTO"
+    },
+    {
+      "codigo": "2930774",
+      "uf": "BA",
+      "nome": "SOBRADINHO"
+    },
+    {
+      "codigo": "2906006",
+      "uf": "BA",
+      "nome": "CAMPO FORMOSO"
+    },
+    {
+      "codigo": "2930808",
+      "uf": "BA",
+      "nome": "SOUTO SOARES"
+    },
+    {
+      "codigo": "2921203",
+      "uf": "BA",
+      "nome": "MIGUEL CALMON"
+    },
+    {
+      "codigo": "2906105",
+      "uf": "BA",
+      "nome": "CANÁPOLIS"
+    },
+    {
+      "codigo": "2906204",
+      "uf": "BA",
+      "nome": "CANARANA"
+    },
+    {
+      "codigo": "2921302",
+      "uf": "BA",
+      "nome": "MILAGRES"
+    },
+    {
+      "codigo": "2930907",
+      "uf": "BA",
+      "nome": "TABOCAS DO BREJO VELHO"
+    },
+    {
+      "codigo": "2906402",
+      "uf": "BA",
+      "nome": "CANDEAL"
+    },
+    {
+      "codigo": "2906600",
+      "uf": "BA",
+      "nome": "CANDIBA"
+    },
+    {
+      "codigo": "2906709",
+      "uf": "BA",
+      "nome": "CÂNDIDO SALES"
+    },
+    {
+      "codigo": "2906808",
+      "uf": "BA",
+      "nome": "CANSANÇÃO"
+    },
+    {
+      "codigo": "2921401",
+      "uf": "BA",
+      "nome": "MIRANGABA"
+    },
+    {
+      "codigo": "2921450",
+      "uf": "BA",
+      "nome": "MIRANTE"
+    },
+    {
+      "codigo": "2931004",
+      "uf": "BA",
+      "nome": "TANHAÇU"
+    },
+    {
+      "codigo": "2931053",
+      "uf": "BA",
+      "nome": "TANQUE NOVO"
+    },
+    {
+      "codigo": "2906824",
+      "uf": "BA",
+      "nome": "CANUDOS"
+    },
+    {
+      "codigo": "2931103",
+      "uf": "BA",
+      "nome": "TANQUINHO"
+    },
+    {
+      "codigo": "2931301",
+      "uf": "BA",
+      "nome": "TAPIRAMUTÁ"
+    },
+    {
+      "codigo": "2906857",
+      "uf": "BA",
+      "nome": "CAPELA DO ALTO ALEGRE"
+    },
+    {
+      "codigo": "2906873",
+      "uf": "BA",
+      "nome": "CAPIM GROSSO"
+    },
+    {
+      "codigo": "2906899",
+      "uf": "BA",
+      "nome": "CARAÍBAS"
+    },
+    {
+      "codigo": "2931509",
+      "uf": "BA",
+      "nome": "TEOFILÂNDIA"
+    },
+    {
+      "codigo": "2921500",
+      "uf": "BA",
+      "nome": "MONTE SANTO"
+    },
+    {
+      "codigo": "2907103",
+      "uf": "BA",
+      "nome": "CARINHANHA"
+    },
+    {
+      "codigo": "2921609",
+      "uf": "BA",
+      "nome": "MORPARÁ"
+    },
+    {
+      "codigo": "2921708",
+      "uf": "BA",
+      "nome": "MORRO DO CHAPÉU"
+    },
+    {
+      "codigo": "2921807",
+      "uf": "BA",
+      "nome": "MORTUGABA"
+    },
+    {
+      "codigo": "2921906",
+      "uf": "BA",
+      "nome": "MUCUGÊ"
+    },
+    {
+      "codigo": "2907202",
+      "uf": "BA",
+      "nome": "CASA NOVA"
+    },
+    {
+      "codigo": "2922052",
+      "uf": "BA",
+      "nome": "MULUNGU DO MORRO"
+    },
+    {
+      "codigo": "2922102",
+      "uf": "BA",
+      "nome": "MUNDO NOVO"
+    },
+    {
+      "codigo": "2922250",
+      "uf": "BA",
+      "nome": "MUQUÉM DO SÃO FRANCISCO"
+    },
+    {
+      "codigo": "2931806",
+      "uf": "BA",
+      "nome": "TREMEDAL"
+    },
+    {
+      "codigo": "2907301",
+      "uf": "BA",
+      "nome": "CASTRO ALVES"
+    },
+    {
+      "codigo": "2907400",
+      "uf": "BA",
+      "nome": "CATOLÂNDIA"
+    },
+    {
+      "codigo": "2907558",
+      "uf": "BA",
+      "nome": "CATURAMA"
+    },
+    {
+      "codigo": "2931905",
+      "uf": "BA",
+      "nome": "TUCANO"
+    },
+    {
+      "codigo": "2907608",
+      "uf": "BA",
+      "nome": "CENTRAL"
+    },
+    {
+      "codigo": "2922656",
+      "uf": "BA",
+      "nome": "NORDESTINA"
+    },
+    {
+      "codigo": "2932002",
+      "uf": "BA",
+      "nome": "UAUÁ"
+    },
+    {
+      "codigo": "2932101",
+      "uf": "BA",
+      "nome": "UBAÍRA"
+    },
+    {
+      "codigo": "2922706",
+      "uf": "BA",
+      "nome": "NOVA CANAÃ"
+    },
+    {
+      "codigo": "2932408",
+      "uf": "BA",
+      "nome": "UIBAÍ"
+    },
+    {
+      "codigo": "2932457",
+      "uf": "BA",
+      "nome": "UMBURANAS"
+    },
+    {
+      "codigo": "2907707",
+      "uf": "BA",
+      "nome": "CHORROCHÓ"
+    },
+    {
+      "codigo": "2922730",
+      "uf": "BA",
+      "nome": "NOVA FÁTIMA"
+    },
+    {
+      "codigo": "2907806",
+      "uf": "BA",
+      "nome": "CÍCERO DANTAS"
+    },
+    {
+      "codigo": "2907905",
+      "uf": "BA",
+      "nome": "CIPÓ"
+    },
+    {
+      "codigo": "2932606",
+      "uf": "BA",
+      "nome": "URANDI"
+    },
+    {
+      "codigo": "2922805",
+      "uf": "BA",
+      "nome": "NOVA ITARANA"
+    },
+    {
+      "codigo": "2908101",
+      "uf": "BA",
+      "nome": "COCOS"
+    },
+    {
+      "codigo": "2932804",
+      "uf": "BA",
+      "nome": "UTINGA"
+    },
+    {
+      "codigo": "2922854",
+      "uf": "BA",
+      "nome": "NOVA REDENÇÃO"
+    },
+    {
+      "codigo": "2933000",
+      "uf": "BA",
+      "nome": "VALENTE"
+    },
+    {
+      "codigo": "2922904",
+      "uf": "BA",
+      "nome": "NOVA SOURE"
+    },
+    {
+      "codigo": "2908408",
+      "uf": "BA",
+      "nome": "CONCEIÇÃO DO COITÉ"
+    },
+    {
+      "codigo": "2933059",
+      "uf": "BA",
+      "nome": "VÁRZEA DA ROÇA"
+    },
+    {
+      "codigo": "2933109",
+      "uf": "BA",
+      "nome": "VÁRZEA DO POÇO"
+    },
+    {
+      "codigo": "2933158",
+      "uf": "BA",
+      "nome": "VÁRZEA NOVA"
+    },
+    {
+      "codigo": "2923035",
+      "uf": "BA",
+      "nome": "NOVO HORIZONTE"
+    },
+    {
+      "codigo": "2908705",
+      "uf": "BA",
+      "nome": "CONDEÚBA"
+    },
+    {
+      "codigo": "2923050",
+      "uf": "BA",
+      "nome": "NOVO TRIUNFO"
+    },
+    {
+      "codigo": "2908804",
+      "uf": "BA",
+      "nome": "CONTENDAS DO SINCORÁ"
+    },
+    {
+      "codigo": "2908903",
+      "uf": "BA",
+      "nome": "CORAÇÃO DE MARIA"
+    },
+    {
+      "codigo": "2909000",
+      "uf": "BA",
+      "nome": "CORDEIROS"
+    },
+    {
+      "codigo": "2909109",
+      "uf": "BA",
+      "nome": "CORIBE"
+    },
+    {
+      "codigo": "2923100",
+      "uf": "BA",
+      "nome": "OLINDINA"
+    },
+    {
+      "codigo": "2923209",
+      "uf": "BA",
+      "nome": "OLIVEIRA DOS BREJINHOS"
+    },
+    {
+      "codigo": "2909208",
+      "uf": "BA",
+      "nome": "CORONEL JOÃO SÁ"
+    },
+    {
+      "codigo": "2909307",
+      "uf": "BA",
+      "nome": "CORRENTINA"
+    },
+    {
+      "codigo": "2933307",
+      "uf": "BA",
+      "nome": "VITÓRIA DA CONQUISTA"
+    },
+    {
+      "codigo": "2909406",
+      "uf": "BA",
+      "nome": "COTEGIPE"
+    },
+    {
+      "codigo": "2923357",
+      "uf": "BA",
+      "nome": "OUROLÂNDIA"
+    },
+    {
+      "codigo": "2933406",
+      "uf": "BA",
+      "nome": "WAGNER"
+    },
+    {
+      "codigo": "2933455",
+      "uf": "BA",
+      "nome": "WANDERLEY"
+    },
+    {
+      "codigo": "2909505",
+      "uf": "BA",
+      "nome": "CRAVOLÂNDIA"
+    },
+    {
+      "codigo": "2909604",
+      "uf": "BA",
+      "nome": "CRISÓPOLIS"
+    },
+    {
+      "codigo": "2933604",
+      "uf": "BA",
+      "nome": "XIQUE-XIQUE"
+    },
+    {
+      "codigo": "2909703",
+      "uf": "BA",
+      "nome": "CRISTÓPOLIS"
+    },
+    {
+      "codigo": "2923407",
+      "uf": "BA",
+      "nome": "PALMAS DE MONTE ALTO"
+    },
+    {
+      "codigo": "2923506",
+      "uf": "BA",
+      "nome": "PALMEIRAS"
+    },
+    {
+      "codigo": "2909901",
+      "uf": "BA",
+      "nome": "CURAÇÁ"
+    },
+    {
+      "codigo": "2910008",
+      "uf": "BA",
+      "nome": "DÁRIO MEIRA"
+    },
+    {
+      "codigo": "2923605",
+      "uf": "BA",
+      "nome": "PARAMIRIM"
+    },
+    {
+      "codigo": "2923704",
+      "uf": "BA",
+      "nome": "PARATINGA"
+    },
+    {
+      "codigo": "2923803",
+      "uf": "BA",
+      "nome": "PARIPIRANGA"
+    },
+    {
+      "codigo": "2910107",
+      "uf": "BA",
+      "nome": "DOM BASÍLIO"
+    },
+    {
+      "codigo": "2924009",
+      "uf": "BA",
+      "nome": "PAULO AFONSO"
+    },
+    {
+      "codigo": "2924058",
+      "uf": "BA",
+      "nome": "PÉ DE SERRA"
+    },
+    {
+      "codigo": "2910305",
+      "uf": "BA",
+      "nome": "ELÍSIO MEDRADO"
+    },
+    {
+      "codigo": "2910404",
+      "uf": "BA",
+      "nome": "ENCRUZILHADA"
+    },
+    {
+      "codigo": "2924207",
+      "uf": "BA",
+      "nome": "PEDRO ALEXANDRE"
+    },
+    {
+      "codigo": "2900504",
+      "uf": "BA",
+      "nome": "ÉRICO CARDOSO"
+    },
+    {
+      "codigo": "2924306",
+      "uf": "BA",
+      "nome": "PIATÃ"
+    },
+    {
+      "codigo": "2910701",
+      "uf": "BA",
+      "nome": "EUCLIDES DA CUNHA"
+    },
+    {
+      "codigo": "2924405",
+      "uf": "BA",
+      "nome": "PILÃO ARCADO"
+    },
+    {
+      "codigo": "2924504",
+      "uf": "BA",
+      "nome": "PINDAÍ"
+    },
+    {
+      "codigo": "2924603",
+      "uf": "BA",
+      "nome": "PINDOBAÇU"
+    },
+    {
+      "codigo": "2910750",
+      "uf": "BA",
+      "nome": "FÁTIMA"
+    },
+    {
+      "codigo": "2910776",
+      "uf": "BA",
+      "nome": "FEIRA DA MATA"
+    },
+    {
+      "codigo": "2910800",
+      "uf": "BA",
+      "nome": "FEIRA DE SANTANA"
+    },
+    {
+      "codigo": "2924652",
+      "uf": "BA",
+      "nome": "PINTADAS"
+    },
+    {
+      "codigo": "2910859",
+      "uf": "BA",
+      "nome": "FILADÉLFIA"
+    },
+    {
+      "codigo": "2924702",
+      "uf": "BA",
+      "nome": "PIRIPÁ"
+    },
+    {
+      "codigo": "2924801",
+      "uf": "BA",
+      "nome": "PIRITIBA"
+    },
+    {
+      "codigo": "2911105",
+      "uf": "BA",
+      "nome": "FORMOSA DO RIO PRETO"
+    },
+    {
+      "codigo": "2924900",
+      "uf": "BA",
+      "nome": "PLANALTINO"
+    },
+    {
+      "codigo": "2925006",
+      "uf": "BA",
+      "nome": "PLANALTO"
+    },
+    {
+      "codigo": "2925105",
+      "uf": "BA",
+      "nome": "POÇÕES"
+    },
+    {
+      "codigo": "2925253",
+      "uf": "BA",
+      "nome": "PONTO NOVO"
+    },
+    {
+      "codigo": "2911253",
+      "uf": "BA",
+      "nome": "GAVIÃO"
+    },
+    {
+      "codigo": "2911303",
+      "uf": "BA",
+      "nome": "GENTIO DO OURO"
+    },
+    {
+      "codigo": "2911402",
+      "uf": "BA",
+      "nome": "GLÓRIA"
+    },
+    {
+      "codigo": "2925600",
+      "uf": "BA",
+      "nome": "PRESIDENTE DUTRA"
+    },
+    {
+      "codigo": "2925709",
+      "uf": "BA",
+      "nome": "PRESIDENTE JÂNIO QUADROS"
+    },
+    {
+      "codigo": "2911659",
+      "uf": "BA",
+      "nome": "GUAJERU"
+    },
+    {
+      "codigo": "2911709",
+      "uf": "BA",
+      "nome": "GUANAMBI"
+    },
+    {
+      "codigo": "2925808",
+      "uf": "BA",
+      "nome": "QUEIMADAS"
+    },
+    {
+      "codigo": "2925907",
+      "uf": "BA",
+      "nome": "QUIJINGUE"
+    },
+    {
+      "codigo": "2925931",
+      "uf": "BA",
+      "nome": "QUIXABEIRA"
+    },
+    {
+      "codigo": "2925956",
+      "uf": "BA",
+      "nome": "RAFAEL JAMBEIRO"
+    },
+    {
+      "codigo": "2300101",
+      "uf": "CE",
+      "nome": "ABAIARA"
+    },
+    {
+      "codigo": "2305209",
+      "uf": "CE",
+      "nome": "HIDROLÂNDIA"
+    },
+    {
+      "codigo": "2311603",
+      "uf": "CE",
+      "nome": "REDENÇÃO"
+    },
+    {
+      "codigo": "2300150",
+      "uf": "CE",
+      "nome": "ACARAPE"
+    },
+    {
+      "codigo": "2300200",
+      "uf": "CE",
+      "nome": "ACARAÚ"
+    },
+    {
+      "codigo": "2311702",
+      "uf": "CE",
+      "nome": "RERIUTABA"
+    },
+    {
+      "codigo": "2300309",
+      "uf": "CE",
+      "nome": "ACOPIARA"
+    },
+    {
+      "codigo": "2305266",
+      "uf": "CE",
+      "nome": "IBARETAMA"
+    },
+    {
+      "codigo": "2305308",
+      "uf": "CE",
+      "nome": "IBIAPINA"
+    },
+    {
+      "codigo": "2305332",
+      "uf": "CE",
+      "nome": "IBICUITINGA"
+    },
+    {
+      "codigo": "2305357",
+      "uf": "CE",
+      "nome": "ICAPUÍ"
+    },
+    {
+      "codigo": "2305407",
+      "uf": "CE",
+      "nome": "ICÓ"
+    },
+    {
+      "codigo": "2300408",
+      "uf": "CE",
+      "nome": "AIUABA"
+    },
+    {
+      "codigo": "2300507",
+      "uf": "CE",
+      "nome": "ALCÂNTARAS"
+    },
+    {
+      "codigo": "2305506",
+      "uf": "CE",
+      "nome": "IGUATU"
+    },
+    {
+      "codigo": "2300606",
+      "uf": "CE",
+      "nome": "ALTANEIRA"
+    },
+    {
+      "codigo": "2305605",
+      "uf": "CE",
+      "nome": "INDEPENDÊNCIA"
+    },
+    {
+      "codigo": "2300705",
+      "uf": "CE",
+      "nome": "ALTO SANTO"
+    },
+    {
+      "codigo": "2305654",
+      "uf": "CE",
+      "nome": "IPAPORANGA"
+    },
+    {
+      "codigo": "2305704",
+      "uf": "CE",
+      "nome": "IPAUMIRIM"
+    },
+    {
+      "codigo": "2311801",
+      "uf": "CE",
+      "nome": "RUSSAS"
+    },
+    {
+      "codigo": "2305803",
+      "uf": "CE",
+      "nome": "IPU"
+    },
+    {
+      "codigo": "2311900",
+      "uf": "CE",
+      "nome": "SABOEIRO"
+    },
+    {
+      "codigo": "2305902",
+      "uf": "CE",
+      "nome": "IPUEIRAS"
+    },
+    {
+      "codigo": "2300754",
+      "uf": "CE",
+      "nome": "AMONTADA"
+    },
+    {
+      "codigo": "2306009",
+      "uf": "CE",
+      "nome": "IRACEMA"
+    },
+    {
+      "codigo": "2311959",
+      "uf": "CE",
+      "nome": "SALITRE"
+    },
+    {
+      "codigo": "2306108",
+      "uf": "CE",
+      "nome": "IRAUÇUBA"
+    },
+    {
+      "codigo": "2300804",
+      "uf": "CE",
+      "nome": "ANTONINA DO NORTE"
+    },
+    {
+      "codigo": "2306207",
+      "uf": "CE",
+      "nome": "ITAIÇABA"
+    },
+    {
+      "codigo": "2300903",
+      "uf": "CE",
+      "nome": "APUIARÉS"
+    },
+    {
+      "codigo": "2301109",
+      "uf": "CE",
+      "nome": "ARACATI"
+    },
+    {
+      "codigo": "2301208",
+      "uf": "CE",
+      "nome": "ARACOIABA"
+    },
+    {
+      "codigo": "2306306",
+      "uf": "CE",
+      "nome": "ITAPAJÉ"
+    },
+    {
+      "codigo": "2306405",
+      "uf": "CE",
+      "nome": "ITAPIPOCA"
+    },
+    {
+      "codigo": "2306504",
+      "uf": "CE",
+      "nome": "ITAPIÚNA"
+    },
+    {
+      "codigo": "2301257",
+      "uf": "CE",
+      "nome": "ARARENDÁ"
+    },
+    {
+      "codigo": "2312205",
+      "uf": "CE",
+      "nome": "SANTA QUITÉRIA"
+    },
+    {
+      "codigo": "2301307",
+      "uf": "CE",
+      "nome": "ARARIPE"
+    },
+    {
+      "codigo": "2301406",
+      "uf": "CE",
+      "nome": "ARATUBA"
+    },
+    {
+      "codigo": "2306553",
+      "uf": "CE",
+      "nome": "ITAREMA"
+    },
+    {
+      "codigo": "2306603",
+      "uf": "CE",
+      "nome": "ITATIRA"
+    },
+    {
+      "codigo": "2301505",
+      "uf": "CE",
+      "nome": "ARNEIROZ"
+    },
+    {
+      "codigo": "2312007",
+      "uf": "CE",
+      "nome": "SANTANA DO ACARAÚ"
+    },
+    {
+      "codigo": "2312106",
+      "uf": "CE",
+      "nome": "SANTANA DO CARIRI"
+    },
+    {
+      "codigo": "2301604",
+      "uf": "CE",
+      "nome": "ASSARÉ"
+    },
+    {
+      "codigo": "2301703",
+      "uf": "CE",
+      "nome": "AURORA"
+    },
+    {
+      "codigo": "2306702",
+      "uf": "CE",
+      "nome": "JAGUARETAMA"
+    },
+    {
+      "codigo": "2306801",
+      "uf": "CE",
+      "nome": "JAGUARIBARA"
+    },
+    {
+      "codigo": "2306900",
+      "uf": "CE",
+      "nome": "JAGUARIBE"
+    },
+    {
+      "codigo": "2307007",
+      "uf": "CE",
+      "nome": "JAGUARUANA"
+    },
+    {
+      "codigo": "2301802",
+      "uf": "CE",
+      "nome": "BAIXIO"
+    },
+    {
+      "codigo": "2301851",
+      "uf": "CE",
+      "nome": "BANABUIÚ"
+    },
+    {
+      "codigo": "2312304",
+      "uf": "CE",
+      "nome": "SÃO BENEDITO"
+    },
+    {
+      "codigo": "2307106",
+      "uf": "CE",
+      "nome": "JARDIM"
+    },
+    {
+      "codigo": "2301901",
+      "uf": "CE",
+      "nome": "BARBALHA"
+    },
+    {
+      "codigo": "2307205",
+      "uf": "CE",
+      "nome": "JATI"
+    },
+    {
+      "codigo": "2301950",
+      "uf": "CE",
+      "nome": "BARREIRA"
+    },
+    {
+      "codigo": "2302008",
+      "uf": "CE",
+      "nome": "BARRO"
+    },
+    {
+      "codigo": "2302107",
+      "uf": "CE",
+      "nome": "BATURITÉ"
+    },
+    {
+      "codigo": "2312403",
+      "uf": "CE",
+      "nome": "SÃO GONÇALO DO AMARANTE"
+    },
+    {
+      "codigo": "2302206",
+      "uf": "CE",
+      "nome": "BEBERIBE"
+    },
+    {
+      "codigo": "2302305",
+      "uf": "CE",
+      "nome": "BELA CRUZ"
+    },
+    {
+      "codigo": "2307304",
+      "uf": "CE",
+      "nome": "JUAZEIRO DO NORTE"
+    },
+    {
+      "codigo": "2307403",
+      "uf": "CE",
+      "nome": "JUCÁS"
+    },
+    {
+      "codigo": "2312502",
+      "uf": "CE",
+      "nome": "SÃO JOÃO DO JAGUARIBE"
+    },
+    {
+      "codigo": "2302404",
+      "uf": "CE",
+      "nome": "BOA VIAGEM"
+    },
+    {
+      "codigo": "2307502",
+      "uf": "CE",
+      "nome": "LAVRAS DA MANGABEIRA"
+    },
+    {
+      "codigo": "2312601",
+      "uf": "CE",
+      "nome": "SÃO LUÍS DO CURU"
+    },
+    {
+      "codigo": "2307601",
+      "uf": "CE",
+      "nome": "LIMOEIRO DO NORTE"
+    },
+    {
+      "codigo": "2302503",
+      "uf": "CE",
+      "nome": "BREJO SANTO"
+    },
+    {
+      "codigo": "2307635",
+      "uf": "CE",
+      "nome": "MADALENA"
+    },
+    {
+      "codigo": "2312700",
+      "uf": "CE",
+      "nome": "SENADOR POMPEU"
+    },
+    {
+      "codigo": "2312809",
+      "uf": "CE",
+      "nome": "SENADOR SÁ"
+    },
+    {
+      "codigo": "2307700",
+      "uf": "CE",
+      "nome": "MARANGUAPE"
+    },
+    {
+      "codigo": "2307809",
+      "uf": "CE",
+      "nome": "MARCO"
+    },
+    {
+      "codigo": "2307908",
+      "uf": "CE",
+      "nome": "MARTINÓPOLE"
+    },
+    {
+      "codigo": "2302602",
+      "uf": "CE",
+      "nome": "CAMOCIM"
+    },
+    {
+      "codigo": "2308005",
+      "uf": "CE",
+      "nome": "MASSAPÊ"
+    },
+    {
+      "codigo": "2312908",
+      "uf": "CE",
+      "nome": "SOBRAL"
+    },
+    {
+      "codigo": "2313005",
+      "uf": "CE",
+      "nome": "SOLONÓPOLE"
+    },
+    {
+      "codigo": "2308104",
+      "uf": "CE",
+      "nome": "MAURITI"
+    },
+    {
+      "codigo": "2302701",
+      "uf": "CE",
+      "nome": "CAMPOS SALES"
+    },
+    {
+      "codigo": "2308203",
+      "uf": "CE",
+      "nome": "MERUOCA"
+    },
+    {
+      "codigo": "2308302",
+      "uf": "CE",
+      "nome": "MILAGRES"
+    },
+    {
+      "codigo": "2308351",
+      "uf": "CE",
+      "nome": "MILHÃ"
+    },
+    {
+      "codigo": "2313104",
+      "uf": "CE",
+      "nome": "TABULEIRO DO NORTE"
+    },
+    {
+      "codigo": "2302800",
+      "uf": "CE",
+      "nome": "CANINDÉ"
+    },
+    {
+      "codigo": "2313203",
+      "uf": "CE",
+      "nome": "TAMBORIL"
+    },
+    {
+      "codigo": "2308377",
+      "uf": "CE",
+      "nome": "MIRAÍMA"
+    },
+    {
+      "codigo": "2308401",
+      "uf": "CE",
+      "nome": "MISSÃO VELHA"
+    },
+    {
+      "codigo": "2308500",
+      "uf": "CE",
+      "nome": "MOMBAÇA"
+    },
+    {
+      "codigo": "2302909",
+      "uf": "CE",
+      "nome": "CAPISTRANO"
+    },
+    {
+      "codigo": "2313252",
+      "uf": "CE",
+      "nome": "TARRAFAS"
+    },
+    {
+      "codigo": "2308609",
+      "uf": "CE",
+      "nome": "MONSENHOR TABOSA"
+    },
+    {
+      "codigo": "2313302",
+      "uf": "CE",
+      "nome": "TAUÁ"
+    },
+    {
+      "codigo": "2313351",
+      "uf": "CE",
+      "nome": "TEJUÇUOCA"
+    },
+    {
+      "codigo": "2303006",
+      "uf": "CE",
+      "nome": "CARIDADE"
+    },
+    {
+      "codigo": "2303105",
+      "uf": "CE",
+      "nome": "CARIRÉ"
+    },
+    {
+      "codigo": "2308708",
+      "uf": "CE",
+      "nome": "MORADA NOVA"
+    },
+    {
+      "codigo": "2303204",
+      "uf": "CE",
+      "nome": "CARIRIAÇU"
+    },
+    {
+      "codigo": "2303303",
+      "uf": "CE",
+      "nome": "CARIÚS"
+    },
+    {
+      "codigo": "2308807",
+      "uf": "CE",
+      "nome": "MORAÚJO"
+    },
+    {
+      "codigo": "2313401",
+      "uf": "CE",
+      "nome": "TIANGUÁ"
+    },
+    {
+      "codigo": "2308906",
+      "uf": "CE",
+      "nome": "MORRINHOS"
+    },
+    {
+      "codigo": "2303402",
+      "uf": "CE",
+      "nome": "CARNAUBAL"
+    },
+    {
+      "codigo": "2309003",
+      "uf": "CE",
+      "nome": "MUCAMBO"
+    },
+    {
+      "codigo": "2309102",
+      "uf": "CE",
+      "nome": "MULUNGU"
+    },
+    {
+      "codigo": "2303501",
+      "uf": "CE",
+      "nome": "CASCAVEL"
+    },
+    {
+      "codigo": "2313500",
+      "uf": "CE",
+      "nome": "TRAIRI"
+    },
+    {
+      "codigo": "2303600",
+      "uf": "CE",
+      "nome": "CATARINA"
+    },
+    {
+      "codigo": "2303659",
+      "uf": "CE",
+      "nome": "CATUNDA"
+    },
+    {
+      "codigo": "2303709",
+      "uf": "CE",
+      "nome": "CAUCAIA"
+    },
+    {
+      "codigo": "2303808",
+      "uf": "CE",
+      "nome": "CEDRO"
+    },
+    {
+      "codigo": "2313559",
+      "uf": "CE",
+      "nome": "TURURU"
+    },
+    {
+      "codigo": "2313609",
+      "uf": "CE",
+      "nome": "UBAJARA"
+    },
+    {
+      "codigo": "2313708",
+      "uf": "CE",
+      "nome": "UMARI"
+    },
+    {
+      "codigo": "2303931",
+      "uf": "CE",
+      "nome": "CHORÓ"
+    },
+    {
+      "codigo": "2303956",
+      "uf": "CE",
+      "nome": "CHOROZINHO"
+    },
+    {
+      "codigo": "2313757",
+      "uf": "CE",
+      "nome": "UMIRIM"
+    },
+    {
+      "codigo": "2313807",
+      "uf": "CE",
+      "nome": "URUBURETAMA"
+    },
+    {
+      "codigo": "2313906",
+      "uf": "CE",
+      "nome": "URUOCA"
+    },
+    {
+      "codigo": "2309201",
+      "uf": "CE",
+      "nome": "NOVA OLINDA"
+    },
+    {
+      "codigo": "2309300",
+      "uf": "CE",
+      "nome": "NOVA RUSSAS"
+    },
+    {
+      "codigo": "2313955",
+      "uf": "CE",
+      "nome": "VARJOTA"
+    },
+    {
+      "codigo": "2314003",
+      "uf": "CE",
+      "nome": "VÁRZEA ALEGRE"
+    },
+    {
+      "codigo": "2309409",
+      "uf": "CE",
+      "nome": "NOVO ORIENTE"
+    },
+    {
+      "codigo": "2309458",
+      "uf": "CE",
+      "nome": "OCARA"
+    },
+    {
+      "codigo": "2304004",
+      "uf": "CE",
+      "nome": "COREAÚ"
+    },
+    {
+      "codigo": "2314102",
+      "uf": "CE",
+      "nome": "VIÇOSA DO CEARÁ"
+    },
+    {
+      "codigo": "2309508",
+      "uf": "CE",
+      "nome": "ORÓS"
+    },
+    {
+      "codigo": "2304103",
+      "uf": "CE",
+      "nome": "CRATEÚS"
+    },
+    {
+      "codigo": "2309607",
+      "uf": "CE",
+      "nome": "PACAJUS"
+    },
+    {
+      "codigo": "2304202",
+      "uf": "CE",
+      "nome": "CRATO"
+    },
+    {
+      "codigo": "2309805",
+      "uf": "CE",
+      "nome": "PACOTI"
+    },
+    {
+      "codigo": "2309904",
+      "uf": "CE",
+      "nome": "PACUJÁ"
+    },
+    {
+      "codigo": "2304236",
+      "uf": "CE",
+      "nome": "CROATÁ"
+    },
+    {
+      "codigo": "2310001",
+      "uf": "CE",
+      "nome": "PALHANO"
+    },
+    {
+      "codigo": "2304251",
+      "uf": "CE",
+      "nome": "CRUZ"
+    },
+    {
+      "codigo": "2310100",
+      "uf": "CE",
+      "nome": "PALMÁCIA"
+    },
+    {
+      "codigo": "2310308",
+      "uf": "CE",
+      "nome": "PARAMBU"
+    },
+    {
+      "codigo": "2310407",
+      "uf": "CE",
+      "nome": "PARAMOTI"
+    },
+    {
+      "codigo": "2304269",
+      "uf": "CE",
+      "nome": "DEPUTADO IRAPUAN PINHEIRO"
+    },
+    {
+      "codigo": "2310506",
+      "uf": "CE",
+      "nome": "PEDRA BRANCA"
+    },
+    {
+      "codigo": "2310605",
+      "uf": "CE",
+      "nome": "PENAFORTE"
+    },
+    {
+      "codigo": "2304277",
+      "uf": "CE",
+      "nome": "ERERÊ"
+    },
+    {
+      "codigo": "2310704",
+      "uf": "CE",
+      "nome": "PENTECOSTE"
+    },
+    {
+      "codigo": "2310803",
+      "uf": "CE",
+      "nome": "PEREIRO"
+    },
+    {
+      "codigo": "2304301",
+      "uf": "CE",
+      "nome": "FARIAS BRITO"
+    },
+    {
+      "codigo": "2310902",
+      "uf": "CE",
+      "nome": "PIQUET CARNEIRO"
+    },
+    {
+      "codigo": "2310951",
+      "uf": "CE",
+      "nome": "PIRES FERREIRA"
+    },
+    {
+      "codigo": "2304350",
+      "uf": "CE",
+      "nome": "FORQUILHA"
+    },
+    {
+      "codigo": "2304459",
+      "uf": "CE",
+      "nome": "FORTIM"
+    },
+    {
+      "codigo": "2304509",
+      "uf": "CE",
+      "nome": "FRECHEIRINHA"
+    },
+    {
+      "codigo": "2311009",
+      "uf": "CE",
+      "nome": "PORANGA"
+    },
+    {
+      "codigo": "2311108",
+      "uf": "CE",
+      "nome": "PORTEIRAS"
+    },
+    {
+      "codigo": "2304608",
+      "uf": "CE",
+      "nome": "GENERAL SAMPAIO"
+    },
+    {
+      "codigo": "2311207",
+      "uf": "CE",
+      "nome": "POTENGI"
+    },
+    {
+      "codigo": "2311231",
+      "uf": "CE",
+      "nome": "POTIRETAMA"
+    },
+    {
+      "codigo": "2304657",
+      "uf": "CE",
+      "nome": "GRAÇA"
+    },
+    {
+      "codigo": "2304707",
+      "uf": "CE",
+      "nome": "GRANJA"
+    },
+    {
+      "codigo": "2304806",
+      "uf": "CE",
+      "nome": "GRANJEIRO"
+    },
+    {
+      "codigo": "2304905",
+      "uf": "CE",
+      "nome": "GROAÍRAS"
+    },
+    {
+      "codigo": "2304954",
+      "uf": "CE",
+      "nome": "GUAIÚBA"
+    },
+    {
+      "codigo": "2305001",
+      "uf": "CE",
+      "nome": "GUARACIABA DO NORTE"
+    },
+    {
+      "codigo": "2305100",
+      "uf": "CE",
+      "nome": "GUARAMIRANGA"
+    },
+    {
+      "codigo": "2311264",
+      "uf": "CE",
+      "nome": "QUITERIANÓPOLIS"
+    },
+    {
+      "codigo": "2311306",
+      "uf": "CE",
+      "nome": "QUIXADÁ"
+    },
+    {
+      "codigo": "2311355",
+      "uf": "CE",
+      "nome": "QUIXELÔ"
+    },
+    {
+      "codigo": "2311405",
+      "uf": "CE",
+      "nome": "QUIXERAMOBIM"
+    },
+    {
+      "codigo": "2311504",
+      "uf": "CE",
+      "nome": "QUIXERÉ"
+    },
+    {
+      "codigo": "3200805",
+      "uf": "ES",
+      "nome": "BAIXO GUANDU"
+    },
+    {
+      "codigo": "3203304",
+      "uf": "ES",
+      "nome": "MANTENÓPOLIS"
+    },
+    {
+      "codigo": "3203502",
+      "uf": "ES",
+      "nome": "MONTANHA"
+    },
+    {
+      "codigo": "3202108",
+      "uf": "ES",
+      "nome": "ECOPORANGA"
+    },
+    {
+      "codigo": "3202702",
+      "uf": "ES",
+      "nome": "ITAGUAÇU"
+    },
+    {
+      "codigo": "3202900",
+      "uf": "ES",
+      "nome": "ITARANA"
+    },
+    {
+      "codigo": "2100154",
+      "uf": "MA",
+      "nome": "ÁGUA DOCE DO MARANHÃO"
+    },
+    {
+      "codigo": "2100907",
+      "uf": "MA",
+      "nome": "ARAIOSES"
+    },
+    {
+      "codigo": "2110104",
+      "uf": "MA",
+      "nome": "SANTA QUITÉRIA DO MARANHÃO"
+    },
+    {
+      "codigo": "2110237",
+      "uf": "MA",
+      "nome": "SANTANA DO MARANHÃO"
+    },
+    {
+      "codigo": "2101509",
+      "uf": "MA",
+      "nome": "BARÃO DE GRAJAÚ"
+    },
+    {
+      "codigo": "2110609",
+      "uf": "MA",
+      "nome": "SÃO BERNARDO"
+    },
+    {
+      "codigo": "2110906",
+      "uf": "MA",
+      "nome": "SÃO FRANCISCO DO MARANHÃO"
+    },
+    {
+      "codigo": "2102101",
+      "uf": "MA",
+      "nome": "BREJO"
+    },
+    {
+      "codigo": "2102200",
+      "uf": "MA",
+      "nome": "BURITI"
+    },
+    {
+      "codigo": "2106300",
+      "uf": "MA",
+      "nome": "MAGALHÃES DE ALMEIDA"
+    },
+    {
+      "codigo": "2106607",
+      "uf": "MA",
+      "nome": "MATÕES"
+    },
+    {
+      "codigo": "2106672",
+      "uf": "MA",
+      "nome": "MILAGRES DO MARANHÃO"
+    },
+    {
+      "codigo": "2112209",
+      "uf": "MA",
+      "nome": "TIMON"
+    },
+    {
+      "codigo": "2103000",
+      "uf": "MA",
+      "nome": "CAXIAS"
+    },
+    {
+      "codigo": "2112506",
+      "uf": "MA",
+      "nome": "TUTÓIA"
+    },
+    {
+      "codigo": "2107803",
+      "uf": "MA",
+      "nome": "PARNARAMA"
+    },
+    {
+      "codigo": "3129608",
+      "uf": "MG",
+      "nome": "IBIAÍ"
+    },
+    {
+      "codigo": "3154457",
+      "uf": "MG",
+      "nome": "RIACHINHO"
+    },
+    {
+      "codigo": "3154507",
+      "uf": "MG",
+      "nome": "RIACHO DOS MACHADOS"
+    },
+    {
+      "codigo": "3129657",
+      "uf": "MG",
+      "nome": "IBIRACATU"
+    },
+    {
+      "codigo": "3100906",
+      "uf": "MG",
+      "nome": "ÁGUAS FORMOSAS"
+    },
+    {
+      "codigo": "3101003",
+      "uf": "MG",
+      "nome": "ÁGUAS VERMELHAS"
+    },
+    {
+      "codigo": "3130051",
+      "uf": "MG",
+      "nome": "ICARAÍ DE MINAS"
+    },
+    {
+      "codigo": "3101706",
+      "uf": "MG",
+      "nome": "ALMENARA"
+    },
+    {
+      "codigo": "3155603",
+      "uf": "MG",
+      "nome": "RIO PARDO DE MINAS"
+    },
+    {
+      "codigo": "3130655",
+      "uf": "MG",
+      "nome": "INDAIABIRA"
+    },
+    {
+      "codigo": "3156502",
+      "uf": "MG",
+      "nome": "RUBELITA"
+    },
+    {
+      "codigo": "3157005",
+      "uf": "MG",
+      "nome": "SALINAS"
+    },
+    {
+      "codigo": "3132008",
+      "uf": "MG",
+      "nome": "ITACAMBIRA"
+    },
+    {
+      "codigo": "3132107",
+      "uf": "MG",
+      "nome": "ITACARAMBI"
+    },
+    {
+      "codigo": "3132305",
+      "uf": "MG",
+      "nome": "ITAIPÉ"
+    },
+    {
+      "codigo": "3157377",
+      "uf": "MG",
+      "nome": "SANTA CRUZ DE SALINAS"
+    },
+    {
+      "codigo": "3132701",
+      "uf": "MG",
+      "nome": "ITAMBACURI"
+    },
+    {
+      "codigo": "3157609",
+      "uf": "MG",
+      "nome": "SANTA FÉ DE MINAS"
+    },
+    {
+      "codigo": "3157658",
+      "uf": "MG",
+      "nome": "SANTA HELENA DE MINAS"
+    },
+    {
+      "codigo": "3133303",
+      "uf": "MG",
+      "nome": "ITAOBIM"
+    },
+    {
+      "codigo": "3103405",
+      "uf": "MG",
+      "nome": "ARAÇUAÍ"
+    },
+    {
+      "codigo": "3134004",
+      "uf": "MG",
+      "nome": "ITINGA"
+    },
+    {
+      "codigo": "3104502",
+      "uf": "MG",
+      "nome": "ARINOS"
+    },
+    {
+      "codigo": "3104700",
+      "uf": "MG",
+      "nome": "ATALÉIA"
+    },
+    {
+      "codigo": "3135050",
+      "uf": "MG",
+      "nome": "JAÍBA"
+    },
+    {
+      "codigo": "3135100",
+      "uf": "MG",
+      "nome": "JANAÚBA"
+    },
+    {
+      "codigo": "3160454",
+      "uf": "MG",
+      "nome": "SANTO ANTÔNIO DO RETIRO"
+    },
+    {
+      "codigo": "3135209",
+      "uf": "MG",
+      "nome": "JANUÁRIA"
+    },
+    {
+      "codigo": "3135357",
+      "uf": "MG",
+      "nome": "JAPONVAR"
+    },
+    {
+      "codigo": "3135456",
+      "uf": "MG",
+      "nome": "JENIPAPO DE MINAS"
+    },
+    {
+      "codigo": "3135605",
+      "uf": "MG",
+      "nome": "JEQUITAÍ"
+    },
+    {
+      "codigo": "3135803",
+      "uf": "MG",
+      "nome": "JEQUITINHONHA"
+    },
+    {
+      "codigo": "3136009",
+      "uf": "MG",
+      "nome": "JOAÍMA"
+    },
+    {
+      "codigo": "3161106",
+      "uf": "MG",
+      "nome": "SÃO FRANCISCO"
+    },
+    {
+      "codigo": "3136520",
+      "uf": "MG",
+      "nome": "JOSÉ GONÇALVES DE MINAS"
+    },
+    {
+      "codigo": "3136579",
+      "uf": "MG",
+      "nome": "JOSENÓPOLIS"
+    },
+    {
+      "codigo": "3162252",
+      "uf": "MG",
+      "nome": "SÃO JOÃO DA LAGOA"
+    },
+    {
+      "codigo": "3162401",
+      "uf": "MG",
+      "nome": "SÃO JOÃO DA PONTE"
+    },
+    {
+      "codigo": "3136801",
+      "uf": "MG",
+      "nome": "JURAMENTO"
+    },
+    {
+      "codigo": "3162450",
+      "uf": "MG",
+      "nome": "SÃO JOÃO DAS MISSÕES"
+    },
+    {
+      "codigo": "3106507",
+      "uf": "MG",
+      "nome": "BERILO"
+    },
+    {
+      "codigo": "3106655",
+      "uf": "MG",
+      "nome": "BERIZAL"
+    },
+    {
+      "codigo": "3136959",
+      "uf": "MG",
+      "nome": "JUVENÍLIA"
+    },
+    {
+      "codigo": "3162658",
+      "uf": "MG",
+      "nome": "SÃO JOÃO DO PACUÍ"
+    },
+    {
+      "codigo": "3106606",
+      "uf": "MG",
+      "nome": "BERTÓPOLIS"
+    },
+    {
+      "codigo": "3162708",
+      "uf": "MG",
+      "nome": "SÃO JOÃO DO PARAÍSO"
+    },
+    {
+      "codigo": "3137007",
+      "uf": "MG",
+      "nome": "LADAINHA"
+    },
+    {
+      "codigo": "3137304",
+      "uf": "MG",
+      "nome": "LAGOA DOS PATOS"
+    },
+    {
+      "codigo": "3107307",
+      "uf": "MG",
+      "nome": "BOCAIÚVA"
+    },
+    {
+      "codigo": "3138104",
+      "uf": "MG",
+      "nome": "LASSANCE"
+    },
+    {
+      "codigo": "3138351",
+      "uf": "MG",
+      "nome": "LEME DO PRADO"
+    },
+    {
+      "codigo": "3108255",
+      "uf": "MG",
+      "nome": "BONITO DE MINAS"
+    },
+    {
+      "codigo": "3108503",
+      "uf": "MG",
+      "nome": "BOTUMIRIM"
+    },
+    {
+      "codigo": "3138658",
+      "uf": "MG",
+      "nome": "LONTRA"
+    },
+    {
+      "codigo": "3108602",
+      "uf": "MG",
+      "nome": "BRASÍLIA DE MINAS"
+    },
+    {
+      "codigo": "3138682",
+      "uf": "MG",
+      "nome": "LUISLÂNDIA"
+    },
+    {
+      "codigo": "3164209",
+      "uf": "MG",
+      "nome": "SÃO ROMÃO"
+    },
+    {
+      "codigo": "3138906",
+      "uf": "MG",
+      "nome": "MACHACALIS"
+    },
+    {
+      "codigo": "3109402",
+      "uf": "MG",
+      "nome": "BURITIZEIRO"
+    },
+    {
+      "codigo": "3139201",
+      "uf": "MG",
+      "nome": "MALACACHETA"
+    },
+    {
+      "codigo": "3139250",
+      "uf": "MG",
+      "nome": "MAMONAS"
+    },
+    {
+      "codigo": "3139300",
+      "uf": "MG",
+      "nome": "MANGA"
+    },
+    {
+      "codigo": "3102704",
+      "uf": "MG",
+      "nome": "CACHOEIRA DE PAJEÚ"
+    },
+    {
+      "codigo": "3166709",
+      "uf": "MG",
+      "nome": "SERRA DOS AIMORÉS"
+    },
+    {
+      "codigo": "3166956",
+      "uf": "MG",
+      "nome": "SERRANÓPOLIS DE MINAS"
+    },
+    {
+      "codigo": "3165552",
+      "uf": "MG",
+      "nome": "SETUBINHA"
+    },
+    {
+      "codigo": "3110806",
+      "uf": "MG",
+      "nome": "CAMPANÁRIO"
+    },
+    {
+      "codigo": "3140852",
+      "uf": "MG",
+      "nome": "MATIAS CARDOSO"
+    },
+    {
+      "codigo": "3111150",
+      "uf": "MG",
+      "nome": "CAMPO AZUL"
+    },
+    {
+      "codigo": "3141009",
+      "uf": "MG",
+      "nome": "MATO VERDE"
+    },
+    {
+      "codigo": "3141405",
+      "uf": "MG",
+      "nome": "MEDINA"
+    },
+    {
+      "codigo": "3141801",
+      "uf": "MG",
+      "nome": "MINAS NOVAS"
+    },
+    {
+      "codigo": "3168002",
+      "uf": "MG",
+      "nome": "TAIOBEIRAS"
+    },
+    {
+      "codigo": "3142007",
+      "uf": "MG",
+      "nome": "MIRABELA"
+    },
+    {
+      "codigo": "3142254",
+      "uf": "MG",
+      "nome": "MIRAVÂNIA"
+    },
+    {
+      "codigo": "3112703",
+      "uf": "MG",
+      "nome": "CAPITÃO ENÉAS"
+    },
+    {
+      "codigo": "3142700",
+      "uf": "MG",
+      "nome": "MONTALVÂNIA"
+    },
+    {
+      "codigo": "3113008",
+      "uf": "MG",
+      "nome": "CARAÍ"
+    },
+    {
+      "codigo": "3142908",
+      "uf": "MG",
+      "nome": "MONTE AZUL"
+    },
+    {
+      "codigo": "3168606",
+      "uf": "MG",
+      "nome": "TEÓFILO OTONI"
+    },
+    {
+      "codigo": "3143153",
+      "uf": "MG",
+      "nome": "MONTE FORMOSO"
+    },
+    {
+      "codigo": "3143302",
+      "uf": "MG",
+      "nome": "MONTES CLAROS"
+    },
+    {
+      "codigo": "3143450",
+      "uf": "MG",
+      "nome": "MONTEZUMA"
+    },
+    {
+      "codigo": "3113701",
+      "uf": "MG",
+      "nome": "CARLOS CHAGAS"
+    },
+    {
+      "codigo": "3144300",
+      "uf": "MG",
+      "nome": "NANUQUE"
+    },
+    {
+      "codigo": "3115458",
+      "uf": "MG",
+      "nome": "CATUJI"
+    },
+    {
+      "codigo": "3115474",
+      "uf": "MG",
+      "nome": "CATUTI"
+    },
+    {
+      "codigo": "3144656",
+      "uf": "MG",
+      "nome": "NINHEIRA"
+    },
+    {
+      "codigo": "3169703",
+      "uf": "MG",
+      "nome": "TURMALINA"
+    },
+    {
+      "codigo": "3170008",
+      "uf": "MG",
+      "nome": "UBAÍ"
+    },
+    {
+      "codigo": "3116100",
+      "uf": "MG",
+      "nome": "CHAPADA DO NORTE"
+    },
+    {
+      "codigo": "3116159",
+      "uf": "MG",
+      "nome": "CHAPADA GAÚCHA"
+    },
+    {
+      "codigo": "3170305",
+      "uf": "MG",
+      "nome": "UMBURATIBA"
+    },
+    {
+      "codigo": "3170529",
+      "uf": "MG",
+      "nome": "URUCUIA"
+    },
+    {
+      "codigo": "3145059",
+      "uf": "MG",
+      "nome": "NOVA PORTEIRINHA"
+    },
+    {
+      "codigo": "3117009",
+      "uf": "MG",
+      "nome": "COMERCINHO"
+    },
+    {
+      "codigo": "3170651",
+      "uf": "MG",
+      "nome": "VARGEM GRANDE DO RIO PARDO"
+    },
+    {
+      "codigo": "3170800",
+      "uf": "MG",
+      "nome": "VÁRZEA DA PALMA"
+    },
+    {
+      "codigo": "3145307",
+      "uf": "MG",
+      "nome": "NOVO CRUZEIRO"
+    },
+    {
+      "codigo": "3170909",
+      "uf": "MG",
+      "nome": "VARZELÂNDIA"
+    },
+    {
+      "codigo": "3117836",
+      "uf": "MG",
+      "nome": "CÔNEGO MARINHO"
+    },
+    {
+      "codigo": "3145356",
+      "uf": "MG",
+      "nome": "NOVO ORIENTE DE MINAS"
+    },
+    {
+      "codigo": "3171030",
+      "uf": "MG",
+      "nome": "VERDELÂNDIA"
+    },
+    {
+      "codigo": "3145372",
+      "uf": "MG",
+      "nome": "NOVORIZONTE"
+    },
+    {
+      "codigo": "3118809",
+      "uf": "MG",
+      "nome": "CORAÇÃO DE JESUS"
+    },
+    {
+      "codigo": "3119500",
+      "uf": "MG",
+      "nome": "CORONEL MURTA"
+    },
+    {
+      "codigo": "3171600",
+      "uf": "MG",
+      "nome": "VIRGEM DA LAPA"
+    },
+    {
+      "codigo": "3146206",
+      "uf": "MG",
+      "nome": "OURO VERDE DE MINAS"
+    },
+    {
+      "codigo": "3120151",
+      "uf": "MG",
+      "nome": "CRISÓLITA"
+    },
+    {
+      "codigo": "3146255",
+      "uf": "MG",
+      "nome": "PADRE CARVALHO"
+    },
+    {
+      "codigo": "3146305",
+      "uf": "MG",
+      "nome": "PADRE PARAÍSO"
+    },
+    {
+      "codigo": "3146552",
+      "uf": "MG",
+      "nome": "PAI PEDRO"
+    },
+    {
+      "codigo": "3120300",
+      "uf": "MG",
+      "nome": "CRISTÁLIA"
+    },
+    {
+      "codigo": "3120870",
+      "uf": "MG",
+      "nome": "CURRAL DE DENTRO"
+    },
+    {
+      "codigo": "3122355",
+      "uf": "MG",
+      "nome": "DIVISA ALEGRE"
+    },
+    {
+      "codigo": "3122454",
+      "uf": "MG",
+      "nome": "DIVISÓPOLIS"
+    },
+    {
+      "codigo": "3147956",
+      "uf": "MG",
+      "nome": "PATIS"
+    },
+    {
+      "codigo": "3148509",
+      "uf": "MG",
+      "nome": "PAVÃO"
+    },
+    {
+      "codigo": "3148707",
+      "uf": "MG",
+      "nome": "PEDRA AZUL"
+    },
+    {
+      "codigo": "3149150",
+      "uf": "MG",
+      "nome": "PEDRAS DE MARIA DA CRUZ"
+    },
+    {
+      "codigo": "3124302",
+      "uf": "MG",
+      "nome": "ESPINOSA"
+    },
+    {
+      "codigo": "3150000",
+      "uf": "MG",
+      "nome": "PESCADOR"
+    },
+    {
+      "codigo": "3150570",
+      "uf": "MG",
+      "nome": "PINTÓPOLIS"
+    },
+    {
+      "codigo": "3151206",
+      "uf": "MG",
+      "nome": "PIRAPORA"
+    },
+    {
+      "codigo": "3126208",
+      "uf": "MG",
+      "nome": "FORMOSO"
+    },
+    {
+      "codigo": "3126505",
+      "uf": "MG",
+      "nome": "FRANCISCO BADARÓ"
+    },
+    {
+      "codigo": "3126703",
+      "uf": "MG",
+      "nome": "FRANCISCO SÁ"
+    },
+    {
+      "codigo": "3126752",
+      "uf": "MG",
+      "nome": "FRANCISCÓPOLIS"
+    },
+    {
+      "codigo": "3126802",
+      "uf": "MG",
+      "nome": "FREI GASPAR"
+    },
+    {
+      "codigo": "3127057",
+      "uf": "MG",
+      "nome": "FRONTEIRA DOS VALES"
+    },
+    {
+      "codigo": "3127073",
+      "uf": "MG",
+      "nome": "FRUTA DE LEITE"
+    },
+    {
+      "codigo": "3152131",
+      "uf": "MG",
+      "nome": "PONTO CHIQUE"
+    },
+    {
+      "codigo": "3152170",
+      "uf": "MG",
+      "nome": "PONTO DOS VOLANTES"
+    },
+    {
+      "codigo": "3127339",
+      "uf": "MG",
+      "nome": "GAMELEIRAS"
+    },
+    {
+      "codigo": "3152204",
+      "uf": "MG",
+      "nome": "PORTEIRINHA"
+    },
+    {
+      "codigo": "3127354",
+      "uf": "MG",
+      "nome": "GLAUCILÂNDIA"
+    },
+    {
+      "codigo": "3152402",
+      "uf": "MG",
+      "nome": "POTÉ"
+    },
+    {
+      "codigo": "3127800",
+      "uf": "MG",
+      "nome": "GRÃO MOGOL"
+    },
+    {
+      "codigo": "3128253",
+      "uf": "MG",
+      "nome": "GUARACIAMA"
+    },
+    {
+      "codigo": "3101805",
+      "uf": "MG",
+      "nome": "ALPERCATA"
+    },
+    {
+      "codigo": "3100500",
+      "uf": "MG",
+      "nome": "AÇUCENA"
+    },
+    {
+      "codigo": "3163003",
+      "uf": "MG",
+      "nome": "SÃO JOSÉ DA SAFIRA"
+    },
+    {
+      "codigo": "3118403",
+      "uf": "MG",
+      "nome": "CONSELHEIRO PENA"
+    },
+    {
+      "codigo": "3167707",
+      "uf": "MG",
+      "nome": "SOBRÁLIA"
+    },
+    {
+      "codigo": "3108800",
+      "uf": "MG",
+      "nome": "BRAÚNAS"
+    },
+    {
+      "codigo": "3127503",
+      "uf": "MG",
+      "nome": "GONZAGA"
+    },
+    {
+      "codigo": "3122470",
+      "uf": "MG",
+      "nome": "DOM BOSCO"
+    },
+    {
+      "codigo": "3102209",
+      "uf": "MG",
+      "nome": "ALVARENGA"
+    },
+    {
+      "codigo": "3144672",
+      "uf": "MG",
+      "nome": "NOVA BELÉM"
+    },
+    {
+      "codigo": "3161650",
+      "uf": "MG",
+      "nome": "SÃO GERALDO DO BAIXIO"
+    },
+    {
+      "codigo": "3157500",
+      "uf": "MG",
+      "nome": "SANTA EFIGÊNIA DE MINAS"
+    },
+    {
+      "codigo": "3127370",
+      "uf": "MG",
+      "nome": "GOIABEIRA"
+    },
+    {
+      "codigo": "3120839",
+      "uf": "MG",
+      "nome": "CUPARAQUE"
+    },
+    {
+      "codigo": "3123700",
+      "uf": "MG",
+      "nome": "ENGENHEIRO CALDAS"
+    },
+    {
+      "codigo": "3164100",
+      "uf": "MG",
+      "nome": "SÃO PEDRO DO SUAÇUÍ"
+    },
+    {
+      "codigo": "3133204",
+      "uf": "MG",
+      "nome": "ITANHOMI"
+    },
+    {
+      "codigo": "3158201",
+      "uf": "MG",
+      "nome": "SANTA MARIA DO SUAÇUÍ"
+    },
+    {
+      "codigo": "3169505",
+      "uf": "MG",
+      "nome": "TUMIRITINGA"
+    },
+    {
+      "codigo": "3162575",
+      "uf": "MG",
+      "nome": "SÃO JOÃO DA MANTENINHA"
+    },
+    {
+      "codigo": "3161601",
+      "uf": "MG",
+      "nome": "SÃO GERALDO DA PIEDADE"
+    },
+    {
+      "codigo": "3126901",
+      "uf": "MG",
+      "nome": "FREI INOCÊNCIO"
+    },
+    {
+      "codigo": "3140100",
+      "uf": "MG",
+      "nome": "MARILAC"
+    },
+    {
+      "codigo": "3144201",
+      "uf": "MG",
+      "nome": "NACIP RAYDAN"
+    },
+    {
+      "codigo": "3115706",
+      "uf": "MG",
+      "nome": "CENTRAL DE MINAS"
+    },
+    {
+      "codigo": "3122108",
+      "uf": "MG",
+      "nome": "DIVINO DAS LARANJEIRAS"
+    },
+    {
+      "codigo": "3162807",
+      "uf": "MG",
+      "nome": "SÃO JOÃO EVANGELISTA"
+    },
+    {
+      "codigo": "3113800",
+      "uf": "MG",
+      "nome": "CARMÉSIA"
+    },
+    {
+      "codigo": "3168408",
+      "uf": "MG",
+      "nome": "TARUMIRIM"
+    },
+    {
+      "codigo": "3112059",
+      "uf": "MG",
+      "nome": "CANTAGALO"
+    },
+    {
+      "codigo": "3149952",
+      "uf": "MG",
+      "nome": "PERIQUITO"
+    },
+    {
+      "codigo": "3170057",
+      "uf": "MG",
+      "nome": "UBAPORANGA"
+    },
+    {
+      "codigo": "3125804",
+      "uf": "MG",
+      "nome": "FERNANDES TOURINHO"
+    },
+    {
+      "codigo": "3165503",
+      "uf": "MG",
+      "nome": "SARDOÁ"
+    },
+    {
+      "codigo": "3144904",
+      "uf": "MG",
+      "nome": "NOVA MÓDICA"
+    },
+    {
+      "codigo": "3171501",
+      "uf": "MG",
+      "nome": "MATHIAS LOBATO"
+    },
+    {
+      "codigo": "3139607",
+      "uf": "MG",
+      "nome": "MANTENA"
+    },
+    {
+      "codigo": "3163508",
+      "uf": "MG",
+      "nome": "SÃO JOSÉ DO JACURI"
+    },
+    {
+      "codigo": "3127305",
+      "uf": "MG",
+      "nome": "GALILÉIA"
+    },
+    {
+      "codigo": "3164506",
+      "uf": "MG",
+      "nome": "SÃO SEBASTIÃO DO MARANHÃO"
+    },
+    {
+      "codigo": "3123106",
+      "uf": "MG",
+      "nome": "DORES DE GUANHÃES"
+    },
+    {
+      "codigo": "3164472",
+      "uf": "MG",
+      "nome": "SÃO SEBASTIÃO DO ANTA"
+    },
+    {
+      "codigo": "3108206",
+      "uf": "MG",
+      "nome": "BONFINÓPOLIS DE MINAS"
+    },
+    {
+      "codigo": "3122207",
+      "uf": "MG",
+      "nome": "DIVINOLÂNDIA DE MINAS"
+    },
+    {
+      "codigo": "3144003",
+      "uf": "MG",
+      "nome": "MUTUM"
+    },
+    {
+      "codigo": "3101102",
+      "uf": "MG",
+      "nome": "AIMORÉS"
+    },
+    {
+      "codigo": "3160959",
+      "uf": "MG",
+      "nome": "SÃO DOMINGOS DAS DORES"
+    },
+    {
+      "codigo": "3163300",
+      "uf": "MG",
+      "nome": "SÃO JOSÉ DO DIVINO"
+    },
+    {
+      "codigo": "3166105",
+      "uf": "MG",
+      "nome": "SENHORA DO PORTO"
+    },
+    {
+      "codigo": "3127701",
+      "uf": "MG",
+      "nome": "GOVERNADOR VALADARES"
+    },
+    {
+      "codigo": "3159506",
+      "uf": "MG",
+      "nome": "SANTA RITA DO ITUETO"
+    },
+    {
+      "codigo": "3130903",
+      "uf": "MG",
+      "nome": "INHAPIM"
+    },
+    {
+      "codigo": "3161056",
+      "uf": "MG",
+      "nome": "SÃO FÉLIX DE MINAS"
+    },
+    {
+      "codigo": "3135076",
+      "uf": "MG",
+      "nome": "JAMPRUCA"
+    },
+    {
+      "codigo": "3112653",
+      "uf": "MG",
+      "nome": "CAPITÃO ANDRADE"
+    },
+    {
+      "codigo": "3154309",
+      "uf": "MG",
+      "nome": "RESPLENDOR"
+    },
+    {
+      "codigo": "3148608",
+      "uf": "MG",
+      "nome": "PEÇANHA"
+    },
+    {
+      "codigo": "3100609",
+      "uf": "MG",
+      "nome": "ÁGUA BOA"
+    },
+    {
+      "codigo": "3141504",
+      "uf": "MG",
+      "nome": "MENDES PIMENTEL"
+    },
+    {
+      "codigo": "3171907",
+      "uf": "MG",
+      "nome": "VIRGOLÂNDIA"
+    },
+    {
+      "codigo": "3170479",
+      "uf": "MG",
+      "nome": "URUANA DE MINAS"
+    },
+    {
+      "codigo": "3134103",
+      "uf": "MG",
+      "nome": "ITUETA"
+    },
+    {
+      "codigo": "3131802",
+      "uf": "MG",
+      "nome": "ITABIRINHA"
+    },
+    {
+      "codigo": "3156809",
+      "uf": "MG",
+      "nome": "SABINÓPOLIS"
+    },
+    {
+      "codigo": "3144359",
+      "uf": "MG",
+      "nome": "NAQUE"
+    },
+    {
+      "codigo": "3171808",
+      "uf": "MG",
+      "nome": "VIRGINÓPOLIS"
+    },
+    {
+      "codigo": "3136553",
+      "uf": "MG",
+      "nome": "JOSÉ RAYDAN"
+    },
+    {
+      "codigo": "3168051",
+      "uf": "MG",
+      "nome": "TAPARUBA"
+    },
+    {
+      "codigo": "3128006",
+      "uf": "MG",
+      "nome": "GUANHÃES"
+    },
+    {
+      "codigo": "3119203",
+      "uf": "MG",
+      "nome": "COROACI"
+    },
+    {
+      "codigo": "2512705",
+      "uf": "PB",
+      "nome": "REMÍGIO"
+    },
+    {
+      "codigo": "2512747",
+      "uf": "PB",
+      "nome": "RIACHÃO"
+    },
+    {
+      "codigo": "2512754",
+      "uf": "PB",
+      "nome": "RIACHÃO DO BACAMARTE"
+    },
+    {
+      "codigo": "2506608",
+      "uf": "PB",
+      "nome": "IBIARA"
+    },
+    {
+      "codigo": "2512762",
+      "uf": "PB",
+      "nome": "RIACHÃO DO POÇO"
+    },
+    {
+      "codigo": "2512788",
+      "uf": "PB",
+      "nome": "RIACHO DE SANTO ANTÔNIO"
+    },
+    {
+      "codigo": "2512804",
+      "uf": "PB",
+      "nome": "RIACHO DOS CAVALOS"
+    },
+    {
+      "codigo": "2500106",
+      "uf": "PB",
+      "nome": "ÁGUA BRANCA"
+    },
+    {
+      "codigo": "2500205",
+      "uf": "PB",
+      "nome": "AGUIAR"
+    },
+    {
+      "codigo": "2500304",
+      "uf": "PB",
+      "nome": "ALAGOA GRANDE"
+    },
+    {
+      "codigo": "2500403",
+      "uf": "PB",
+      "nome": "ALAGOA NOVA"
+    },
+    {
+      "codigo": "2502607",
+      "uf": "PB",
+      "nome": "IGARACY"
+    },
+    {
+      "codigo": "2500502",
+      "uf": "PB",
+      "nome": "ALAGOINHA"
+    },
+    {
+      "codigo": "2500536",
+      "uf": "PB",
+      "nome": "ALCANTIL"
+    },
+    {
+      "codigo": "2500577",
+      "uf": "PB",
+      "nome": "ALGODÃO DE JANDAÍRA"
+    },
+    {
+      "codigo": "2506707",
+      "uf": "PB",
+      "nome": "IMACULADA"
+    },
+    {
+      "codigo": "2506806",
+      "uf": "PB",
+      "nome": "INGÁ"
+    },
+    {
+      "codigo": "2500734",
+      "uf": "PB",
+      "nome": "AMPARO"
+    },
+    {
+      "codigo": "2513000",
+      "uf": "PB",
+      "nome": "SALGADINHO"
+    },
+    {
+      "codigo": "2513109",
+      "uf": "PB",
+      "nome": "SALGADO DE SÃO FÉLIX"
+    },
+    {
+      "codigo": "2506905",
+      "uf": "PB",
+      "nome": "ITABAIANA"
+    },
+    {
+      "codigo": "2513158",
+      "uf": "PB",
+      "nome": "SANTA CECÍLIA"
+    },
+    {
+      "codigo": "2513208",
+      "uf": "PB",
+      "nome": "SANTA CRUZ"
+    },
+    {
+      "codigo": "2500775",
+      "uf": "PB",
+      "nome": "APARECIDA"
+    },
+    {
+      "codigo": "2500809",
+      "uf": "PB",
+      "nome": "ARAÇAGI"
+    },
+    {
+      "codigo": "2513307",
+      "uf": "PB",
+      "nome": "SANTA HELENA"
+    },
+    {
+      "codigo": "2513356",
+      "uf": "PB",
+      "nome": "SANTA INÊS"
+    },
+    {
+      "codigo": "2513406",
+      "uf": "PB",
+      "nome": "SANTA LUZIA"
+    },
+    {
+      "codigo": "2507002",
+      "uf": "PB",
+      "nome": "ITAPORANGA"
+    },
+    {
+      "codigo": "2500908",
+      "uf": "PB",
+      "nome": "ARARA"
+    },
+    {
+      "codigo": "2501005",
+      "uf": "PB",
+      "nome": "ARARUNA"
+    },
+    {
+      "codigo": "2507200",
+      "uf": "PB",
+      "nome": "ITATUBA"
+    },
+    {
+      "codigo": "2501104",
+      "uf": "PB",
+      "nome": "AREIA"
+    },
+    {
+      "codigo": "2501153",
+      "uf": "PB",
+      "nome": "AREIA DE BARAÚNAS"
+    },
+    {
+      "codigo": "2501203",
+      "uf": "PB",
+      "nome": "AREIAL"
+    },
+    {
+      "codigo": "2513802",
+      "uf": "PB",
+      "nome": "SANTA TERESINHA"
+    },
+    {
+      "codigo": "2501302",
+      "uf": "PB",
+      "nome": "AROEIRAS"
+    },
+    {
+      "codigo": "2513505",
+      "uf": "PB",
+      "nome": "SANTANA DE MANGUEIRA"
+    },
+    {
+      "codigo": "2501351",
+      "uf": "PB",
+      "nome": "ASSUNÇÃO"
+    },
+    {
+      "codigo": "2513604",
+      "uf": "PB",
+      "nome": "SANTANA DOS GARROTES"
+    },
+    {
+      "codigo": "2513851",
+      "uf": "PB",
+      "nome": "SANTO ANDRÉ"
+    },
+    {
+      "codigo": "2501500",
+      "uf": "PB",
+      "nome": "BANANEIRAS"
+    },
+    {
+      "codigo": "2513927",
+      "uf": "PB",
+      "nome": "SÃO BENTINHO"
+    },
+    {
+      "codigo": "2513901",
+      "uf": "PB",
+      "nome": "SÃO BENTO"
+    },
+    {
+      "codigo": "2501534",
+      "uf": "PB",
+      "nome": "BARAÚNA"
+    },
+    {
+      "codigo": "2513968",
+      "uf": "PB",
+      "nome": "SÃO DOMINGOS"
+    },
+    {
+      "codigo": "2501609",
+      "uf": "PB",
+      "nome": "BARRA DE SANTA ROSA"
+    },
+    {
+      "codigo": "2501575",
+      "uf": "PB",
+      "nome": "BARRA DE SANTANA"
+    },
+    {
+      "codigo": "2501708",
+      "uf": "PB",
+      "nome": "BARRA DE SÃO MIGUEL"
+    },
+    {
+      "codigo": "2513943",
+      "uf": "PB",
+      "nome": "SÃO DOMINGOS DO CARIRI"
+    },
+    {
+      "codigo": "2507408",
+      "uf": "PB",
+      "nome": "JERICÓ"
+    },
+    {
+      "codigo": "2513984",
+      "uf": "PB",
+      "nome": "SÃO FRANCISCO"
+    },
+    {
+      "codigo": "2513653",
+      "uf": "PB",
+      "nome": "JOCA CLAUDINO"
+    },
+    {
+      "codigo": "2507606",
+      "uf": "PB",
+      "nome": "JUAREZ TÁVORA"
+    },
+    {
+      "codigo": "2507705",
+      "uf": "PB",
+      "nome": "JUAZEIRINHO"
+    },
+    {
+      "codigo": "2501906",
+      "uf": "PB",
+      "nome": "BELÉM"
+    },
+    {
+      "codigo": "2502003",
+      "uf": "PB",
+      "nome": "BELÉM DO BREJO DO CRUZ"
+    },
+    {
+      "codigo": "2507804",
+      "uf": "PB",
+      "nome": "JUNCO DO SERIDÓ"
+    },
+    {
+      "codigo": "2508000",
+      "uf": "PB",
+      "nome": "JURU"
+    },
+    {
+      "codigo": "2514008",
+      "uf": "PB",
+      "nome": "SÃO JOÃO DO CARIRI"
+    },
+    {
+      "codigo": "2502052",
+      "uf": "PB",
+      "nome": "BERNARDINO BATISTA"
+    },
+    {
+      "codigo": "2500700",
+      "uf": "PB",
+      "nome": "SÃO JOÃO DO RIO DO PEIXE"
+    },
+    {
+      "codigo": "2514107",
+      "uf": "PB",
+      "nome": "SÃO JOÃO DO TIGRE"
+    },
+    {
+      "codigo": "2508109",
+      "uf": "PB",
+      "nome": "LAGOA"
+    },
+    {
+      "codigo": "2502102",
+      "uf": "PB",
+      "nome": "BOA VENTURA"
+    },
+    {
+      "codigo": "2514206",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DA LAGOA TAPADA"
+    },
+    {
+      "codigo": "2502151",
+      "uf": "PB",
+      "nome": "BOA VISTA"
+    },
+    {
+      "codigo": "2514305",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DE CAIANA"
+    },
+    {
+      "codigo": "2514404",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DE ESPINHARAS"
+    },
+    {
+      "codigo": "2514503",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DE PIRANHAS"
+    },
+    {
+      "codigo": "2514552",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DE PRINCESA"
+    },
+    {
+      "codigo": "2508307",
+      "uf": "PB",
+      "nome": "LAGOA SECA"
+    },
+    {
+      "codigo": "2514602",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DO BONFIM"
+    },
+    {
+      "codigo": "2514651",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DO BREJO DO CRUZ"
+    },
+    {
+      "codigo": "2502201",
+      "uf": "PB",
+      "nome": "BOM JESUS"
+    },
+    {
+      "codigo": "2514701",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DO SABUGI"
+    },
+    {
+      "codigo": "2514800",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DOS CORDEIROS"
+    },
+    {
+      "codigo": "2514453",
+      "uf": "PB",
+      "nome": "SÃO JOSÉ DOS RAMOS"
+    },
+    {
+      "codigo": "2508406",
+      "uf": "PB",
+      "nome": "LASTRO"
+    },
+    {
+      "codigo": "2502300",
+      "uf": "PB",
+      "nome": "BOM SUCESSO"
+    },
+    {
+      "codigo": "2514909",
+      "uf": "PB",
+      "nome": "SÃO MAMEDE"
+    },
+    {
+      "codigo": "2502409",
+      "uf": "PB",
+      "nome": "BONITO DE SANTA FÉ"
+    },
+    {
+      "codigo": "2502508",
+      "uf": "PB",
+      "nome": "BOQUEIRÃO"
+    },
+    {
+      "codigo": "2508505",
+      "uf": "PB",
+      "nome": "LIVRAMENTO"
+    },
+    {
+      "codigo": "2502805",
+      "uf": "PB",
+      "nome": "BREJO DO CRUZ"
+    },
+    {
+      "codigo": "2502904",
+      "uf": "PB",
+      "nome": "BREJO DOS SANTOS"
+    },
+    {
+      "codigo": "2515104",
+      "uf": "PB",
+      "nome": "SÃO SEBASTIÃO DE LAGOA DE ROÇA"
+    },
+    {
+      "codigo": "2508703",
+      "uf": "PB",
+      "nome": "MÃE D'ÁGUA"
+    },
+    {
+      "codigo": "2515203",
+      "uf": "PB",
+      "nome": "SÃO SEBASTIÃO DO UMBUZEIRO"
+    },
+    {
+      "codigo": "2515401",
+      "uf": "PB",
+      "nome": "SÃO VICENTE DO SERIDÓ"
+    },
+    {
+      "codigo": "2503100",
+      "uf": "PB",
+      "nome": "CABACEIRAS"
+    },
+    {
+      "codigo": "2508802",
+      "uf": "PB",
+      "nome": "MALTA"
+    },
+    {
+      "codigo": "2509008",
+      "uf": "PB",
+      "nome": "MANAÍRA"
+    },
+    {
+      "codigo": "2503308",
+      "uf": "PB",
+      "nome": "CACHOEIRA DOS ÍNDIOS"
+    },
+    {
+      "codigo": "2503407",
+      "uf": "PB",
+      "nome": "CACIMBA DE AREIA"
+    },
+    {
+      "codigo": "2503506",
+      "uf": "PB",
+      "nome": "CACIMBA DE DENTRO"
+    },
+    {
+      "codigo": "2503555",
+      "uf": "PB",
+      "nome": "CACIMBAS"
+    },
+    {
+      "codigo": "2503605",
+      "uf": "PB",
+      "nome": "CAIÇARA"
+    },
+    {
+      "codigo": "2515500",
+      "uf": "PB",
+      "nome": "SERRA BRANCA"
+    },
+    {
+      "codigo": "2503704",
+      "uf": "PB",
+      "nome": "CAJAZEIRAS"
+    },
+    {
+      "codigo": "2509107",
+      "uf": "PB",
+      "nome": "MARI"
+    },
+    {
+      "codigo": "2503753",
+      "uf": "PB",
+      "nome": "CAJAZEIRINHAS"
+    },
+    {
+      "codigo": "2515708",
+      "uf": "PB",
+      "nome": "SERRA GRANDE"
+    },
+    {
+      "codigo": "2503803",
+      "uf": "PB",
+      "nome": "CALDAS BRANDÃO"
+    },
+    {
+      "codigo": "2515807",
+      "uf": "PB",
+      "nome": "SERRA REDONDA"
+    },
+    {
+      "codigo": "2503902",
+      "uf": "PB",
+      "nome": "CAMALAÚ"
+    },
+    {
+      "codigo": "2509156",
+      "uf": "PB",
+      "nome": "MARIZÓPOLIS"
+    },
+    {
+      "codigo": "2509206",
+      "uf": "PB",
+      "nome": "MASSARANDUBA"
+    },
+    {
+      "codigo": "2504009",
+      "uf": "PB",
+      "nome": "CAMPINA GRANDE"
+    },
+    {
+      "codigo": "2509370",
+      "uf": "PB",
+      "nome": "MATO GROSSO"
+    },
+    {
+      "codigo": "2515971",
+      "uf": "PB",
+      "nome": "SOBRADO"
+    },
+    {
+      "codigo": "2509396",
+      "uf": "PB",
+      "nome": "MATURÉIA"
+    },
+    {
+      "codigo": "2516003",
+      "uf": "PB",
+      "nome": "SOLÂNEA"
+    },
+    {
+      "codigo": "2516102",
+      "uf": "PB",
+      "nome": "SOLEDADE"
+    },
+    {
+      "codigo": "2516151",
+      "uf": "PB",
+      "nome": "SOSSÊGO"
+    },
+    {
+      "codigo": "2516201",
+      "uf": "PB",
+      "nome": "SOUSA"
+    },
+    {
+      "codigo": "2516300",
+      "uf": "PB",
+      "nome": "SUMÉ"
+    },
+    {
+      "codigo": "2516409",
+      "uf": "PB",
+      "nome": "TACIMA"
+    },
+    {
+      "codigo": "2516508",
+      "uf": "PB",
+      "nome": "TAPEROÁ"
+    },
+    {
+      "codigo": "2509404",
+      "uf": "PB",
+      "nome": "MOGEIRO"
+    },
+    {
+      "codigo": "2509503",
+      "uf": "PB",
+      "nome": "MONTADAS"
+    },
+    {
+      "codigo": "2516607",
+      "uf": "PB",
+      "nome": "TAVARES"
+    },
+    {
+      "codigo": "2516706",
+      "uf": "PB",
+      "nome": "TEIXEIRA"
+    },
+    {
+      "codigo": "2516755",
+      "uf": "PB",
+      "nome": "TENÓRIO"
+    },
+    {
+      "codigo": "2504074",
+      "uf": "PB",
+      "nome": "CARAÚBAS"
+    },
+    {
+      "codigo": "2509602",
+      "uf": "PB",
+      "nome": "MONTE HOREBE"
+    },
+    {
+      "codigo": "2509701",
+      "uf": "PB",
+      "nome": "MONTEIRO"
+    },
+    {
+      "codigo": "2504108",
+      "uf": "PB",
+      "nome": "CARRAPATEIRA"
+    },
+    {
+      "codigo": "2509800",
+      "uf": "PB",
+      "nome": "MULUNGU"
+    },
+    {
+      "codigo": "2504157",
+      "uf": "PB",
+      "nome": "CASSERENGUE"
+    },
+    {
+      "codigo": "2504207",
+      "uf": "PB",
+      "nome": "CATINGUEIRA"
+    },
+    {
+      "codigo": "2504306",
+      "uf": "PB",
+      "nome": "CATOLÉ DO ROCHA"
+    },
+    {
+      "codigo": "2509909",
+      "uf": "PB",
+      "nome": "NATUBA"
+    },
+    {
+      "codigo": "2516805",
+      "uf": "PB",
+      "nome": "TRIUNFO"
+    },
+    {
+      "codigo": "2504355",
+      "uf": "PB",
+      "nome": "CATURITÉ"
+    },
+    {
+      "codigo": "2510006",
+      "uf": "PB",
+      "nome": "NAZAREZINHO"
+    },
+    {
+      "codigo": "2516904",
+      "uf": "PB",
+      "nome": "UIRAÚNA"
+    },
+    {
+      "codigo": "2517001",
+      "uf": "PB",
+      "nome": "UMBUZEIRO"
+    },
+    {
+      "codigo": "2510105",
+      "uf": "PB",
+      "nome": "NOVA FLORESTA"
+    },
+    {
+      "codigo": "2510204",
+      "uf": "PB",
+      "nome": "NOVA OLINDA"
+    },
+    {
+      "codigo": "2510303",
+      "uf": "PB",
+      "nome": "NOVA PALMEIRA"
+    },
+    {
+      "codigo": "2504405",
+      "uf": "PB",
+      "nome": "CONCEIÇÃO"
+    },
+    {
+      "codigo": "2517100",
+      "uf": "PB",
+      "nome": "VÁRZEA"
+    },
+    {
+      "codigo": "2504504",
+      "uf": "PB",
+      "nome": "CONDADO"
+    },
+    {
+      "codigo": "2504702",
+      "uf": "PB",
+      "nome": "CONGO"
+    },
+    {
+      "codigo": "2510402",
+      "uf": "PB",
+      "nome": "OLHO D'ÁGUA"
+    },
+    {
+      "codigo": "2504801",
+      "uf": "PB",
+      "nome": "COREMAS"
+    },
+    {
+      "codigo": "2517209",
+      "uf": "PB",
+      "nome": "VIEIRÓPOLIS"
+    },
+    {
+      "codigo": "2510501",
+      "uf": "PB",
+      "nome": "OLIVEDOS"
+    },
+    {
+      "codigo": "2505501",
+      "uf": "PB",
+      "nome": "VISTA SERRANA"
+    },
+    {
+      "codigo": "2510600",
+      "uf": "PB",
+      "nome": "OURO VELHO"
+    },
+    {
+      "codigo": "2504850",
+      "uf": "PB",
+      "nome": "COXIXOLA"
+    },
+    {
+      "codigo": "2517407",
+      "uf": "PB",
+      "nome": "ZABELÊ"
+    },
+    {
+      "codigo": "2505006",
+      "uf": "PB",
+      "nome": "CUBATI"
+    },
+    {
+      "codigo": "2505105",
+      "uf": "PB",
+      "nome": "CUITÉ"
+    },
+    {
+      "codigo": "2505238",
+      "uf": "PB",
+      "nome": "CUITÉ DE MAMANGUAPE"
+    },
+    {
+      "codigo": "2505303",
+      "uf": "PB",
+      "nome": "CURRAL VELHO"
+    },
+    {
+      "codigo": "2505352",
+      "uf": "PB",
+      "nome": "DAMIÃO"
+    },
+    {
+      "codigo": "2505402",
+      "uf": "PB",
+      "nome": "DESTERRO"
+    },
+    {
+      "codigo": "2510659",
+      "uf": "PB",
+      "nome": "PARARI"
+    },
+    {
+      "codigo": "2505600",
+      "uf": "PB",
+      "nome": "DIAMANTE"
+    },
+    {
+      "codigo": "2510709",
+      "uf": "PB",
+      "nome": "PASSAGEM"
+    },
+    {
+      "codigo": "2510808",
+      "uf": "PB",
+      "nome": "PATOS"
+    },
+    {
+      "codigo": "2505709",
+      "uf": "PB",
+      "nome": "DONA INÊS"
+    },
+    {
+      "codigo": "2510907",
+      "uf": "PB",
+      "nome": "PAULISTA"
+    },
+    {
+      "codigo": "2511004",
+      "uf": "PB",
+      "nome": "PEDRA BRANCA"
+    },
+    {
+      "codigo": "2511103",
+      "uf": "PB",
+      "nome": "PEDRA LAVRADA"
+    },
+    {
+      "codigo": "2505907",
+      "uf": "PB",
+      "nome": "EMAS"
+    },
+    {
+      "codigo": "2506004",
+      "uf": "PB",
+      "nome": "ESPERANÇA"
+    },
+    {
+      "codigo": "2511301",
+      "uf": "PB",
+      "nome": "PIANCÓ"
+    },
+    {
+      "codigo": "2511400",
+      "uf": "PB",
+      "nome": "PICUÍ"
+    },
+    {
+      "codigo": "2506103",
+      "uf": "PB",
+      "nome": "FAGUNDES"
+    },
+    {
+      "codigo": "2512002",
+      "uf": "PB",
+      "nome": "POCINHOS"
+    },
+    {
+      "codigo": "2512036",
+      "uf": "PB",
+      "nome": "POÇO DANTAS"
+    },
+    {
+      "codigo": "2512077",
+      "uf": "PB",
+      "nome": "POÇO DE JOSÉ DE MOURA"
+    },
+    {
+      "codigo": "2512101",
+      "uf": "PB",
+      "nome": "POMBAL"
+    },
+    {
+      "codigo": "2506202",
+      "uf": "PB",
+      "nome": "FREI MARTINHO"
+    },
+    {
+      "codigo": "2506251",
+      "uf": "PB",
+      "nome": "GADO BRAVO"
+    },
+    {
+      "codigo": "2512200",
+      "uf": "PB",
+      "nome": "PRATA"
+    },
+    {
+      "codigo": "2512309",
+      "uf": "PB",
+      "nome": "PRINCESA ISABEL"
+    },
+    {
+      "codigo": "2506301",
+      "uf": "PB",
+      "nome": "GUARABIRA"
+    },
+    {
+      "codigo": "2512408",
+      "uf": "PB",
+      "nome": "PUXINANÃ"
+    },
+    {
+      "codigo": "2512507",
+      "uf": "PB",
+      "nome": "QUEIMADAS"
+    },
+    {
+      "codigo": "2512606",
+      "uf": "PB",
+      "nome": "QUIXABA"
+    },
+    {
+      "codigo": "2506400",
+      "uf": "PB",
+      "nome": "GURINHÉM"
+    },
+    {
+      "codigo": "2506509",
+      "uf": "PB",
+      "nome": "GURJÃO"
+    },
+    {
+      "codigo": "2509339",
+      "uf": "PB",
+      "nome": "MATINHAS"
+    },
+    {
+      "codigo": "2508554",
+      "uf": "PB",
+      "nome": "LOGRADOURO"
+    },
+    {
+      "codigo": "2606507",
+      "uf": "PE",
+      "nome": "IATI"
+    },
+    {
+      "codigo": "2600104",
+      "uf": "PE",
+      "nome": "AFOGADOS DA INGAZEIRA"
+    },
+    {
+      "codigo": "2600203",
+      "uf": "PE",
+      "nome": "AFRÂNIO"
+    },
+    {
+      "codigo": "2600302",
+      "uf": "PE",
+      "nome": "AGRESTINA"
+    },
+    {
+      "codigo": "2611705",
+      "uf": "PE",
+      "nome": "RIACHO DAS ALMAS"
+    },
+    {
+      "codigo": "2606606",
+      "uf": "PE",
+      "nome": "IBIMIRIM"
+    },
+    {
+      "codigo": "2606705",
+      "uf": "PE",
+      "nome": "IBIRAJUBA"
+    },
+    {
+      "codigo": "2600500",
+      "uf": "PE",
+      "nome": "ÁGUAS BELAS"
+    },
+    {
+      "codigo": "2600609",
+      "uf": "PE",
+      "nome": "ALAGOINHA"
+    },
+    {
+      "codigo": "2606903",
+      "uf": "PE",
+      "nome": "IGUARACY"
+    },
+    {
+      "codigo": "2600708",
+      "uf": "PE",
+      "nome": "ALIANÇA"
+    },
+    {
+      "codigo": "2607000",
+      "uf": "PE",
+      "nome": "INAJÁ"
+    },
+    {
+      "codigo": "2600807",
+      "uf": "PE",
+      "nome": "ALTINHO"
+    },
+    {
+      "codigo": "2607109",
+      "uf": "PE",
+      "nome": "INGAZEIRA"
+    },
+    {
+      "codigo": "2607307",
+      "uf": "PE",
+      "nome": "IPUBI"
+    },
+    {
+      "codigo": "2612000",
+      "uf": "PE",
+      "nome": "SAIRÉ"
+    },
+    {
+      "codigo": "2612109",
+      "uf": "PE",
+      "nome": "SALGADINHO"
+    },
+    {
+      "codigo": "2612208",
+      "uf": "PE",
+      "nome": "SALGUEIRO"
+    },
+    {
+      "codigo": "2612307",
+      "uf": "PE",
+      "nome": "SALOÁ"
+    },
+    {
+      "codigo": "2601003",
+      "uf": "PE",
+      "nome": "ANGELIM"
+    },
+    {
+      "codigo": "2612406",
+      "uf": "PE",
+      "nome": "SANHARÓ"
+    },
+    {
+      "codigo": "2607406",
+      "uf": "PE",
+      "nome": "ITACURUBA"
+    },
+    {
+      "codigo": "2607505",
+      "uf": "PE",
+      "nome": "ITAÍBA"
+    },
+    {
+      "codigo": "2612455",
+      "uf": "PE",
+      "nome": "SANTA CRUZ"
+    },
+    {
+      "codigo": "2612471",
+      "uf": "PE",
+      "nome": "SANTA CRUZ DA BAIXA VERDE"
+    },
+    {
+      "codigo": "2612505",
+      "uf": "PE",
+      "nome": "SANTA CRUZ DO CAPIBARIBE"
+    },
+    {
+      "codigo": "2607653",
+      "uf": "PE",
+      "nome": "ITAMBÉ"
+    },
+    {
+      "codigo": "2612554",
+      "uf": "PE",
+      "nome": "SANTA FILOMENA"
+    },
+    {
+      "codigo": "2607703",
+      "uf": "PE",
+      "nome": "ITAPETIM"
+    },
+    {
+      "codigo": "2612604",
+      "uf": "PE",
+      "nome": "SANTA MARIA DA BOA VISTA"
+    },
+    {
+      "codigo": "2612703",
+      "uf": "PE",
+      "nome": "SANTA MARIA DO CAMBUCÁ"
+    },
+    {
+      "codigo": "2601102",
+      "uf": "PE",
+      "nome": "ARARIPINA"
+    },
+    {
+      "codigo": "2601201",
+      "uf": "PE",
+      "nome": "ARCOVERDE"
+    },
+    {
+      "codigo": "2612802",
+      "uf": "PE",
+      "nome": "SANTA TEREZINHA"
+    },
+    {
+      "codigo": "2613008",
+      "uf": "PE",
+      "nome": "SÃO BENTO DO UNA"
+    },
+    {
+      "codigo": "2608008",
+      "uf": "PE",
+      "nome": "JATAÚBA"
+    },
+    {
+      "codigo": "2613107",
+      "uf": "PE",
+      "nome": "SÃO CAITANO"
+    },
+    {
+      "codigo": "2608057",
+      "uf": "PE",
+      "nome": "JATOBÁ"
+    },
+    {
+      "codigo": "2608107",
+      "uf": "PE",
+      "nome": "JOÃO ALFREDO"
+    },
+    {
+      "codigo": "2608255",
+      "uf": "PE",
+      "nome": "JUCATI"
+    },
+    {
+      "codigo": "2613206",
+      "uf": "PE",
+      "nome": "SÃO JOÃO"
+    },
+    {
+      "codigo": "2601607",
+      "uf": "PE",
+      "nome": "BELÉM DO SÃO FRANCISCO"
+    },
+    {
+      "codigo": "2608305",
+      "uf": "PE",
+      "nome": "JUPI"
+    },
+    {
+      "codigo": "2601706",
+      "uf": "PE",
+      "nome": "BELO JARDIM"
+    },
+    {
+      "codigo": "2608404",
+      "uf": "PE",
+      "nome": "JUREMA"
+    },
+    {
+      "codigo": "2601805",
+      "uf": "PE",
+      "nome": "BETÂNIA"
+    },
+    {
+      "codigo": "2601904",
+      "uf": "PE",
+      "nome": "BEZERROS"
+    },
+    {
+      "codigo": "2613305",
+      "uf": "PE",
+      "nome": "SÃO JOAQUIM DO MONTE"
+    },
+    {
+      "codigo": "2608503",
+      "uf": "PE",
+      "nome": "LAGOA DE ITAENGA"
+    },
+    {
+      "codigo": "2608453",
+      "uf": "PE",
+      "nome": "LAGOA DO CARRO"
+    },
+    {
+      "codigo": "2608750",
+      "uf": "PE",
+      "nome": "LAGOA GRANDE"
+    },
+    {
+      "codigo": "2613503",
+      "uf": "PE",
+      "nome": "SÃO JOSÉ DO BELMONTE"
+    },
+    {
+      "codigo": "2602001",
+      "uf": "PE",
+      "nome": "BODOCÓ"
+    },
+    {
+      "codigo": "2602100",
+      "uf": "PE",
+      "nome": "BOM CONSELHO"
+    },
+    {
+      "codigo": "2602209",
+      "uf": "PE",
+      "nome": "BOM JARDIM"
+    },
+    {
+      "codigo": "2613602",
+      "uf": "PE",
+      "nome": "SÃO JOSÉ DO EGITO"
+    },
+    {
+      "codigo": "2608800",
+      "uf": "PE",
+      "nome": "LAJEDO"
+    },
+    {
+      "codigo": "2608909",
+      "uf": "PE",
+      "nome": "LIMOEIRO"
+    },
+    {
+      "codigo": "2602506",
+      "uf": "PE",
+      "nome": "BREJINHO"
+    },
+    {
+      "codigo": "2602605",
+      "uf": "PE",
+      "nome": "BREJO DA MADRE DE DEUS"
+    },
+    {
+      "codigo": "2609006",
+      "uf": "PE",
+      "nome": "MACAPARANA"
+    },
+    {
+      "codigo": "2602704",
+      "uf": "PE",
+      "nome": "BUENOS AIRES"
+    },
+    {
+      "codigo": "2609105",
+      "uf": "PE",
+      "nome": "MACHADOS"
+    },
+    {
+      "codigo": "2602803",
+      "uf": "PE",
+      "nome": "BUÍQUE"
+    },
+    {
+      "codigo": "2613800",
+      "uf": "PE",
+      "nome": "SÃO VICENTE FÉRRER"
+    },
+    {
+      "codigo": "2603009",
+      "uf": "PE",
+      "nome": "CABROBÓ"
+    },
+    {
+      "codigo": "2609154",
+      "uf": "PE",
+      "nome": "MANARI"
+    },
+    {
+      "codigo": "2603108",
+      "uf": "PE",
+      "nome": "CACHOEIRINHA"
+    },
+    {
+      "codigo": "2603207",
+      "uf": "PE",
+      "nome": "CAETÉS"
+    },
+    {
+      "codigo": "2603306",
+      "uf": "PE",
+      "nome": "CALÇADO"
+    },
+    {
+      "codigo": "2613909",
+      "uf": "PE",
+      "nome": "SERRA TALHADA"
+    },
+    {
+      "codigo": "2603405",
+      "uf": "PE",
+      "nome": "CALUMBI"
+    },
+    {
+      "codigo": "2614006",
+      "uf": "PE",
+      "nome": "SERRITA"
+    },
+    {
+      "codigo": "2614105",
+      "uf": "PE",
+      "nome": "SERTÂNIA"
+    },
+    {
+      "codigo": "2603504",
+      "uf": "PE",
+      "nome": "CAMOCIM DE SÃO FÉLIX"
+    },
+    {
+      "codigo": "2614402",
+      "uf": "PE",
+      "nome": "SOLIDÃO"
+    },
+    {
+      "codigo": "2603603",
+      "uf": "PE",
+      "nome": "CAMUTANGA"
+    },
+    {
+      "codigo": "2614501",
+      "uf": "PE",
+      "nome": "SURUBIM"
+    },
+    {
+      "codigo": "2614600",
+      "uf": "PE",
+      "nome": "TABIRA"
+    },
+    {
+      "codigo": "2614709",
+      "uf": "PE",
+      "nome": "TACAIMBÓ"
+    },
+    {
+      "codigo": "2614808",
+      "uf": "PE",
+      "nome": "TACARATU"
+    },
+    {
+      "codigo": "2603702",
+      "uf": "PE",
+      "nome": "CANHOTINHO"
+    },
+    {
+      "codigo": "2609303",
+      "uf": "PE",
+      "nome": "MIRANDIBA"
+    },
+    {
+      "codigo": "2615003",
+      "uf": "PE",
+      "nome": "TAQUARITINGA DO NORTE"
+    },
+    {
+      "codigo": "2603801",
+      "uf": "PE",
+      "nome": "CAPOEIRAS"
+    },
+    {
+      "codigo": "2615102",
+      "uf": "PE",
+      "nome": "TEREZINHA"
+    },
+    {
+      "codigo": "2615201",
+      "uf": "PE",
+      "nome": "TERRA NOVA"
+    },
+    {
+      "codigo": "2614303",
+      "uf": "PE",
+      "nome": "MOREILÂNDIA"
+    },
+    {
+      "codigo": "2615300",
+      "uf": "PE",
+      "nome": "TIMBAÚBA"
+    },
+    {
+      "codigo": "2603900",
+      "uf": "PE",
+      "nome": "CARNAÍBA"
+    },
+    {
+      "codigo": "2603926",
+      "uf": "PE",
+      "nome": "CARNAUBEIRA DA PENHA"
+    },
+    {
+      "codigo": "2604007",
+      "uf": "PE",
+      "nome": "CARPINA"
+    },
+    {
+      "codigo": "2604106",
+      "uf": "PE",
+      "nome": "CARUARU"
+    },
+    {
+      "codigo": "2615409",
+      "uf": "PE",
+      "nome": "TORITAMA"
+    },
+    {
+      "codigo": "2615508",
+      "uf": "PE",
+      "nome": "TRACUNHAÉM"
+    },
+    {
+      "codigo": "2604155",
+      "uf": "PE",
+      "nome": "CASINHAS"
+    },
+    {
+      "codigo": "2615607",
+      "uf": "PE",
+      "nome": "TRINDADE"
+    },
+    {
+      "codigo": "2615706",
+      "uf": "PE",
+      "nome": "TRIUNFO"
+    },
+    {
+      "codigo": "2609501",
+      "uf": "PE",
+      "nome": "NAZARÉ DA MATA"
+    },
+    {
+      "codigo": "2604304",
+      "uf": "PE",
+      "nome": "CEDRO"
+    },
+    {
+      "codigo": "2615805",
+      "uf": "PE",
+      "nome": "TUPANATINGA"
+    },
+    {
+      "codigo": "2615904",
+      "uf": "PE",
+      "nome": "TUPARETAMA"
+    },
+    {
+      "codigo": "2604502",
+      "uf": "PE",
+      "nome": "CHÃ GRANDE"
+    },
+    {
+      "codigo": "2616001",
+      "uf": "PE",
+      "nome": "VENTUROSA"
+    },
+    {
+      "codigo": "2616100",
+      "uf": "PE",
+      "nome": "VERDEJANTE"
+    },
+    {
+      "codigo": "2616183",
+      "uf": "PE",
+      "nome": "VERTENTE DO LÉRIO"
+    },
+    {
+      "codigo": "2616209",
+      "uf": "PE",
+      "nome": "VERTENTES"
+    },
+    {
+      "codigo": "2616308",
+      "uf": "PE",
+      "nome": "VICÊNCIA"
+    },
+    {
+      "codigo": "2609709",
+      "uf": "PE",
+      "nome": "OROBÓ"
+    },
+    {
+      "codigo": "2609808",
+      "uf": "PE",
+      "nome": "OROCÓ"
+    },
+    {
+      "codigo": "2609907",
+      "uf": "PE",
+      "nome": "OURICURI"
+    },
+    {
+      "codigo": "2616407",
+      "uf": "PE",
+      "nome": "VITÓRIA DE SANTO ANTÃO"
+    },
+    {
+      "codigo": "2604908",
+      "uf": "PE",
+      "nome": "CUMARU"
+    },
+    {
+      "codigo": "2605004",
+      "uf": "PE",
+      "nome": "CUPIRA"
+    },
+    {
+      "codigo": "2610202",
+      "uf": "PE",
+      "nome": "PANELAS"
+    },
+    {
+      "codigo": "2605103",
+      "uf": "PE",
+      "nome": "CUSTÓDIA"
+    },
+    {
+      "codigo": "2610301",
+      "uf": "PE",
+      "nome": "PARANATAMA"
+    },
+    {
+      "codigo": "2610400",
+      "uf": "PE",
+      "nome": "PARNAMIRIM"
+    },
+    {
+      "codigo": "2610509",
+      "uf": "PE",
+      "nome": "PASSIRA"
+    },
+    {
+      "codigo": "2605152",
+      "uf": "PE",
+      "nome": "DORMENTES"
+    },
+    {
+      "codigo": "2610806",
+      "uf": "PE",
+      "nome": "PEDRA"
+    },
+    {
+      "codigo": "2610905",
+      "uf": "PE",
+      "nome": "PESQUEIRA"
+    },
+    {
+      "codigo": "2611002",
+      "uf": "PE",
+      "nome": "PETROLÂNDIA"
+    },
+    {
+      "codigo": "2611101",
+      "uf": "PE",
+      "nome": "PETROLINA"
+    },
+    {
+      "codigo": "2605301",
+      "uf": "PE",
+      "nome": "EXU"
+    },
+    {
+      "codigo": "2605400",
+      "uf": "PE",
+      "nome": "FEIRA NOVA"
+    },
+    {
+      "codigo": "2605509",
+      "uf": "PE",
+      "nome": "FERREIROS"
+    },
+    {
+      "codigo": "2605608",
+      "uf": "PE",
+      "nome": "FLORES"
+    },
+    {
+      "codigo": "2605707",
+      "uf": "PE",
+      "nome": "FLORESTA"
+    },
+    {
+      "codigo": "2611200",
+      "uf": "PE",
+      "nome": "POÇÃO"
+    },
+    {
+      "codigo": "2611309",
+      "uf": "PE",
+      "nome": "POMBOS"
+    },
+    {
+      "codigo": "2605806",
+      "uf": "PE",
+      "nome": "FREI MIGUELINHO"
+    },
+    {
+      "codigo": "2606002",
+      "uf": "PE",
+      "nome": "GARANHUNS"
+    },
+    {
+      "codigo": "2606101",
+      "uf": "PE",
+      "nome": "GLÓRIA DO GOITÁ"
+    },
+    {
+      "codigo": "2606309",
+      "uf": "PE",
+      "nome": "GRANITO"
+    },
+    {
+      "codigo": "2606408",
+      "uf": "PE",
+      "nome": "GRAVATÁ"
+    },
+    {
+      "codigo": "2611533",
+      "uf": "PE",
+      "nome": "QUIXABA"
+    },
+    {
+      "codigo": "2208700",
+      "uf": "PI",
+      "nome": "REDENÇÃO DO GURGUÉIA"
+    },
+    {
+      "codigo": "2208809",
+      "uf": "PI",
+      "nome": "REGENERAÇÃO"
+    },
+    {
+      "codigo": "2204600",
+      "uf": "PI",
+      "nome": "HUGO NAPOLEÃO"
+    },
+    {
+      "codigo": "2200053",
+      "uf": "PI",
+      "nome": "ACAUÃ"
+    },
+    {
+      "codigo": "2200103",
+      "uf": "PI",
+      "nome": "AGRICOLÂNDIA"
+    },
+    {
+      "codigo": "2200202",
+      "uf": "PI",
+      "nome": "ÁGUA BRANCA"
+    },
+    {
+      "codigo": "2208858",
+      "uf": "PI",
+      "nome": "RIACHO FRIO"
+    },
+    {
+      "codigo": "2208874",
+      "uf": "PI",
+      "nome": "RIBEIRA DO PIAUÍ"
+    },
+    {
+      "codigo": "2200251",
+      "uf": "PI",
+      "nome": "ALAGOINHA DO PIAUÍ"
+    },
+    {
+      "codigo": "2200277",
+      "uf": "PI",
+      "nome": "ALEGRETE DO PIAUÍ"
+    },
+    {
+      "codigo": "2204659",
+      "uf": "PI",
+      "nome": "ILHA GRANDE"
+    },
+    {
+      "codigo": "2209005",
+      "uf": "PI",
+      "nome": "RIO GRANDE DO PIAUÍ"
+    },
+    {
+      "codigo": "2200301",
+      "uf": "PI",
+      "nome": "ALTO LONGÁ"
+    },
+    {
+      "codigo": "2204709",
+      "uf": "PI",
+      "nome": "INHUMA"
+    },
+    {
+      "codigo": "2200400",
+      "uf": "PI",
+      "nome": "ALTOS"
+    },
+    {
+      "codigo": "2200459",
+      "uf": "PI",
+      "nome": "ALVORADA DO GURGUÉIA"
+    },
+    {
+      "codigo": "2204808",
+      "uf": "PI",
+      "nome": "IPIRANGA DO PIAUÍ"
+    },
+    {
+      "codigo": "2200509",
+      "uf": "PI",
+      "nome": "AMARANTE"
+    },
+    {
+      "codigo": "2204907",
+      "uf": "PI",
+      "nome": "ISAÍAS COELHO"
+    },
+    {
+      "codigo": "2200608",
+      "uf": "PI",
+      "nome": "ANGICAL DO PIAUÍ"
+    },
+    {
+      "codigo": "2200707",
+      "uf": "PI",
+      "nome": "ANÍSIO DE ABREU"
+    },
+    {
+      "codigo": "2205003",
+      "uf": "PI",
+      "nome": "ITAINÓPOLIS"
+    },
+    {
+      "codigo": "2209104",
+      "uf": "PI",
+      "nome": "SANTA CRUZ DO PIAUÍ"
+    },
+    {
+      "codigo": "2209153",
+      "uf": "PI",
+      "nome": "SANTA CRUZ DOS MILAGRES"
+    },
+    {
+      "codigo": "2209302",
+      "uf": "PI",
+      "nome": "SANTA LUZ"
+    },
+    {
+      "codigo": "2209377",
+      "uf": "PI",
+      "nome": "SANTA ROSA DO PIAUÍ"
+    },
+    {
+      "codigo": "2205102",
+      "uf": "PI",
+      "nome": "ITAUEIRA"
+    },
+    {
+      "codigo": "2200905",
+      "uf": "PI",
+      "nome": "AROAZES"
+    },
+    {
+      "codigo": "2200954",
+      "uf": "PI",
+      "nome": "AROEIRAS DO ITAIM"
+    },
+    {
+      "codigo": "2201002",
+      "uf": "PI",
+      "nome": "ARRAIAL"
+    },
+    {
+      "codigo": "2201051",
+      "uf": "PI",
+      "nome": "ASSUNÇÃO DO PIAUÍ"
+    },
+    {
+      "codigo": "2209351",
+      "uf": "PI",
+      "nome": "SANTANA DO PIAUÍ"
+    },
+    {
+      "codigo": "2205151",
+      "uf": "PI",
+      "nome": "JACOBINA DO PIAUÍ"
+    },
+    {
+      "codigo": "2201101",
+      "uf": "PI",
+      "nome": "AVELINO LOPES"
+    },
+    {
+      "codigo": "2209401",
+      "uf": "PI",
+      "nome": "SANTO ANTÔNIO DE LISBOA"
+    },
+    {
+      "codigo": "2205201",
+      "uf": "PI",
+      "nome": "JAICÓS"
+    },
+    {
+      "codigo": "2209450",
+      "uf": "PI",
+      "nome": "SANTO ANTÔNIO DOS MILAGRES"
+    },
+    {
+      "codigo": "2209500",
+      "uf": "PI",
+      "nome": "SANTO INÁCIO DO PIAUÍ"
+    },
+    {
+      "codigo": "2205250",
+      "uf": "PI",
+      "nome": "JARDIM DO MULATO"
+    },
+    {
+      "codigo": "2209559",
+      "uf": "PI",
+      "nome": "SÃO BRAZ DO PIAUÍ"
+    },
+    {
+      "codigo": "2205276",
+      "uf": "PI",
+      "nome": "JATOBÁ DO PIAUÍ"
+    },
+    {
+      "codigo": "2201176",
+      "uf": "PI",
+      "nome": "BARRA D'ALCÂNTARA"
+    },
+    {
+      "codigo": "2205300",
+      "uf": "PI",
+      "nome": "JERUMENHA"
+    },
+    {
+      "codigo": "2209609",
+      "uf": "PI",
+      "nome": "SÃO FÉLIX DO PIAUÍ"
+    },
+    {
+      "codigo": "2205359",
+      "uf": "PI",
+      "nome": "JOÃO COSTA"
+    },
+    {
+      "codigo": "2201200",
+      "uf": "PI",
+      "nome": "BARRAS"
+    },
+    {
+      "codigo": "2209658",
+      "uf": "PI",
+      "nome": "SÃO FRANCISCO DE ASSIS DO PIAUÍ"
+    },
+    {
+      "codigo": "2201309",
+      "uf": "PI",
+      "nome": "BARREIRAS DO PIAUÍ"
+    },
+    {
+      "codigo": "2205409",
+      "uf": "PI",
+      "nome": "JOAQUIM PIRES"
+    },
+    {
+      "codigo": "2201408",
+      "uf": "PI",
+      "nome": "BARRO DURO"
+    },
+    {
+      "codigo": "2205458",
+      "uf": "PI",
+      "nome": "JOCA MARQUES"
+    },
+    {
+      "codigo": "2209708",
+      "uf": "PI",
+      "nome": "SÃO FRANCISCO DO PIAUÍ"
+    },
+    {
+      "codigo": "2205508",
+      "uf": "PI",
+      "nome": "JOSÉ DE FREITAS"
+    },
+    {
+      "codigo": "2201507",
+      "uf": "PI",
+      "nome": "BATALHA"
+    },
+    {
+      "codigo": "2209757",
+      "uf": "PI",
+      "nome": "SÃO GONÇALO DO GURGUÉIA"
+    },
+    {
+      "codigo": "2209807",
+      "uf": "PI",
+      "nome": "SÃO GONÇALO DO PIAUÍ"
+    },
+    {
+      "codigo": "2205516",
+      "uf": "PI",
+      "nome": "JUAZEIRO DO PIAUÍ"
+    },
+    {
+      "codigo": "2201556",
+      "uf": "PI",
+      "nome": "BELA VISTA DO PIAUÍ"
+    },
+    {
+      "codigo": "2205524",
+      "uf": "PI",
+      "nome": "JÚLIO BORGES"
+    },
+    {
+      "codigo": "2201572",
+      "uf": "PI",
+      "nome": "BELÉM DO PIAUÍ"
+    },
+    {
+      "codigo": "2209856",
+      "uf": "PI",
+      "nome": "SÃO JOÃO DA CANABRAVA"
+    },
+    {
+      "codigo": "2209872",
+      "uf": "PI",
+      "nome": "SÃO JOÃO DA FRONTEIRA"
+    },
+    {
+      "codigo": "2209906",
+      "uf": "PI",
+      "nome": "SÃO JOÃO DA SERRA"
+    },
+    {
+      "codigo": "2209955",
+      "uf": "PI",
+      "nome": "SÃO JOÃO DA VARJOTA"
+    },
+    {
+      "codigo": "2205532",
+      "uf": "PI",
+      "nome": "JUREMA"
+    },
+    {
+      "codigo": "2201606",
+      "uf": "PI",
+      "nome": "BENEDITINOS"
+    },
+    {
+      "codigo": "2209971",
+      "uf": "PI",
+      "nome": "SÃO JOÃO DO ARRAIAL"
+    },
+    {
+      "codigo": "2201705",
+      "uf": "PI",
+      "nome": "BERTOLÍNIA"
+    },
+    {
+      "codigo": "2210003",
+      "uf": "PI",
+      "nome": "SÃO JOÃO DO PIAUÍ"
+    },
+    {
+      "codigo": "2201739",
+      "uf": "PI",
+      "nome": "BETÂNIA DO PIAUÍ"
+    },
+    {
+      "codigo": "2205557",
+      "uf": "PI",
+      "nome": "LAGOA ALEGRE"
+    },
+    {
+      "codigo": "2201770",
+      "uf": "PI",
+      "nome": "BOA HORA"
+    },
+    {
+      "codigo": "2205573",
+      "uf": "PI",
+      "nome": "LAGOA DE SÃO FRANCISCO"
+    },
+    {
+      "codigo": "2205565",
+      "uf": "PI",
+      "nome": "LAGOA DO BARRO DO PIAUÍ"
+    },
+    {
+      "codigo": "2205581",
+      "uf": "PI",
+      "nome": "LAGOA DO PIAUÍ"
+    },
+    {
+      "codigo": "2205599",
+      "uf": "PI",
+      "nome": "LAGOA DO SÍTIO"
+    },
+    {
+      "codigo": "2201804",
+      "uf": "PI",
+      "nome": "BOCAINA"
+    },
+    {
+      "codigo": "2205540",
+      "uf": "PI",
+      "nome": "LAGOINHA DO PIAUÍ"
+    },
+    {
+      "codigo": "2210052",
+      "uf": "PI",
+      "nome": "SÃO JOSÉ DO DIVINO"
+    },
+    {
+      "codigo": "2201903",
+      "uf": "PI",
+      "nome": "BOM JESUS"
+    },
+    {
+      "codigo": "2210102",
+      "uf": "PI",
+      "nome": "SÃO JOSÉ DO PEIXE"
+    },
+    {
+      "codigo": "2210201",
+      "uf": "PI",
+      "nome": "SÃO JOSÉ DO PIAUÍ"
+    },
+    {
+      "codigo": "2205607",
+      "uf": "PI",
+      "nome": "LANDRI SALES"
+    },
+    {
+      "codigo": "2201919",
+      "uf": "PI",
+      "nome": "BOM PRINCÍPIO DO PIAUÍ"
+    },
+    {
+      "codigo": "2210300",
+      "uf": "PI",
+      "nome": "SÃO JULIÃO"
+    },
+    {
+      "codigo": "2210359",
+      "uf": "PI",
+      "nome": "SÃO LOURENÇO DO PIAUÍ"
+    },
+    {
+      "codigo": "2201929",
+      "uf": "PI",
+      "nome": "BONFIM DO PIAUÍ"
+    },
+    {
+      "codigo": "2210375",
+      "uf": "PI",
+      "nome": "SÃO LUIS DO PIAUÍ"
+    },
+    {
+      "codigo": "2201945",
+      "uf": "PI",
+      "nome": "BOQUEIRÃO DO PIAUÍ"
+    },
+    {
+      "codigo": "2210383",
+      "uf": "PI",
+      "nome": "SÃO MIGUEL DA BAIXA GRANDE"
+    },
+    {
+      "codigo": "2210391",
+      "uf": "PI",
+      "nome": "SÃO MIGUEL DO FIDALGO"
+    },
+    {
+      "codigo": "2210409",
+      "uf": "PI",
+      "nome": "SÃO MIGUEL DO TAPUIO"
+    },
+    {
+      "codigo": "2201960",
+      "uf": "PI",
+      "nome": "BRASILEIRA"
+    },
+    {
+      "codigo": "2210508",
+      "uf": "PI",
+      "nome": "SÃO PEDRO DO PIAUÍ"
+    },
+    {
+      "codigo": "2201988",
+      "uf": "PI",
+      "nome": "BREJO DO PIAUÍ"
+    },
+    {
+      "codigo": "2205805",
+      "uf": "PI",
+      "nome": "LUZILÂNDIA"
+    },
+    {
+      "codigo": "2210607",
+      "uf": "PI",
+      "nome": "SÃO RAIMUNDO NONATO"
+    },
+    {
+      "codigo": "2205854",
+      "uf": "PI",
+      "nome": "MADEIRO"
+    },
+    {
+      "codigo": "2202000",
+      "uf": "PI",
+      "nome": "BURITI DOS LOPES"
+    },
+    {
+      "codigo": "2202026",
+      "uf": "PI",
+      "nome": "BURITI DOS MONTES"
+    },
+    {
+      "codigo": "2202059",
+      "uf": "PI",
+      "nome": "CABECEIRAS DO PIAUÍ"
+    },
+    {
+      "codigo": "2205904",
+      "uf": "PI",
+      "nome": "MANOEL EMÍDIO"
+    },
+    {
+      "codigo": "2210623",
+      "uf": "PI",
+      "nome": "SEBASTIÃO BARROS"
+    },
+    {
+      "codigo": "2210631",
+      "uf": "PI",
+      "nome": "SEBASTIÃO LEAL"
+    },
+    {
+      "codigo": "2205953",
+      "uf": "PI",
+      "nome": "MARCOLÂNDIA"
+    },
+    {
+      "codigo": "2202075",
+      "uf": "PI",
+      "nome": "CAJAZEIRAS DO PIAUÍ"
+    },
+    {
+      "codigo": "2202091",
+      "uf": "PI",
+      "nome": "CALDEIRÃO GRANDE DO PIAUÍ"
+    },
+    {
+      "codigo": "2206050",
+      "uf": "PI",
+      "nome": "MASSAPÊ DO PIAUÍ"
+    },
+    {
+      "codigo": "2210656",
+      "uf": "PI",
+      "nome": "SIGEFREDO PACHECO"
+    },
+    {
+      "codigo": "2210706",
+      "uf": "PI",
+      "nome": "SIMÕES"
+    },
+    {
+      "codigo": "2202109",
+      "uf": "PI",
+      "nome": "CAMPINAS DO PIAUÍ"
+    },
+    {
+      "codigo": "2206100",
+      "uf": "PI",
+      "nome": "MATIAS OLÍMPIO"
+    },
+    {
+      "codigo": "2210805",
+      "uf": "PI",
+      "nome": "SIMPLÍCIO MENDES"
+    },
+    {
+      "codigo": "2202117",
+      "uf": "PI",
+      "nome": "CAMPO ALEGRE DO FIDALGO"
+    },
+    {
+      "codigo": "2202133",
+      "uf": "PI",
+      "nome": "CAMPO GRANDE DO PIAUÍ"
+    },
+    {
+      "codigo": "2210904",
+      "uf": "PI",
+      "nome": "SOCORRO DO PIAUÍ"
+    },
+    {
+      "codigo": "2202174",
+      "uf": "PI",
+      "nome": "CAMPO LARGO DO PIAUÍ"
+    },
+    {
+      "codigo": "2202208",
+      "uf": "PI",
+      "nome": "CAMPO MAIOR"
+    },
+    {
+      "codigo": "2210938",
+      "uf": "PI",
+      "nome": "SUSSUAPARA"
+    },
+    {
+      "codigo": "2206209",
+      "uf": "PI",
+      "nome": "MIGUEL ALVES"
+    },
+    {
+      "codigo": "2206308",
+      "uf": "PI",
+      "nome": "MIGUEL LEÃO"
+    },
+    {
+      "codigo": "2202251",
+      "uf": "PI",
+      "nome": "CANAVIEIRA"
+    },
+    {
+      "codigo": "2206357",
+      "uf": "PI",
+      "nome": "MILTON BRANDÃO"
+    },
+    {
+      "codigo": "2210953",
+      "uf": "PI",
+      "nome": "TAMBORIL DO PIAUÍ"
+    },
+    {
+      "codigo": "2210979",
+      "uf": "PI",
+      "nome": "TANQUE DO PIAUÍ"
+    },
+    {
+      "codigo": "2202307",
+      "uf": "PI",
+      "nome": "CANTO DO BURITI"
+    },
+    {
+      "codigo": "2206407",
+      "uf": "PI",
+      "nome": "MONSENHOR GIL"
+    },
+    {
+      "codigo": "2206506",
+      "uf": "PI",
+      "nome": "MONSENHOR HIPÓLITO"
+    },
+    {
+      "codigo": "2202406",
+      "uf": "PI",
+      "nome": "CAPITÃO DE CAMPOS"
+    },
+    {
+      "codigo": "2202455",
+      "uf": "PI",
+      "nome": "CAPITÃO GERVÁSIO OLIVEIRA"
+    },
+    {
+      "codigo": "2206605",
+      "uf": "PI",
+      "nome": "MONTE ALEGRE DO PIAUÍ"
+    },
+    {
+      "codigo": "2202505",
+      "uf": "PI",
+      "nome": "CARACOL"
+    },
+    {
+      "codigo": "2202539",
+      "uf": "PI",
+      "nome": "CARAÚBAS DO PIAUÍ"
+    },
+    {
+      "codigo": "2211001",
+      "uf": "PI",
+      "nome": "TERESINA"
+    },
+    {
+      "codigo": "2202554",
+      "uf": "PI",
+      "nome": "CARIDADE DO PIAUÍ"
+    },
+    {
+      "codigo": "2206654",
+      "uf": "PI",
+      "nome": "MORRO CABEÇA NO TEMPO"
+    },
+    {
+      "codigo": "2206670",
+      "uf": "PI",
+      "nome": "MORRO DO CHAPÉU DO PIAUÍ"
+    },
+    {
+      "codigo": "2206696",
+      "uf": "PI",
+      "nome": "MURICI DOS PORTELAS"
+    },
+    {
+      "codigo": "2202604",
+      "uf": "PI",
+      "nome": "CASTELO DO PIAUÍ"
+    },
+    {
+      "codigo": "2206704",
+      "uf": "PI",
+      "nome": "NAZARÉ DO PIAUÍ"
+    },
+    {
+      "codigo": "2206720",
+      "uf": "PI",
+      "nome": "NAZÁRIA"
+    },
+    {
+      "codigo": "2202653",
+      "uf": "PI",
+      "nome": "CAXINGÓ"
+    },
+    {
+      "codigo": "2206753",
+      "uf": "PI",
+      "nome": "NOSSA SENHORA DE NAZARÉ"
+    },
+    {
+      "codigo": "2206803",
+      "uf": "PI",
+      "nome": "NOSSA SENHORA DOS REMÉDIOS"
+    },
+    {
+      "codigo": "2211100",
+      "uf": "PI",
+      "nome": "UNIÃO"
+    },
+    {
+      "codigo": "2202703",
+      "uf": "PI",
+      "nome": "COCAL"
+    },
+    {
+      "codigo": "2202711",
+      "uf": "PI",
+      "nome": "COCAL DE TELHA"
+    },
+    {
+      "codigo": "2202729",
+      "uf": "PI",
+      "nome": "COCAL DOS ALVES"
+    },
+    {
+      "codigo": "2211209",
+      "uf": "PI",
+      "nome": "URUÇUÍ"
+    },
+    {
+      "codigo": "2202737",
+      "uf": "PI",
+      "nome": "COIVARAS"
+    },
+    {
+      "codigo": "2202752",
+      "uf": "PI",
+      "nome": "COLÔNIA DO GURGUÉIA"
+    },
+    {
+      "codigo": "2202778",
+      "uf": "PI",
+      "nome": "COLÔNIA DO PIAUÍ"
+    },
+    {
+      "codigo": "2211308",
+      "uf": "PI",
+      "nome": "VALENÇA DO PIAUÍ"
+    },
+    {
+      "codigo": "2207959",
+      "uf": "PI",
+      "nome": "NOVA SANTA RITA"
+    },
+    {
+      "codigo": "2202802",
+      "uf": "PI",
+      "nome": "CONCEIÇÃO DO CANINDÉ"
+    },
+    {
+      "codigo": "2211357",
+      "uf": "PI",
+      "nome": "VÁRZEA BRANCA"
+    },
+    {
+      "codigo": "2211407",
+      "uf": "PI",
+      "nome": "VÁRZEA GRANDE"
+    },
+    {
+      "codigo": "2206902",
+      "uf": "PI",
+      "nome": "NOVO ORIENTE DO PIAUÍ"
+    },
+    {
+      "codigo": "2211506",
+      "uf": "PI",
+      "nome": "VERA MENDES"
+    },
+    {
+      "codigo": "2206951",
+      "uf": "PI",
+      "nome": "NOVO SANTO ANTÔNIO"
+    },
+    {
+      "codigo": "2207009",
+      "uf": "PI",
+      "nome": "OEIRAS"
+    },
+    {
+      "codigo": "2207108",
+      "uf": "PI",
+      "nome": "OLHO D'ÁGUA DO PIAUÍ"
+    },
+    {
+      "codigo": "2202851",
+      "uf": "PI",
+      "nome": "CORONEL JOSÉ DIAS"
+    },
+    {
+      "codigo": "2211605",
+      "uf": "PI",
+      "nome": "VILA NOVA DO PIAUÍ"
+    },
+    {
+      "codigo": "2202901",
+      "uf": "PI",
+      "nome": "CORRENTE"
+    },
+    {
+      "codigo": "2211704",
+      "uf": "PI",
+      "nome": "WALL FERRAZ"
+    },
+    {
+      "codigo": "2207207",
+      "uf": "PI",
+      "nome": "PADRE MARCOS"
+    },
+    {
+      "codigo": "2207306",
+      "uf": "PI",
+      "nome": "PAES LANDIM"
+    },
+    {
+      "codigo": "2203008",
+      "uf": "PI",
+      "nome": "CRISTALÂNDIA DO PIAUÍ"
+    },
+    {
+      "codigo": "2203107",
+      "uf": "PI",
+      "nome": "CRISTINO CASTRO"
+    },
+    {
+      "codigo": "2207355",
+      "uf": "PI",
+      "nome": "PAJEÚ DO PIAUÍ"
+    },
+    {
+      "codigo": "2207405",
+      "uf": "PI",
+      "nome": "PALMEIRA DO PIAUÍ"
+    },
+    {
+      "codigo": "2207504",
+      "uf": "PI",
+      "nome": "PALMEIRAIS"
+    },
+    {
+      "codigo": "2203206",
+      "uf": "PI",
+      "nome": "CURIMATÁ"
+    },
+    {
+      "codigo": "2203230",
+      "uf": "PI",
+      "nome": "CURRAIS"
+    },
+    {
+      "codigo": "2207553",
+      "uf": "PI",
+      "nome": "PAQUETÁ"
+    },
+    {
+      "codigo": "2203271",
+      "uf": "PI",
+      "nome": "CURRAL NOVO DO PIAUÍ"
+    },
+    {
+      "codigo": "2203255",
+      "uf": "PI",
+      "nome": "CURRALINHOS"
+    },
+    {
+      "codigo": "2203305",
+      "uf": "PI",
+      "nome": "DEMERVAL LOBÃO"
+    },
+    {
+      "codigo": "2203354",
+      "uf": "PI",
+      "nome": "DIRCEU ARCOVERDE"
+    },
+    {
+      "codigo": "2207603",
+      "uf": "PI",
+      "nome": "PARNAGUÁ"
+    },
+    {
+      "codigo": "2207702",
+      "uf": "PI",
+      "nome": "PARNAÍBA"
+    },
+    {
+      "codigo": "2207751",
+      "uf": "PI",
+      "nome": "PASSAGEM FRANCA DO PIAUÍ"
+    },
+    {
+      "codigo": "2203404",
+      "uf": "PI",
+      "nome": "DOM EXPEDITO LOPES"
+    },
+    {
+      "codigo": "2203453",
+      "uf": "PI",
+      "nome": "DOM INOCÊNCIO"
+    },
+    {
+      "codigo": "2207777",
+      "uf": "PI",
+      "nome": "PATOS DO PIAUÍ"
+    },
+    {
+      "codigo": "2203420",
+      "uf": "PI",
+      "nome": "DOMINGOS MOURÃO"
+    },
+    {
+      "codigo": "2207793",
+      "uf": "PI",
+      "nome": "PAU D'ARCO DO PIAUÍ"
+    },
+    {
+      "codigo": "2207801",
+      "uf": "PI",
+      "nome": "PAULISTANA"
+    },
+    {
+      "codigo": "2207850",
+      "uf": "PI",
+      "nome": "PAVUSSU"
+    },
+    {
+      "codigo": "2203503",
+      "uf": "PI",
+      "nome": "ELESBÃO VELOSO"
+    },
+    {
+      "codigo": "2203602",
+      "uf": "PI",
+      "nome": "ELISEU MARTINS"
+    },
+    {
+      "codigo": "2207900",
+      "uf": "PI",
+      "nome": "PEDRO II"
+    },
+    {
+      "codigo": "2207934",
+      "uf": "PI",
+      "nome": "PEDRO LAURENTINO"
+    },
+    {
+      "codigo": "2203701",
+      "uf": "PI",
+      "nome": "ESPERANTINA"
+    },
+    {
+      "codigo": "2208007",
+      "uf": "PI",
+      "nome": "PICOS"
+    },
+    {
+      "codigo": "2208106",
+      "uf": "PI",
+      "nome": "PIMENTEIRAS"
+    },
+    {
+      "codigo": "2203750",
+      "uf": "PI",
+      "nome": "FARTURA DO PIAUÍ"
+    },
+    {
+      "codigo": "2208205",
+      "uf": "PI",
+      "nome": "PIO IX"
+    },
+    {
+      "codigo": "2208304",
+      "uf": "PI",
+      "nome": "PIRACURUCA"
+    },
+    {
+      "codigo": "2203800",
+      "uf": "PI",
+      "nome": "FLORES DO PIAUÍ"
+    },
+    {
+      "codigo": "2203859",
+      "uf": "PI",
+      "nome": "FLORESTA DO PIAUÍ"
+    },
+    {
+      "codigo": "2208403",
+      "uf": "PI",
+      "nome": "PIRIPIRI"
+    },
+    {
+      "codigo": "2203909",
+      "uf": "PI",
+      "nome": "FLORIANO"
+    },
+    {
+      "codigo": "2204006",
+      "uf": "PI",
+      "nome": "FRANCINÓPOLIS"
+    },
+    {
+      "codigo": "2204105",
+      "uf": "PI",
+      "nome": "FRANCISCO AYRES"
+    },
+    {
+      "codigo": "2204154",
+      "uf": "PI",
+      "nome": "FRANCISCO MACEDO"
+    },
+    {
+      "codigo": "2204204",
+      "uf": "PI",
+      "nome": "FRANCISCO SANTOS"
+    },
+    {
+      "codigo": "2204303",
+      "uf": "PI",
+      "nome": "FRONTEIRAS"
+    },
+    {
+      "codigo": "2208502",
+      "uf": "PI",
+      "nome": "PORTO"
+    },
+    {
+      "codigo": "2204352",
+      "uf": "PI",
+      "nome": "GEMINIANO"
+    },
+    {
+      "codigo": "2204402",
+      "uf": "PI",
+      "nome": "GILBUÉS"
+    },
+    {
+      "codigo": "2208601",
+      "uf": "PI",
+      "nome": "PRATA DO PIAUÍ"
+    },
+    {
+      "codigo": "2208650",
+      "uf": "PI",
+      "nome": "QUEIMADA NOVA"
+    },
+    {
+      "codigo": "2204550",
+      "uf": "PI",
+      "nome": "GUARIBAS"
+    },
+    {
+      "codigo": "2400109",
+      "uf": "RN",
+      "nome": "ACARI"
+    },
+    {
+      "codigo": "2400208",
+      "uf": "RN",
+      "nome": "AÇU"
+    },
+    {
+      "codigo": "2400307",
+      "uf": "RN",
+      "nome": "AFONSO BEZERRA"
+    },
+    {
+      "codigo": "2410702",
+      "uf": "RN",
+      "nome": "RIACHO DA CRUZ"
+    },
+    {
+      "codigo": "2410801",
+      "uf": "RN",
+      "nome": "RIACHO DE SANTANA"
+    },
+    {
+      "codigo": "2410900",
+      "uf": "RN",
+      "nome": "RIACHUELO"
+    },
+    {
+      "codigo": "2400406",
+      "uf": "RN",
+      "nome": "ÁGUA NOVA"
+    },
+    {
+      "codigo": "2404606",
+      "uf": "RN",
+      "nome": "IELMO MARINHO"
+    },
+    {
+      "codigo": "2400505",
+      "uf": "RN",
+      "nome": "ALEXANDRIA"
+    },
+    {
+      "codigo": "2400604",
+      "uf": "RN",
+      "nome": "ALMINO AFONSO"
+    },
+    {
+      "codigo": "2400703",
+      "uf": "RN",
+      "nome": "ALTO DO RODRIGUES"
+    },
+    {
+      "codigo": "2411007",
+      "uf": "RN",
+      "nome": "RODOLFO FERNANDES"
+    },
+    {
+      "codigo": "2404705",
+      "uf": "RN",
+      "nome": "IPANGUAÇU"
+    },
+    {
+      "codigo": "2411106",
+      "uf": "RN",
+      "nome": "RUY BARBOSA"
+    },
+    {
+      "codigo": "2404804",
+      "uf": "RN",
+      "nome": "IPUEIRA"
+    },
+    {
+      "codigo": "2400802",
+      "uf": "RN",
+      "nome": "ANGICOS"
+    },
+    {
+      "codigo": "2411205",
+      "uf": "RN",
+      "nome": "SANTA CRUZ"
+    },
+    {
+      "codigo": "2400901",
+      "uf": "RN",
+      "nome": "ANTÔNIO MARTINS"
+    },
+    {
+      "codigo": "2404853",
+      "uf": "RN",
+      "nome": "ITAJÁ"
+    },
+    {
+      "codigo": "2401008",
+      "uf": "RN",
+      "nome": "APODI"
+    },
+    {
+      "codigo": "2409332",
+      "uf": "RN",
+      "nome": "SANTA MARIA"
+    },
+    {
+      "codigo": "2404903",
+      "uf": "RN",
+      "nome": "ITAÚ"
+    },
+    {
+      "codigo": "2401107",
+      "uf": "RN",
+      "nome": "AREIA BRANCA"
+    },
+    {
+      "codigo": "2411403",
+      "uf": "RN",
+      "nome": "SANTANA DO MATOS"
+    },
+    {
+      "codigo": "2405009",
+      "uf": "RN",
+      "nome": "JAÇANÃ"
+    },
+    {
+      "codigo": "2411429",
+      "uf": "RN",
+      "nome": "SANTANA DO SERIDÓ"
+    },
+    {
+      "codigo": "2401305",
+      "uf": "RN",
+      "nome": "AUGUSTO SEVERO"
+    },
+    {
+      "codigo": "2411502",
+      "uf": "RN",
+      "nome": "SANTO ANTÔNIO"
+    },
+    {
+      "codigo": "2405108",
+      "uf": "RN",
+      "nome": "JANDAÍRA"
+    },
+    {
+      "codigo": "2405207",
+      "uf": "RN",
+      "nome": "JANDUÍS"
+    },
+    {
+      "codigo": "2405306",
+      "uf": "RN",
+      "nome": "JANUÁRIO CICCO"
+    },
+    {
+      "codigo": "2405405",
+      "uf": "RN",
+      "nome": "JAPI"
+    },
+    {
+      "codigo": "2411601",
+      "uf": "RN",
+      "nome": "SÃO BENTO DO NORTE"
+    },
+    {
+      "codigo": "2405504",
+      "uf": "RN",
+      "nome": "JARDIM DE ANGICOS"
+    },
+    {
+      "codigo": "2405603",
+      "uf": "RN",
+      "nome": "JARDIM DE PIRANHAS"
+    },
+    {
+      "codigo": "2411700",
+      "uf": "RN",
+      "nome": "SÃO BENTO DO TRAIRÍ"
+    },
+    {
+      "codigo": "2405702",
+      "uf": "RN",
+      "nome": "JARDIM DO SERIDÓ"
+    },
+    {
+      "codigo": "2401453",
+      "uf": "RN",
+      "nome": "BARAÚNA"
+    },
+    {
+      "codigo": "2401503",
+      "uf": "RN",
+      "nome": "BARCELONA"
+    },
+    {
+      "codigo": "2411809",
+      "uf": "RN",
+      "nome": "SÃO FERNANDO"
+    },
+    {
+      "codigo": "2405801",
+      "uf": "RN",
+      "nome": "JOÃO CÂMARA"
+    },
+    {
+      "codigo": "2405900",
+      "uf": "RN",
+      "nome": "JOÃO DIAS"
+    },
+    {
+      "codigo": "2411908",
+      "uf": "RN",
+      "nome": "SÃO FRANCISCO DO OESTE"
+    },
+    {
+      "codigo": "2406007",
+      "uf": "RN",
+      "nome": "JOSÉ DA PENHA"
+    },
+    {
+      "codigo": "2406106",
+      "uf": "RN",
+      "nome": "JUCURUTU"
+    },
+    {
+      "codigo": "2401602",
+      "uf": "RN",
+      "nome": "BENTO FERNANDES"
+    },
+    {
+      "codigo": "2412104",
+      "uf": "RN",
+      "nome": "SÃO JOÃO DO SABUGI"
+    },
+    {
+      "codigo": "2406205",
+      "uf": "RN",
+      "nome": "LAGOA D'ANTA"
+    },
+    {
+      "codigo": "2406304",
+      "uf": "RN",
+      "nome": "LAGOA DE PEDRAS"
+    },
+    {
+      "codigo": "2406403",
+      "uf": "RN",
+      "nome": "LAGOA DE VELHOS"
+    },
+    {
+      "codigo": "2406502",
+      "uf": "RN",
+      "nome": "LAGOA NOVA"
+    },
+    {
+      "codigo": "2401651",
+      "uf": "RN",
+      "nome": "BODÓ"
+    },
+    {
+      "codigo": "2412302",
+      "uf": "RN",
+      "nome": "SÃO JOSÉ DO CAMPESTRE"
+    },
+    {
+      "codigo": "2401701",
+      "uf": "RN",
+      "nome": "BOM JESUS"
+    },
+    {
+      "codigo": "2406700",
+      "uf": "RN",
+      "nome": "LAJES"
+    },
+    {
+      "codigo": "2406809",
+      "uf": "RN",
+      "nome": "LAJES PINTADAS"
+    },
+    {
+      "codigo": "2412401",
+      "uf": "RN",
+      "nome": "SÃO JOSÉ DO SERIDÓ"
+    },
+    {
+      "codigo": "2412500",
+      "uf": "RN",
+      "nome": "SÃO MIGUEL"
+    },
+    {
+      "codigo": "2412559",
+      "uf": "RN",
+      "nome": "SÃO MIGUEL DO GOSTOSO"
+    },
+    {
+      "codigo": "2412609",
+      "uf": "RN",
+      "nome": "SÃO PAULO DO POTENGI"
+    },
+    {
+      "codigo": "2412708",
+      "uf": "RN",
+      "nome": "SÃO PEDRO"
+    },
+    {
+      "codigo": "2406908",
+      "uf": "RN",
+      "nome": "LUCRÉCIA"
+    },
+    {
+      "codigo": "2407005",
+      "uf": "RN",
+      "nome": "LUÍS GOMES"
+    },
+    {
+      "codigo": "2412807",
+      "uf": "RN",
+      "nome": "SÃO RAFAEL"
+    },
+    {
+      "codigo": "2407203",
+      "uf": "RN",
+      "nome": "MACAU"
+    },
+    {
+      "codigo": "2412906",
+      "uf": "RN",
+      "nome": "SÃO TOMÉ"
+    },
+    {
+      "codigo": "2413003",
+      "uf": "RN",
+      "nome": "SÃO VICENTE"
+    },
+    {
+      "codigo": "2407252",
+      "uf": "RN",
+      "nome": "MAJOR SALES"
+    },
+    {
+      "codigo": "2413102",
+      "uf": "RN",
+      "nome": "SENADOR ELÓI DE SOUZA"
+    },
+    {
+      "codigo": "2401859",
+      "uf": "RN",
+      "nome": "CAIÇARA DO NORTE"
+    },
+    {
+      "codigo": "2401909",
+      "uf": "RN",
+      "nome": "CAIÇARA DO RIO DO VENTO"
+    },
+    {
+      "codigo": "2407302",
+      "uf": "RN",
+      "nome": "MARCELINO VIEIRA"
+    },
+    {
+      "codigo": "2402006",
+      "uf": "RN",
+      "nome": "CAICÓ"
+    },
+    {
+      "codigo": "2410306",
+      "uf": "RN",
+      "nome": "SERRA CAIADA"
+    },
+    {
+      "codigo": "2413300",
+      "uf": "RN",
+      "nome": "SERRA DE SÃO BENTO"
+    },
+    {
+      "codigo": "2413359",
+      "uf": "RN",
+      "nome": "SERRA DO MEL"
+    },
+    {
+      "codigo": "2413409",
+      "uf": "RN",
+      "nome": "SERRA NEGRA DO NORTE"
+    },
+    {
+      "codigo": "2413508",
+      "uf": "RN",
+      "nome": "SERRINHA"
+    },
+    {
+      "codigo": "2413557",
+      "uf": "RN",
+      "nome": "SERRINHA DOS PINTOS"
+    },
+    {
+      "codigo": "2407401",
+      "uf": "RN",
+      "nome": "MARTINS"
+    },
+    {
+      "codigo": "2413607",
+      "uf": "RN",
+      "nome": "SEVERIANO MELO"
+    },
+    {
+      "codigo": "2413706",
+      "uf": "RN",
+      "nome": "SÍTIO NOVO"
+    },
+    {
+      "codigo": "2402105",
+      "uf": "RN",
+      "nome": "CAMPO REDONDO"
+    },
+    {
+      "codigo": "2407609",
+      "uf": "RN",
+      "nome": "MESSIAS TARGINO"
+    },
+    {
+      "codigo": "2413805",
+      "uf": "RN",
+      "nome": "TABOLEIRO GRANDE"
+    },
+    {
+      "codigo": "2413904",
+      "uf": "RN",
+      "nome": "TAIPU"
+    },
+    {
+      "codigo": "2414001",
+      "uf": "RN",
+      "nome": "TANGARÁ"
+    },
+    {
+      "codigo": "2414100",
+      "uf": "RN",
+      "nome": "TENENTE ANANIAS"
+    },
+    {
+      "codigo": "2414159",
+      "uf": "RN",
+      "nome": "TENENTE LAURENTINO CRUZ"
+    },
+    {
+      "codigo": "2407906",
+      "uf": "RN",
+      "nome": "MONTE DAS GAMELEIRAS"
+    },
+    {
+      "codigo": "2402303",
+      "uf": "RN",
+      "nome": "CARAÚBAS"
+    },
+    {
+      "codigo": "2411056",
+      "uf": "RN",
+      "nome": "TIBAU"
+    },
+    {
+      "codigo": "2414308",
+      "uf": "RN",
+      "nome": "TIMBAÚBA DOS BATISTAS"
+    },
+    {
+      "codigo": "2402402",
+      "uf": "RN",
+      "nome": "CARNAÚBA DOS DANTAS"
+    },
+    {
+      "codigo": "2402501",
+      "uf": "RN",
+      "nome": "CARNAUBAIS"
+    },
+    {
+      "codigo": "2408003",
+      "uf": "RN",
+      "nome": "MOSSORÓ"
+    },
+    {
+      "codigo": "2414407",
+      "uf": "RN",
+      "nome": "TOUROS"
+    },
+    {
+      "codigo": "2414456",
+      "uf": "RN",
+      "nome": "TRIUNFO POTIGUAR"
+    },
+    {
+      "codigo": "2402600",
+      "uf": "RN",
+      "nome": "CEARÁ-MIRIM"
+    },
+    {
+      "codigo": "2402709",
+      "uf": "RN",
+      "nome": "CERRO CORÁ"
+    },
+    {
+      "codigo": "2408300",
+      "uf": "RN",
+      "nome": "NOVA CRUZ"
+    },
+    {
+      "codigo": "2414506",
+      "uf": "RN",
+      "nome": "UMARIZAL"
+    },
+    {
+      "codigo": "2414605",
+      "uf": "RN",
+      "nome": "UPANEMA"
+    },
+    {
+      "codigo": "2414753",
+      "uf": "RN",
+      "nome": "VENHA-VER"
+    },
+    {
+      "codigo": "2408409",
+      "uf": "RN",
+      "nome": "OLHO D'ÁGUA DO BORGES"
+    },
+    {
+      "codigo": "2414902",
+      "uf": "RN",
+      "nome": "VIÇOSA"
+    },
+    {
+      "codigo": "2402808",
+      "uf": "RN",
+      "nome": "CORONEL EZEQUIEL"
+    },
+    {
+      "codigo": "2402907",
+      "uf": "RN",
+      "nome": "CORONEL JOÃO PESSOA"
+    },
+    {
+      "codigo": "2408508",
+      "uf": "RN",
+      "nome": "OURO BRANCO"
+    },
+    {
+      "codigo": "2403004",
+      "uf": "RN",
+      "nome": "CRUZETA"
+    },
+    {
+      "codigo": "2403103",
+      "uf": "RN",
+      "nome": "CURRAIS NOVOS"
+    },
+    {
+      "codigo": "2408607",
+      "uf": "RN",
+      "nome": "PARANÁ"
+    },
+    {
+      "codigo": "2408706",
+      "uf": "RN",
+      "nome": "PARAÚ"
+    },
+    {
+      "codigo": "2408805",
+      "uf": "RN",
+      "nome": "PARAZINHO"
+    },
+    {
+      "codigo": "2408904",
+      "uf": "RN",
+      "nome": "PARELHAS"
+    },
+    {
+      "codigo": "2409100",
+      "uf": "RN",
+      "nome": "PASSA E FICA"
+    },
+    {
+      "codigo": "2409308",
+      "uf": "RN",
+      "nome": "PATU"
+    },
+    {
+      "codigo": "2409407",
+      "uf": "RN",
+      "nome": "PAU DOS FERROS"
+    },
+    {
+      "codigo": "2403202",
+      "uf": "RN",
+      "nome": "DOUTOR SEVERIANO"
+    },
+    {
+      "codigo": "2409506",
+      "uf": "RN",
+      "nome": "PEDRA GRANDE"
+    },
+    {
+      "codigo": "2409605",
+      "uf": "RN",
+      "nome": "PEDRA PRETA"
+    },
+    {
+      "codigo": "2403301",
+      "uf": "RN",
+      "nome": "ENCANTO"
+    },
+    {
+      "codigo": "2409704",
+      "uf": "RN",
+      "nome": "PEDRO AVELINO"
+    },
+    {
+      "codigo": "2403400",
+      "uf": "RN",
+      "nome": "EQUADOR"
+    },
+    {
+      "codigo": "2409902",
+      "uf": "RN",
+      "nome": "PENDÊNCIAS"
+    },
+    {
+      "codigo": "2410009",
+      "uf": "RN",
+      "nome": "PILÕES"
+    },
+    {
+      "codigo": "2403707",
+      "uf": "RN",
+      "nome": "FELIPE GUERRA"
+    },
+    {
+      "codigo": "2403756",
+      "uf": "RN",
+      "nome": "FERNANDO PEDROZA"
+    },
+    {
+      "codigo": "2403806",
+      "uf": "RN",
+      "nome": "FLORÂNIA"
+    },
+    {
+      "codigo": "2410108",
+      "uf": "RN",
+      "nome": "POÇO BRANCO"
+    },
+    {
+      "codigo": "2403905",
+      "uf": "RN",
+      "nome": "FRANCISCO DANTAS"
+    },
+    {
+      "codigo": "2404002",
+      "uf": "RN",
+      "nome": "FRUTUOSO GOMES"
+    },
+    {
+      "codigo": "2404101",
+      "uf": "RN",
+      "nome": "GALINHOS"
+    },
+    {
+      "codigo": "2410207",
+      "uf": "RN",
+      "nome": "PORTALEGRE"
+    },
+    {
+      "codigo": "2410256",
+      "uf": "RN",
+      "nome": "PORTO DO MANGUE"
+    },
+    {
+      "codigo": "2404309",
+      "uf": "RN",
+      "nome": "GOVERNADOR DIX-SEPT ROSADO"
+    },
+    {
+      "codigo": "2404408",
+      "uf": "RN",
+      "nome": "GROSSOS"
+    },
+    {
+      "codigo": "2404507",
+      "uf": "RN",
+      "nome": "GUAMARÉ"
+    },
+    {
+      "codigo": "2410405",
+      "uf": "RN",
+      "nome": "PUREZA"
+    },
+    {
+      "codigo": "2410504",
+      "uf": "RN",
+      "nome": "RAFAEL FERNANDES"
+    },
+    {
+      "codigo": "2410603",
+      "uf": "RN",
+      "nome": "RAFAEL GODEIRO"
+    },
+    {
+      "codigo": "2806008",
+      "uf": "SE",
+      "nome": "RIBEIRÓPOLIS"
+    },
+    {
+      "codigo": "2803104",
+      "uf": "SE",
+      "nome": "ITABI"
+    },
+    {
+      "codigo": "2803500",
+      "uf": "SE",
+      "nome": "LAGARTO"
+    },
+    {
+      "codigo": "2807105",
+      "uf": "SE",
+      "nome": "SIMÃO DIAS"
+    },
+    {
+      "codigo": "2801108",
+      "uf": "SE",
+      "nome": "CANHOBA"
+    },
+    {
+      "codigo": "2801207",
+      "uf": "SE",
+      "nome": "CANINDÉ DE SÃO FRANCISCO"
+    },
+    {
+      "codigo": "2804201",
+      "uf": "SE",
+      "nome": "MONTE ALEGRE DE SERGIPE"
+    },
+    {
+      "codigo": "2807303",
+      "uf": "SE",
+      "nome": "TELHA"
+    },
+    {
+      "codigo": "2801405",
+      "uf": "SE",
+      "nome": "CARIRA"
+    },
+    {
+      "codigo": "2807402",
+      "uf": "SE",
+      "nome": "TOBIAS BARRETO"
+    },
+    {
+      "codigo": "2804458",
+      "uf": "SE",
+      "nome": "NOSSA SENHORA APARECIDA"
+    },
+    {
+      "codigo": "2804508",
+      "uf": "SE",
+      "nome": "NOSSA SENHORA DA GLÓRIA"
+    },
+    {
+      "codigo": "2804706",
+      "uf": "SE",
+      "nome": "NOSSA SENHORA DE LOURDES"
+    },
+    {
+      "codigo": "2805000",
+      "uf": "SE",
+      "nome": "PEDRA MOLE"
+    },
+    {
+      "codigo": "2805208",
+      "uf": "SE",
+      "nome": "PINHÃO"
+    },
+    {
+      "codigo": "2802205",
+      "uf": "SE",
+      "nome": "FEIRA NOVA"
+    },
+    {
+      "codigo": "2805406",
+      "uf": "SE",
+      "nome": "POÇO REDONDO"
+    },
+    {
+      "codigo": "2805505",
+      "uf": "SE",
+      "nome": "POÇO VERDE"
+    },
+    {
+      "codigo": "2802304",
+      "uf": "SE",
+      "nome": "FREI PAULO"
+    },
+    {
+      "codigo": "2802403",
+      "uf": "SE",
+      "nome": "GARARU"
+    },
+    {
+      "codigo": "2805604",
+      "uf": "SE",
+      "nome": "PORTO DA FOLHA"
+    },
+    {
+      "codigo": "2802601",
+      "uf": "SE",
+      "nome": "GRACHO CARDOSO"
+    },
+    {
+      "codigo": "2805703",
+      "uf": "SE",
+      "nome": "PROPRIÁ"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "fonte_url": "https://www.gov.br/sudene/pt-br/centrais-de-conteudo/8-relatoriometodologia_semiarido2021_v9_versaodefinitiva__1_.pdf",
+  "paginas_impressas": [
+    136,
+    137
+  ],
+  "metodo": "Transcrição independente da tabela Retirada de 50 municípios, Anexo III, conferência por geocódigo",
+  "referencia": "2022-12-31",
+  "registros": [
+    {
+      "codigo": "2700300",
+      "uf": "AL"
+    },
+    {
+      "codigo": "2702009",
+      "uf": "AL"
+    },
+    {
+      "codigo": "2704104",
+      "uf": "AL"
+    },
+    {
+      "codigo": "2707602",
+      "uf": "AL"
+    },
+    {
+      "codigo": "2913507",
+      "uf": "BA"
+    },
+    {
+      "codigo": "2916807",
+      "uf": "BA"
+    },
+    {
+      "codigo": "2917102",
+      "uf": "BA"
+    },
+    {
+      "codigo": "2925402",
+      "uf": "BA"
+    },
+    {
+      "codigo": "2302057",
+      "uf": "CE"
+    },
+    {
+      "codigo": "2303907",
+      "uf": "CE"
+    },
+    {
+      "codigo": "2305233",
+      "uf": "CE"
+    },
+    {
+      "codigo": "2307254",
+      "uf": "CE"
+    },
+    {
+      "codigo": "3105202",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3125606",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3134707",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3136504",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3140555",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3156601",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3157104",
+      "uf": "MG"
+    },
+    {
+      "codigo": "3158102",
+      "uf": "MG"
+    },
+    {
+      "codigo": "2502706",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2505204",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2505808",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2508208",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2511608",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2511707",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2511806",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2515609",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2515906",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2515930",
+      "uf": "PB"
+    },
+    {
+      "codigo": "2602407",
+      "uf": "PE"
+    },
+    {
+      "codigo": "2604700",
+      "uf": "PE"
+    },
+    {
+      "codigo": "2608602",
+      "uf": "PE"
+    },
+    {
+      "codigo": "2608701",
+      "uf": "PE"
+    },
+    {
+      "codigo": "2610103",
+      "uf": "PE"
+    },
+    {
+      "codigo": "2205706",
+      "uf": "PI"
+    },
+    {
+      "codigo": "2401800",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2406601",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2407104",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2407807",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2409209",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2414704",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2414803",
+      "uf": "RN"
+    },
+    {
+      "codigo": "2800100",
+      "uf": "SE"
+    },
+    {
+      "codigo": "2800209",
+      "uf": "SE"
+    },
+    {
+      "codigo": "2801603",
+      "uf": "SE"
+    },
+    {
+      "codigo": "2801900",
+      "uf": "SE"
+    },
+    {
+      "codigo": "2803708",
+      "uf": "SE"
+    },
+    {
+      "codigo": "2804607",
+      "uf": "SE"
+    },
+    {
+      "codigo": "2807006",
+      "uf": "SE"
+    }
+  ]
+}
