@@ -31,7 +31,7 @@ function startWrangler() {
 async function waitForHealth() {
   for (let i = 0; i < 60; i += 1) {
     try {
-      const response = await fetch(`${BASE}/health`);
+      const response = await fetch(`${BASE}/health`, { signal: AbortSignal.timeout(2000) });
       if (response.status === 200) return;
     } catch {}
     await sleep(1000);
@@ -49,6 +49,7 @@ async function postRpc(body, session) {
     method: "POST",
     headers,
     body: JSON.stringify(body),
+    signal: AbortSignal.timeout(30000),
   });
 }
 
@@ -274,6 +275,9 @@ try {
     body: '{"jsonrpc":"2.0","id":160,"method":"tools/list",',
   });
   const malformedText = await malformed.text();
+  if (malformed.status === 429 || malformed.status >= 500) {
+    throw new Error(`JSON malformado: falha não atribuível ao protocolo HTTP ${malformed.status}`);
+  }
   if (malformed.status < 400) {
     let rejected = false;
     try {
@@ -331,7 +335,7 @@ try {
     body: JSON.stringify({ jsonrpc: "2.0", id: 171, method: "tools/list", params: {} }),
   });
   const acceptTexto = await acceptInvalido.text();
-  if (acceptInvalido.status === 429) throw new Error("Teste Accept mascarado pelo rate limit");
+  if (acceptInvalido.status === 429 || acceptInvalido.status >= 500) throw new Error("Teste Accept mascarado pelo rate limit");
   if (acceptInvalido.status < 400) {
     let erro = false;
     try { erro = Boolean(readRpcPayload(acceptTexto).error); } catch {}
@@ -352,7 +356,7 @@ try {
     body: JSON.stringify({ jsonrpc: "2.0", id: 175, method: "tools/list", params: {} }),
   });
   const wrongText = await wrongType.text();
-  if (wrongType.status === 429) throw new Error("Content-Type: teste mascarado por rate limit");
+  if (wrongType.status === 429 || wrongType.status >= 500) throw new Error("Content-Type: teste mascarado por rate limit");
   if (wrongType.status < 400) {
     let errorResponse = false;
     try { errorResponse = Boolean(readRpcPayload(wrongText).error); } catch {}
@@ -387,6 +391,30 @@ try {
     }
   }
   console.log("HTTP SEQUENCIAL E CONCORRENTE OK");
+
+  await sleep(4000);
+  // Stateless session contract and exact JSON-RPC correlation.
+  for (const id of [201, "correlation-202"]) {
+    const response = await postRpc({ jsonrpc: "2.0", id, method: "tools/list", params: {} }, session);
+    const payload = readRpcPayload(await response.text());
+    if (response.status !== 200 || payload.jsonrpc !== "2.0" || payload.id !== id ||
+        payload.error || payload.result?.tools?.length !== 24) {
+      throw new Error("JSON-RPC correlation failed: " + JSON.stringify({ id, status: response.status, received: payload.id }));
+    }
+  }
+  console.log("JSON-RPC NUMERIC AND STRING IDS OK");
+
+  const unknownSession = await postRpc({ jsonrpc: "2.0", id: 203, method: "tools/list", params: {} }, "unknown-session-ci");
+  const unknownPayload = readRpcPayload(await unknownSession.text());
+  if (unknownSession.status !== 200 || unknownPayload.id !== 203 || unknownPayload.result?.tools?.length !== 24) {
+    throw new Error("Stateless session contract failed");
+  }
+  const deleted = await fetch(`${BASE}/mcp`, {
+    method: "DELETE", headers: { "mcp-session-id": session }, signal: AbortSignal.timeout(15000),
+  });
+  await deleted.text();
+  if (deleted.status !== 405) throw new Error(`Stateless DELETE expected 405, got ${deleted.status}`);
+  console.log("STATELESS SESSION AND DELETE CONTRACT OK");
   console.log("HTTP E2E DEPLOY GATE OK");
 } finally {
   if (process.platform === "win32" && child.pid) {
