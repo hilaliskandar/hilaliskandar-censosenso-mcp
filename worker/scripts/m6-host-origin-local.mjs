@@ -8,6 +8,9 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const WORKER_DIR = path.resolve(here, "..");
 const HOST = "127.0.0.1";
 const PORT = 8787;
+// Deliberately synthetic local-only credentials; never read production secrets.
+const API_KEY = 'local-ci-mcp-key';
+const METRICS_KEY = 'local-ci-metrics-key';
 const BASE = `http://${HOST}:${PORT}`;
 
 function sleep(ms) {
@@ -18,7 +21,7 @@ function startWrangler() {
   if (process.platform === "win32") {
     return spawn(
       process.env.ComSpec ?? "cmd.exe",
-      ["/d", "/s", "/c", `npm run dev -- --port ${PORT}`],
+      ["/d", "/s", "/c", `npm run dev -- --port ${PORT} --var API_KEY:${API_KEY} --var METRICS_API_KEY:${METRICS_KEY}`],
       {
         cwd: WORKER_DIR,
         windowsHide: true,
@@ -26,16 +29,17 @@ function startWrangler() {
       },
     );
   }
-  return spawn("npm", ["run", "dev", "--", "--port", String(PORT)], {
+  return spawn("npm", ["run", "dev", "--", "--port", String(PORT), "--var", `API_KEY:${API_KEY}`, "--var", `METRICS_API_KEY:${METRICS_KEY}`], {
     cwd: WORKER_DIR,
     stdio: ["ignore", "pipe", "pipe"],
     detached: true,
   });
 }
 
-function request({ method = "GET", hostHeader, origin, body }) {
+function request({ method = "GET", hostHeader, origin, body, authorization = `Bearer ${API_KEY}`, route = "/mcp" }) {
   return new Promise((resolve, reject) => {
     const headers = {};
+    if (authorization) headers.Authorization = authorization;
     if (hostHeader) headers.Host = hostHeader;
     if (origin) headers.Origin = origin;
     if (body !== undefined) {
@@ -49,7 +53,7 @@ function request({ method = "GET", hostHeader, origin, body }) {
     }
 
     const req = http.request(
-      { hostname: HOST, port: PORT, path: "/mcp", method, headers },
+      { hostname: HOST, port: PORT, path: route, method, headers },
       (res) => {
         let text = "";
         res.setEncoding("utf8");
@@ -161,6 +165,49 @@ try {
   console.log(`EVIL ORIGIN PREFLIGHT REJECTED ${preflight.status}`);
 
   console.log("WORKER HOST/CORS SECURITY GATE OK");
+
+  // Auth runs before the token bucket. Exact status and challenge are required.
+  for (const [authorization, expected] of [[null, 401], ["Basic invalid", 401], ["Bearer wrong-local-key", 403]]) {
+    const denied = await request({ method: "POST", body: initialize, authorization });
+    if (denied.status !== expected ||
+        (expected === 401 && denied.headers["www-authenticate"] !== "Bearer")) {
+      throw new Error(`MCP auth expected ${expected}; got ${denied.status}`);
+    }
+  }
+  const authorized = await request({ method: "POST", body: initialize });
+  if (authorized.status !== 200 || !authorized.text.includes("censosenso-mcp")) {
+    throw new Error("Valid synthetic Bearer did not initialize MCP");
+  }
+  console.log("HTTP BEARER AUTH GATE OK (401/403/200)");
+
+  for (const [authorization, expected] of [[null, 401], [`Bearer ${API_KEY}`, 403], [`Bearer ${METRICS_KEY}`, 200]]) {
+    const metrics = await request({ route: "/metrics", authorization });
+    if (metrics.status !== expected) throw new Error(`Metrics auth expected ${expected}; got ${metrics.status}`);
+  }
+  console.log("HTTP DEDICATED METRICS AUTH GATE OK");
+
+  // Local-only bounded burst; no external API or production traffic.
+  // Do not assume exact burst count in a real-clock isolate.
+  await sleep(4500);
+  const burst = await Promise.all(Array.from({ length: 32 }, () =>
+    request({ method: "POST", body: initialize })));
+  const limited = burst.filter(r => r.status === 429);
+  const ok = burst.filter(r => r.status === 200);
+  if (!limited.length || !ok.length || limited.length + ok.length !== burst.length) {
+    throw new Error("Unexpected local burst statuses: " + JSON.stringify(burst.map(r => r.status)));
+  }
+  for (const r of limited) {
+    if (!/^[1-9][0-9]*$/.test(String(r.headers["retry-after"] ?? ""))) {
+      throw new Error("HTTP 429 missing positive integer Retry-After");
+    }
+  }
+  const delay = Math.max(...limited.map(r => Number(r.headers["retry-after"])));
+  if (delay > 10) throw new Error("Unexpected Retry-After: " + delay);
+  await sleep(delay * 1000 + 250);
+  const recovered = await request({ method: "POST", body: initialize });
+  if (recovered.status !== 200) throw new Error("Rate limit recovery failed: " + recovered.status);
+  console.log(JSON.stringify({ event: "local_rate_limit", total: burst.length, accepted: ok.length, limited: limited.length, retry_after_s: delay, recovered: true }));
+  console.log("HTTP RATE LIMIT GATE OK");
 } finally {
   await stopTree(child);
   if (stdout) process.stdout.write(stdout);
