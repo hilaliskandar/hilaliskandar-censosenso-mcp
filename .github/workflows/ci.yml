@@ -30,5 +30,15 @@ jobs:
       - run: npm ci
       - run: npm run gate:deploy
       - run: npm --prefix worker run test:http-e2e
+        env:
+          MCP_PERF_OUT: ${{ github.workspace }}/validation-output/local-performance.json
+      - name: Upload local performance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: local-performance-${{ github.run_id }}-${{ github.run_attempt }}
+          path: validation-output/local-performance.json
+          if-no-files-found: warn
+          retention-days: 30
       - name: HTTP host and Origin security gate
         run: npm --prefix worker run test:security-http
