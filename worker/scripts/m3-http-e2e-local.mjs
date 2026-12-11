@@ -323,6 +323,71 @@ try {
   }
   console.log("MCP-PROTOCOL-VERSION VALIDO OK");
 
+  // Specification 2025-11-25: initialize counter-offers a supported revision;
+  // an unsupported HTTP version header is a distinct transport error (400).
+  // https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle
+  // https://modelcontextprotocol.io/specification/2025-11-25/basic/transports
+  await sleep(4000);
+  for (const [id, offered, expected] of [
+    [181, "2025-06-18", "2025-06-18"],
+    [182, "2025-03-26", "2025-03-26"],
+    [183, "2099-01-01", "2025-11-25"],
+  ]) {
+    const response = await postRpc({
+      jsonrpc: "2.0", id, method: "initialize",
+      params: { protocolVersion: offered, capabilities: {},
+        clientInfo: { name: "version-gate-client", version: "0.0.0" } },
+    });
+    const payload = readRpcPayload(await response.text());
+    if (response.status !== 200 || payload.id !== id || payload.error ||
+        payload.result?.protocolVersion !== expected) {
+      throw new Error("Initialize version negotiation failed: " +
+        JSON.stringify({ offered, expected, status: response.status, payload }).slice(0, 1500));
+    }
+    console.log(JSON.stringify({ event: "mcp_version_negotiation", offered, negotiated: expected }));
+    if (offered === expected) {
+      const nextSession = response.headers.get("mcp-session-id");
+      const headers = {
+        "Content-Type": "application/json",
+        Accept: "application/json, text/event-stream",
+        "MCP-Protocol-Version": expected,
+      };
+      if (nextSession) headers["mcp-session-id"] = nextSession;
+      const notification = await fetch(`${BASE}/mcp`, {
+        method: "POST", headers, signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" }),
+      });
+      await notification.text();
+      if (![200, 202].includes(notification.status)) throw new Error("Legacy initialized failed");
+      const list = await fetch(`${BASE}/mcp`, {
+        method: "POST", headers, signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({ jsonrpc: "2.0", id: id + 1000, method: "tools/list", params: {} }),
+      });
+      const result = readRpcPayload(await list.text());
+      if (list.status !== 200 || result.id !== id + 1000 || result.result?.tools?.length !== 24) {
+        throw new Error("Negotiated legacy revision failed tools/list: " + expected);
+      }
+    }
+  }
+  for (const revision of ["2099-01-01", "invalid-version"]) {
+    const response = await fetch(`${BASE}/mcp`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json", Accept: "application/json, text/event-stream",
+        "mcp-session-id": session, "MCP-Protocol-Version": revision,
+      },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 184, method: "tools/list", params: {} }),
+      signal: AbortSignal.timeout(15000),
+    });
+    await response.text();
+    if (response.status !== 400) {
+      throw new Error("Unsupported MCP-Protocol-Version expected HTTP 400: " +
+        revision + " returned " + response.status);
+    }
+  }
+  console.log("MCP LEGACY VERSION NEGOTIATION AND HEADER REJECTION OK");
+
+
   // Aceitar apenas JSON ou SSE no contrato; um Accept de midia nao suportada
   // nao deve produzir um falso sucesso contendo uma lista de ferramentas.
   const acceptInvalido = await fetch(`${BASE}/mcp`, {
