@@ -480,6 +480,90 @@ try {
   await deleted.text();
   if (deleted.status !== 405) throw new Error(`Stateless DELETE expected 405, got ${deleted.status}`);
   console.log("STATELESS SESSION AND DELETE CONTRACT OK");
+
+  // Optional reproducible local benchmark, isolated from public endpoints.
+  // Each wave stays below the configured burst of 20; refill between waves.
+  if (process.env.MCP_PERF_OUT) {
+    const { mkdir, writeFile } = await import("node:fs/promises");
+    const { performance } = await import("node:perf_hooks");
+    const report = {
+      schema_version: 1,
+      scope: "local Wrangler, no upstream calls",
+      commit: process.env.GITHUB_SHA ?? null,
+      run_id: process.env.GITHUB_RUN_ID ?? null,
+      node: process.version,
+      platform: process.platform,
+      generated_at: new Date().toISOString(),
+      percentile_method: "nearest rank",
+      warmup: "one unmeasured request per scenario",
+      repetitions: 4,
+      waves: [],
+    };
+    const scenarios = [
+      { name: "catalog", method: "tools/list", params: {} },
+      { name: "snapshot", method: "tools/call", params: {
+        name: "ibge_malhas_tema", arguments: { tema: "biomas", limite: 10 },
+      } },
+    ];
+    let id = 3000;
+    async function measured(scenario) {
+      const requestId = id++;
+      const start = performance.now();
+      let status = null;
+      try {
+        const res = await postRpc({ jsonrpc: "2.0", id: requestId,
+          method: scenario.method, params: scenario.params }, session);
+        status = res.status;
+        const text = await res.text();
+        const elapsed_ms = performance.now() - start;
+        const p = readRpcPayload(text);
+        const result = p.result;
+        const valid = status === 200 && p.id === requestId && !p.error &&
+          !result?.isError && (scenario.name === "catalog"
+            ? result?.tools?.length === 24
+            : result?.structuredContent?.registros?.length === 6 &&
+              Boolean(result?.structuredContent?.provenance?.source_url));
+        return { id: requestId, status, elapsed_ms, bytes: Buffer.byteLength(text), valid };
+      } catch (error) {
+        return { id: requestId, status, elapsed_ms: performance.now() - start,
+          valid: false, error: String(error).slice(0, 300) };
+      }
+    }
+    const percentile = (sorted, q) => sorted[Math.max(0, Math.ceil(sorted.length * q) - 1)] ?? null;
+    let failed = false;
+    try {
+      for (const scenario of scenarios) {
+        await sleep(4500);
+        if (!(await measured(scenario)).valid) throw new Error("Warmup failed: " + scenario.name);
+        for (const concurrency of [1, 2, 4, 8, 16]) {
+          const samples = [];
+          for (let repetition = 0; repetition < report.repetitions; repetition++) {
+            await sleep(4500);
+            samples.push(...await Promise.all(Array.from({ length: concurrency }, () => measured(scenario))));
+          }
+          const good = samples.filter(s => s.valid);
+          const sorted = good.map(s => s.elapsed_ms).sort((a,b) => a-b);
+          const row = { scenario: scenario.name, concurrency, count: samples.length,
+            success: good.length, failures: samples.length - good.length,
+            rate_limited: samples.filter(s => s.status === 429).length,
+            p50_ms: percentile(sorted, .5), p95_ms: percentile(sorted, .95),
+            p99_ms: percentile(sorted, .99), max_ms: sorted.at(-1) ?? null,
+            samples };
+          report.waves.push(row);
+          if (row.failures) failed = true;
+          const { samples: omitted, ...summary } = row;
+          console.log(JSON.stringify({ event: "local_perf", ...summary }));
+        }
+      }
+    } finally {
+      const output = path.resolve(process.env.MCP_PERF_OUT);
+      await mkdir(path.dirname(output), { recursive: true });
+      await writeFile(output, JSON.stringify(report, null, 2) + "\n");
+    }
+    if (failed) throw new Error("Local benchmark returned invalid or throttled responses");
+    console.log("LOCAL PERFORMANCE CONTRACT OK");
+  }
+
   console.log("HTTP E2E DEPLOY GATE OK");
 } finally {
   if (process.platform === "win32" && child.pid) {
