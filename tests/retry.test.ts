@@ -298,3 +298,60 @@ describe("fetchWithRetry timeout", () => {
     expect(response.status).toBe(200);
   });
 });
+
+
+describe("fetchWithRetry HTTP 520", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("recovers from a transient 520 using the default status policy", async () => {
+    const mock = vi.fn()
+      .mockResolvedValueOnce(new Response("error code: 520", { status: 520 }))
+      .mockResolvedValueOnce(new Response('{"ok":true}', { status: 200 }));
+    vi.stubGlobal("fetch", mock);
+    const response = await fetchWithRetry("https://example.test/upstream", undefined, {
+      maxRetries: 2,
+      initialDelayMs: 0,
+    });
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ ok: true });
+    expect(mock).toHaveBeenCalledTimes(2);
+  });
+
+  it("preserves the final upstream 520 body when retries are exhausted", async () => {
+    const mock = vi.fn(() => Promise.resolve(new Response("error code: 520", { status: 520 })));
+    vi.stubGlobal("fetch", mock);
+    const response = await fetchWithRetry("https://example.test/upstream", undefined, {
+      maxRetries: 2,
+      initialDelayMs: 0,
+    });
+    expect(mock).toHaveBeenCalledTimes(3);
+    expect(response.status).toBe(520);
+    expect(await response.text()).toBe("error code: 520");
+  });
+
+  it("honors explicit status overrides and never retries a normal 400", async () => {
+    const mock = vi.fn()
+      .mockResolvedValueOnce(new Response("edge error", { status: 520 }))
+      .mockResolvedValueOnce(new Response("bad request", { status: 400 }));
+    vi.stubGlobal("fetch", mock);
+    const excluded = await fetchWithRetry("https://example.test/upstream", undefined, {
+      retryableStatusCodes: [503],
+      initialDelayMs: 0,
+    });
+    expect(excluded.status).toBe(520);
+    expect(mock).toHaveBeenCalledTimes(1);
+    const invalid = await fetchWithRetry("https://example.test/upstream", undefined, {
+      initialDelayMs: 0,
+    });
+    expect(invalid.status).toBe(400);
+    expect(mock).toHaveBeenCalledTimes(2);
+  });
+
+  it("preserves the no-retry preset on 520", async () => {
+    const mock = vi.fn(() => Promise.resolve(new Response("edge error", { status: 520 })));
+    vi.stubGlobal("fetch", mock);
+    const response = await fetchWithRetry("https://example.test/upstream", undefined, RETRY_PRESETS.NONE);
+    expect(response.status).toBe(520);
+    expect(mock).toHaveBeenCalledTimes(1);
+  });
+});

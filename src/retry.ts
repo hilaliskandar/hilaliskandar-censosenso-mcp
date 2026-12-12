@@ -101,7 +101,9 @@ const DEFAULT_OPTIONS: Required<RetryOptions> = {
   initialDelayMs: 2000,
   maxDelayMs: 16000,
   backoffMultiplier: 2,
-  retryableStatusCodes: [429, 500, 502, 503, 504],
+  // HTTP 520 is observed intermittently at the upstream edge. Preserve the
+  // existing bounded retry policy and explicit per-call overrides.
+  retryableStatusCodes: [429, 500, 502, 503, 504, 520],
   isRetryable: isNetworkError,
   timeoutMs: REQUEST_TIMEOUT_MS,
 };
