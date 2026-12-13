@@ -189,12 +189,12 @@ export async function fetchWithRetry(
   init?: RequestInit,
   options?: RetryOptions
 ): Promise<Response> {
-  return requestWithRetry(url, init, options, async response => response);
+  return requestWithRetry(url, init, options, async (response) => response);
 }
 
 /** JSON decoding shares the same attempt budget as HTTP/network failures. */
 export async function fetchJsonWithRetry<T>(url: string, options?: RetryOptions): Promise<T> {
-  return requestWithRetry(url, undefined, options, async response => {
+  return requestWithRetry(url, undefined, options, async (response) => {
     if (!response.ok) {
       throw new UpstreamError(response.status, response.statusText, await motivoUpstream(response));
     }
@@ -251,7 +251,9 @@ async function requestWithRetry<T>(
           : new Error(String(error));
 
       // Timeouts are transient and retryable; otherwise defer to the predicate.
-      const shouldRetry = timedOut || lastError instanceof InvalidUpstreamJson ||
+      const shouldRetry =
+        timedOut ||
+        lastError instanceof InvalidUpstreamJson ||
         (!(lastError instanceof UpstreamError) && opts.isRetryable(lastError));
 
       if (shouldRetry && attempt <= opts.maxRetries) {
