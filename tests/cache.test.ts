@@ -188,3 +188,54 @@ describe("fetch metadata (retrieved_at real + served_from_cache)", () => {
     expect(lastFetchMeta("key-2")).toBe(null);
   });
 });
+
+
+describe("cachedFetch shared HTTP and JSON retry budget", () => {
+  beforeEach(() => cache.clear());
+  afterEach(() => vi.unstubAllGlobals());
+  const url = "https://example.test/data";
+  const options = { maxRetries: 2, initialDelayMs: 0 };
+  const malformed = () => new Response('{"value":"truncated', { status: 200 });
+
+  it("recovers truncated JSON and caches only the valid result", async () => {
+    const mock = vi.fn().mockResolvedValueOnce(malformed())
+      .mockResolvedValueOnce(new Response('{"value":42}'));
+    vi.stubGlobal("fetch", mock);
+    expect(await cachedFetch(url, url, 1, options)).toEqual({ value: 42 });
+    expect(lastFetchMeta(url)?.servedFromCache).toBe(false);
+    expect(await cachedFetch(url, url, 1, options)).toEqual({ value: 42 });
+    expect(lastFetchMeta(url)?.servedFromCache).toBe(true);
+    expect(mock).toHaveBeenCalledTimes(2);
+  });
+
+  it("shares one budget across 520 and invalid JSON", async () => {
+    const mock = vi.fn().mockResolvedValueOnce(new Response("edge", { status: 520 }))
+      .mockResolvedValueOnce(malformed()).mockResolvedValueOnce(new Response('{"ok":true}'));
+    vi.stubGlobal("fetch", mock);
+    expect(await cachedFetch(url, url, 1, options)).toEqual({ ok: true });
+    expect(mock).toHaveBeenCalledTimes(3);
+  });
+
+  it("does not cache persistent invalid JSON or record a successful extraction", async () => {
+    const mock = vi.fn(async () => malformed());
+    vi.stubGlobal("fetch", mock);
+    await expect(cachedFetch(url, url, 1, options)).rejects.toThrow("Invalid upstream JSON");
+    expect(mock).toHaveBeenCalledTimes(3);
+    expect(cache.get(url)).toBeNull();
+    expect(lastFetchMeta(url)).toBeNull();
+  });
+
+  it("respects zero retries even for malformed JSON", async () => {
+    const mock = vi.fn(async () => malformed());
+    vi.stubGlobal("fetch", mock);
+    await expect(cachedFetch(url, url, 1, { maxRetries: 0 })).rejects.toThrow("Invalid upstream JSON");
+    expect(mock).toHaveBeenCalledTimes(1);
+  });
+
+  it("preserves non-retryable HTTP errors", async () => {
+    const mock = vi.fn(async () => new Response("invalid parameter", { status: 400 }));
+    vi.stubGlobal("fetch", mock);
+    await expect(cachedFetch(url, url, 1, options)).rejects.toThrow("invalid parameter");
+    expect(mock).toHaveBeenCalledTimes(1);
+  });
+});
