@@ -189,6 +189,37 @@ export async function fetchWithRetry(
   init?: RequestInit,
   options?: RetryOptions
 ): Promise<Response> {
+  return requestWithRetry(url, init, options, async response => response);
+}
+
+/** JSON decoding shares the same attempt budget as HTTP/network failures. */
+export async function fetchJsonWithRetry<T>(url: string, options?: RetryOptions): Promise<T> {
+  return requestWithRetry(url, undefined, options, async response => {
+    if (!response.ok) {
+      throw new UpstreamError(response.status, response.statusText, await motivoUpstream(response));
+    }
+    try {
+      return (await response.json()) as T;
+    } catch (error) {
+      if (error instanceof SyntaxError) throw new InvalidUpstreamJson(error);
+      throw error;
+    }
+  });
+}
+
+class InvalidUpstreamJson extends Error {
+  constructor(cause: SyntaxError) {
+    super("Invalid upstream JSON: " + cause.message, { cause });
+    this.name = "InvalidUpstreamJson";
+  }
+}
+
+async function requestWithRetry<T>(
+  url: string,
+  init: RequestInit | undefined,
+  options: RetryOptions | undefined,
+  consume: (response: Response) => Promise<T>
+): Promise<T> {
   const opts: Required<RetryOptions> = { ...DEFAULT_OPTIONS, ...options };
   let lastError: Error | null = null;
   let lastResponse: Response | null = null;
@@ -208,7 +239,7 @@ export async function fetchWithRetry(
         }
       }
 
-      return response;
+      return await consume(response);
     } catch (error) {
       // A timeout aborts with a TimeoutError reason; surface that, not the
       // generic AbortError the fetch implementation may throw.
@@ -220,7 +251,8 @@ export async function fetchWithRetry(
           : new Error(String(error));
 
       // Timeouts are transient and retryable; otherwise defer to the predicate.
-      const shouldRetry = timedOut || opts.isRetryable(lastError);
+      const shouldRetry = timedOut || lastError instanceof InvalidUpstreamJson ||
+        (!(lastError instanceof UpstreamError) && opts.isRetryable(lastError));
 
       if (shouldRetry && attempt <= opts.maxRetries) {
         const delay = calculateDelay(attempt, opts);
